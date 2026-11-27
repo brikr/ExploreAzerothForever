@@ -275,7 +275,7 @@ def main(argv=None) -> int:
                 notes.append(f"{zname}: {n} chunks carry the bare zone ID {zid} (no subzone credit there)")
 
     write_outputs(HERE / "output" / build, build, res.source, t, world, zb_of, zones,
-                  rows, json_areas, needs_wmo, notes)
+                  rows, json_areas, needs_wmo, notes, markdown=not args.zone)
     return 0
 
 
@@ -300,7 +300,8 @@ def flat(row: dict) -> dict:
     return out
 
 
-def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_areas, needs_wmo, notes):
+def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_areas, needs_wmo, notes,
+                  markdown=True):
     out.mkdir(parents=True, exist_ok=True)
     (out / "grids").mkdir(exist_ok=True)
 
@@ -363,6 +364,10 @@ def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_a
         (out / "grids" / f"{safe_name(cname)}__{safe_name(zones[(cont, zid)])}.txt").write_text(
             "\n".join(lines) + "\n", encoding="utf-8")
 
+    # The guide covers every zone, so a partial (--zone) run must not overwrite it.
+    if markdown:
+        write_markdown(out / "explore_azeroth.md", build, source, zb_of, rows)
+
     # Human-readable summary.
     with_chunks = [r for r in rows if r.get("chunk_count")]
     summary = [f"Build {build}  (source: {source})",
@@ -374,6 +379,54 @@ def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_a
     (out / "summary.txt").write_text("\n".join(summary) + "\n", encoding="utf-8")
     print("\n".join(summary))
     print(f"\nWrote {out}")
+
+
+def md_cell(s) -> str:
+    return str(s).replace("|", "\\|")
+
+
+def md_anchor(heading: str) -> str:
+    """GitHub-style heading anchor: lowercase, drop punctuation, spaces to hyphens."""
+    return "".join(ch for ch in heading.lower() if ch.isalnum() or ch in " -_").replace(" ", "-")
+
+
+def write_markdown(path: Path, build, source, zb_of, rows):
+    """Route guide: H1 per continent, H2 per zone, a table of areas and a TomTom /way block."""
+    cont_id = {v: k for k, v in CONTINENTS.items()}
+    lines = []
+    if source != "achievement":
+        lines += [f"> **Note:** the requirement list came from `{source}`, not the achievement data.", ""]
+    by_cont = defaultdict(lambda: defaultdict(list))
+    for r in rows:
+        by_cont[r["continent"]][(r["zone"], r["zone_id"])].append(r)
+    conts = sorted(by_cont, key=lambda c: cont_id[c])
+    lines += ["## Contents", ""]
+    for cname in conts:
+        lines.append(f"- [{cname}](#{md_anchor(cname)})")
+        lines += [f"  - [{zname}](#{md_anchor(zname)})" for zname, _ in sorted(by_cont[cname])]
+    lines.append("")
+    for cname in conts:
+        lines += [f"# {cname}", ""]
+        for (zname, zid), zrows in sorted(by_cont[cname].items()):
+            uimap = zb_of[(cont_id[cname], zid)].uimap_id
+            lines += [f"## {zname}", "", "| Criterion | Area | Coordinates |", "|---|---|---|"]
+            ways = []
+            # Keep areas of the same criterion together, in requirement order.
+            order = {}
+            for r in zrows:
+                order.setdefault(r["criteria_id"], len(order))
+            for r in sorted(zrows, key=lambda r: order[r["criteria_id"]]):
+                if r.get("chunk_count"):
+                    b = r["best_spot"]
+                    coords = f"{b['map_x']:.1f}, {b['map_y']:.1f}"
+                    ways.append(f"/way #{uimap} {b['map_x']:.1f} {b['map_y']:.1f} {r['subzone']}")
+                else:
+                    coords = "*WMO*"
+                lines.append(f"| {md_cell(r['criterion'])} | {md_cell(r['subzone'])} | {coords} |")
+            lines.append("")
+            if ways:
+                lines += ["```", *ways, "```", ""]
+    path.write_text("\n".join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":

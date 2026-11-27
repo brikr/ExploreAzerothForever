@@ -4,7 +4,7 @@ to receive credit for the Explore Azeroth legacy challenge in WoW Forever. The s
 and workflow were vibe-coded. This readme was written by a human.
 
 If you just want to see the table of regions and their coordinates to get the achievement,
-you can find that here: TODO
+you can find that here: [explore_azeroth.md](output/1.60.1.71139/explore_azeroth.md)
 
 ## Data
 You are welcome to use the data from this repository however you like (e.g. on a
