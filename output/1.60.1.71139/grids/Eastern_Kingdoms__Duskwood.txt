@@ -1,0 +1,435 @@
+Duskwood (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A       2  Longshore
+  B      10  Duskwood
+  C      12  Elwynn Forest
+  D      19  Zul'Gurub
+  E      33  Stranglethorn Vale
+  F      40  Westfall
+  G      41  Deadwind Pass
+  H      42  Darkshire
+  I      44  Redridge Mountains
+  J      57  Fargodeep Mine
+  K      60  Forest's Edge
+  L      62  Brackwell Pumpkin Patch
+  M      63  The Stonefield Farm
+  N      64  The Maclure Vineyards
+  O      88  Eastvale Logging Camp
+  P      91  Tower of Azora
+  Q      93  Vul'Gol Ogre Mound
+  R      94  Raven Hill
+  S      99  Rebel Camp
+  T     100  Nesingwary's Expedition
+  U     101  Kurzen's Compound
+  V     102  Ruins of Zul'Kunda
+  W     107  Saldean's Farm
+  X     108  Sentinel Hill
+  Y     120  Westbrook Garrison
+  Z     121  Tranquil Gardens Cemetery
+  a     122  Zuuldaia Ruins
+  b     241  The Rotting Orchard
+  c     242  Brightwood Grove
+  d     243  Forlorn Rowe
+  e     245  The Yorgen Farmstead
+  f     301  The Savage Coast
+  g     492  Raven Hill Cemetery
+  h     536  Addle's Stead
+  i     576  Beggar's Haunt
+  j     797  Jerod's Landing
+  k     798  Ridgepoint Tower
+  l     799  The Darkened Bank
+  m     856  Twilight Grove
+  n     916  The Jansen Stead
+  o     917  The Dead Acre
+  p     922  The Dust Plains
+  q    1001  Lakeridge Highway
+  r    1002  Three Corners
+  s    1097  The Hushed Bank
+  t    1098  Manor Mistmantle
+  u    2558  Deadwind Ravine
+  v    2560  Ariden's Camp
+  w    2561  The Vice
+  x    2562  Karazhan
+  y    2563  Morgan's Plot
+  z    2697  Deadman's Crossing
+  0    2938  Sleeping Gorge
+
+== Whole zone (UiMap tile range) ==
+AAAFFFKKKYYYYYKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCPPPPCCCCCCCCCCCCOOOOOOOOOOOOCCCCrrrrrrrrrrrI
+AAnnnFKKKYYYYYKKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLCCCCCCCCCCCCCCCCCCCCCCCrrrrrrrrrrrq
+nnnnnFKKKYYYYYKKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLCCCCCCCCCCCCCkkkkCCCCCrrrrrrrrrrrq
+nnnnnFKKKKYYYKKKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLCCCCCCCkkkkkkkkkkCCCCrrrrrrrrrrrqq
+nnnnnFKKKKKKKKKKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLCCCCCCkkkkkkkkkkCCCCrrrrrrrrrrrqq
+nnnnnFKKKKKKKKKKMMMMMMMJJJJJJCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLCCCCCkkkkkkkkkCCCCCrrrrrrrrrrrqq
+nnnnnFFKKKKKKKKKMMMMMMMJJJJJJCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLLCCCCCCkkkkkkkkCCCCCrrrrrrrrrrrqq
+nnnnnFFFKKKKKKKKMMMMMMMJJJJJJNNNNjjjjjjjCCCCCCCCCCCCLLLLLLLLLLLLCCCCCCCkkkkkkCCCCCCrrrrrrrrrrrIq
+nnnnnFFFFKKKKKKKMMMMMMMJJJJJNNNNNjjjjjjjCCCCCCCCllllLLLLLLLLLLLLCCCCCCCCkkkkCCCCllCrrrrrrrrrrrII
+nnnnFFFFFFKKKKKKMMMMMMMJJJJNNNNNNjjjjjjjCCCCCCllllllllLLLLLLLLLLCCCCCCCCCCCCCCllllBBrrrrrrrrrrII
+nFFFFFFFFFKKKKKKKMMMMMMJJJJNNNNNNjjjjjjjCCCCCllllllllllllllllllLCCCCCCCCCCCCCllllBBBrrrrrrrrrrII
+FFFFFFFFFFKKKKKKKMMMMMMJJJJNNNNNNjjjjjjjCCCCllllllllllllllllllllllllllCCCCCClllBBBBBBrrrrrrrrrrG
+FFFFFFFFFFKKKKKKKMMMMMMJJJJNNNNNNjjjllllllllllllllllllllllllllllllllllllllllllBBBBBBBBrrrrrrrrrG
+WFFFFFFFFKKKKKKKKMMMMMMJJJJNNNNNNjjllllllllllllllllllllllllllllllllllllllllllBBBBBBBBBrrrrrrrrIG
+WFFFFFFFFKKKKKKKKMMMllMJJJJNNNNNNllllllllllllllllllllllllllllllllllBBBBBBBBBBBBBBBBBBBGGIIIIIIIG
+WWFFFFFFFKKKKKKKKllllllllJJNNNNNllllllllllllllllllllllllccccccccccBBBBBBBBBBBBBBBBBBBBGGIIIIIIIG
+WWFFFFFFFKKKKKKKKllllllllllllllllllllllllllBBBBBlllllcccccccccccccBBBBBBBBBBBBBBBBBBBBGGGGGGGGGG
+WWFFFFFFFllKKKKKllllllllllllllllllllllllllBBBBBBBBcccccccccccccccBBBBBBBBBBBBBBBBBBBBGGGGGGGGGGG
+WWFFFFFFFlllllllllllllllllllllllllllBBBBBBBBBBBBBBcccccccccccccccBBBtttttttiiiiiiiiBBGGGGGGGGGGG
+WWFFFFFFFlllllllllllddddggggggglBBBBBBBBmmmmmmmmmmcccccccccccccccBBttttttttiiiiiiiiGGGGGGGGGGGGG
+WWFFFFFFFsssssllllldddddgggggggBBBBBBBBBmmmmmmmmmmccccccccccccccBBBttttttttiiiiiiiiGGGGGGGGGGGGG
+WFFFFFFFFsssssslllddddddgggggggBBBBBBBBmmmmmmmmmmmmcccccccccccccBBBttttttttiiiiiiiiGGGGGGGGGGGGG
+FFFFFFFFFssssssssdddddddgggggggBBBBBBBBmmmmmmmmmmmmcccccccccccccBBBttttttttiiiiiiGGGGGGGGGGGGGGG
+FFFFFFFFFssssssssddddddggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccBBBttttttBBBiiiiiGGGGGGGGGGGGGvv
+FFFFFFFFFssssssssggggggggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccHHHHtttttBBBiiiiiGzzzGGGGGGGGGvv
+XXXXFFFFFFsssssssggggggggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccHHHHHHHHBBBBBBBBBGzzzGGGGGGGGGvv
+XXXXFFFFFFFssssssggggggggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccHHHHHHHHBBBBBBBBBGzzzGGGGGGGGGvv
+XXXXFFFFFFFssssssggggggggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccHHHHHHHHBBBBBBBBBGuuuuuuuuGGGGGv
+XXXXFFFFFFFFsssssgggggggggggggBBBBBBBBBBmmmmmmmmmmmcccccccccccccHHHHHHHHBBBBBBBBBGuuuuuuuuuuGGGG
+XXXXFFFFFFFFFsssssggggggggggBBBBBBBBBBBBmmmmmmmmmmmcccccccccccccHHHHHHHHHBBBBBBBBGuuuuuuuuuuGG00
+XXXXFFFFFFFFFsssssRRRRRRRRRBBBBBBBBBBBBBmmmmmmmmmBBcccccccccccccHHHHHHHHHBBBBBBBBGGuuuuuuuuuGG00
+XXXXFFFFFFFFFsssssRRRRRRRRRBBBBBBBBBBBBBBBmmmmmBBBBcccccccccccccHHHHHHHHHBBBBBBBBGGuuuuuuuuuG000
+XXXoooooooooosssssRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBcccccccccccHHHHHHHHHBBBBBBBBBGGGuuuuuuuGG00G
+XXooooooooooosssssRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBcccccccccccHHHHHHHHHBBBBBBBBBGGGuuuuuu00000G
+FFooooooooooosssssRRRRRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBcccccBHHHHHHHHBBBBBBBBBGGGGuuuuuG0000GG
+FFooooooooooosssssRRRRRBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBHHHHHHHHBBBBBBBBGGGGGuuuuuG000www
+FFooooooooooossssBBBBBBBBBBhhhBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBHHHHHHHBBBBBBBBGGGGGGuuuuuG00www
+FFoooooooooFFBBBBBBBBBhhhhhhhhhhBBBBBBBBBBBBBBBBBBBBBBBBBbbbbbbBBHHHHHZZZZBBBBBGGGGGGGuuuuuGGwww
+FFFoooooFFFFFBBBBhhhhhhhhhhhhhhhBBBBBBBBBBBBBBBBBBBBBBBBbbbbbbbBBBBBBZZZZZBBBBBGGGGGGGuuuuuuGwww
+FFFFFFFFFppppBBBBhhhhhhhhhhhhhhQQQQQBBBBBBBBBBBBBBBBBBBbbbbbbbbBBBBBBZZZZZBBBBBGGGGGGGGuuuuuGwww
+FFFFFpppppppppBBBhhhhhhhhhhhhhhQQQQQQQQQQBBBeeeeeBBBBeebbbbbbbbBBBBBZZZZZZBBBBBGGGGGGGGxxxxxxxxw
+ppppppppppppppBBBBhhhhhhhhhhhhhQQQQQQQQQQBBBeeeeeBBBeeebbbbbbbbBBBBBZZZZZZZBBBBBGGGGGGxxxxxxxxxx
+ppppppppppppppFBBBBhhhhhhhhhhhhhQQQQQQQQQBBBeeeeeeeeeebbbbbbbbbBBBBBZZZZZZZBBBBBGGGGGyxxxxxxxxxx
+ppppppppppppppFFBBBBBhhhhhhhhhhhQQQQQQQQQQBBeeeeeeeeeebbbbbbbbbBBBBBZZZZZZZBBBBBBGGGGyyxxxxxxxxx
+ppppppppppppppFFFBBBBBhhhhhhhhhhQQQQQQQQQQBBeeeeeeeeeBBbbbbbbbbBBBBBZZZZZZZBBBBBBGGGGyyyxxxxxxxx
+ppppppppppppppFFFFFBBBBhhhhhhhhhQQQQQQQQQQBBeeeeeeeeBBBBbbbbbbbBBBBBZZZZZZBBBBBBBGGGGyyyxxxxxxxx
+ppppppppppppppFFFFFFBBBBhhhhhhhhQQQQQQQQQQBBeeeeeeBBBBBBBBBBBBBBBBBBBBZZZBBBBBBBBGGGGGxxxxxxxxxx
+ppppppppppppppFFFFFFFBBBBhhhhhhhBBBBBBBBBBBBBeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGGGGGxxxxxxxxxx
+pppppppppppppFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGGGGxxxxxxxxxx
+pppppppppppppFFFFFFFFFBBBBBBEEEEEEEBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGGGGxxxxxxxxxx
+ppppppppppppFFFEEEEEEEEEEEEEEEEEEEEESSSSBBBBBEEBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDGGGGGGGGGGGGGG
+pppppppppppFFFEEEEEEEEEEEEEEEEEEEEEESSSSEEEEEEEEBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDG
+FFFFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEESSSSEEEEEEEEEEEEEEEEEEEEEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDG
+FFFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEEEESSSEEEEEEEEEEEEEEEEEEEEEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+FFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEUUUUUUUUUUEEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+EEEEEEEEEVVVVVVVVEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+EEEEEEEEVVVVVVVVVEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+EEEEEEEEVVVVVVVVVEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+ffEEEEaaVVVVVVVVVEEEEEEEEEEEEETTTTTTEEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+faaaaaaaVVVVVVVVVVEEEEEEEEEEETTTTTTTTEEEEEEEEEEEUUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+faaaaaaaVVVVVVVVVVVEEEEEEEEEETTTTTTTTTEEEEEEEEEEEUUUUUUUUUUUEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+faaaaaaaVVVVVVVVVVEEEEEEEEEEETTTTTTTTEEEEEEEEEEEEUUUUEEEEEEEEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+faaaaaaVVVVVVVVVVEEEEEEEEEEEETTTTTTEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+
+== Addle's Stead (area 536, 127 chunks) ==
+best spot: map 22.8, 70.4  world (-10983.33, 216.67)  centroid map 23.2, 71.0
+ssssRRRRRRRRRBBBBBBBB
+ssssRRRRRRRRRBBBBBBBB
+ssssRRRRRBBBBBBBBBBBB
+sssBBBBBBBBBB###BBBBB
+BBBBBBBB##########BBB
+BBB###############BBB
+BBB##############QQQQ
+BBB##############QQQQ
+BBBB#######X#####QQQQ
+FBBBB#############QQQ
+FFBBBBB###########QQQ
+FFFBBBBB##########QQQ
+FFFFFBBBB#########QQQ
+FFFFFFBBBB########QQQ
+FFFFFFFBBBB#######BBB
+FFFFFFFFBBBBBBBBBBBBB
+FFFFFFFFBBBBBBEEEEEEE
+FEEEEEEEEEEEEEEEEEEEE
+('X' = best spot)
+
+== Beggar's Haunt (area 576, 48 chunks) ==
+best spot: map 88.3, 33.3  world (-10316.67, -1550.0)  centroid map 88.6, 32.7
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBG
+ttt########BBG
+ttt########GGG
+ttt########GGG
+ttt###X####GGG
+ttt######GGGGG
+tBBB#####GGGGG
+tBBB#####GzzzG
+BBBBBBBBBGzzzG
+BBBBBBBBBGzzzG
+BBBBBBBBBGuuuu
+('X' = best spot)
+
+== Brightwood Grove (area 242, 247 chunks) ==
+best spot: map 62.4, 38.9  world (-10416.67, -850.0)  centroid map 62.8, 38.9
+llllllllllllllllllllll
+llllllllllllllllllllll
+llllllllllllllllllllBB
+lllllllll##########BBB
+Blllll#############BBB
+BBB###############BBBB
+BBB###############BBBt
+mmm###############BBtt
+mmm##############BBBtt
+mmmm#############BBBtt
+mmmm#############BBBtt
+mmmmm############BBBtt
+mmmmm#####X######HHHHt
+mmmmm############HHHHH
+mmmmm############HHHHH
+mmmmm############HHHHH
+mmmm#############HHHHH
+mmmm#############HHHHH
+mmBB#############HHHHH
+BBBB#############HHHHH
+BBBBB###########HHHHHH
+BBBBB###########HHHHHH
+BBBBBBBBBB#####BHHHHHH
+BBBBBBBBBBBBBBBBHHHHHH
+BBBBBBBBBBBBBBBBBHHHHH
+BBBBBBBBBBbbbbbbBBHHHH
+('X' = best spot)
+
+== Darkshire (area 42, 109 chunks) ==
+best spot: map 74.7, 51.9  world (-10650.0, -1183.33)  centroid map 75.0, 51.0
+ccccBBBtttttttti
+ccccBBBtttttttti
+ccccBBBttttttBBB
+cccc####tttttBBB
+cccc########BBBB
+cccc########BBBB
+cccc########BBBB
+cccc########BBBB
+cccc#########BBB
+cccc#########BBB
+cccc###X#####BBB
+ccc#########BBBB
+ccc#########BBBB
+ccB########BBBBB
+BBB########BBBBB
+BBBB#######BBBBB
+bbbBB#####ZZZZBB
+bbbBBBBBBZZZZZBB
+bbbBBBBBBZZZZZBB
+bbbBBBBBZZZZZZBB
+('X' = best spot)
+
+== Forlorn Rowe (area 243, 28 chunks) ==
+best spot: map 16.7, 33.3  world (-10316.67, 383.33)  centroid map 17.1, 33.7
+KKKllllllllll
+KKlllllllllll
+lllllllllllll
+llllll####ggg
+lllll#####ggg
+slll##X###ggg
+sss#######ggg
+sss######gggg
+sssgggggggggg
+sssgggggggggg
+sssgggggggggg
+('X' = best spot)
+
+== Manor Mistmantle (area 1098, 50 chunks) ==
+best spot: map 78.4, 33.3  world (-10316.67, -1283.33)  centroid map 78.9, 33.0
+ccBBBBBBBBBBBB
+ccBBBBBBBBBBBB
+cBBBBBBBBBBBBB
+cBBB#######iii
+cBB########iii
+BBB########iii
+BBB###X####iii
+BBB########iii
+BBB######BBBii
+HHHH#####BBBii
+HHHHHHHHBBBBBB
+HHHHHHHHBBBBBB
+HHHHHHHHBBBBBB
+('X' = best spot)
+
+== Raven Hill (area 94, 50 chunks) ==
+best spot: map 19.1, 53.7  world (-10683.33, 316.67)  centroid map 18.9, 54.3
+ssggggggggggggg
+ssggggggggggggg
+sssggggggggggBB
+sss#########BBB
+sss#########BBB
+sss####X####BBB
+sss#########BBB
+sss#########BBB
+sss#####BBBBBBB
+ssBBBBBBBBBBhhh
+BBBBBBBhhhhhhhh
+BBhhhhhhhhhhhhh
+('X' = best spot)
+
+== Raven Hill Cemetery (area 492, 115 chunks) ==
+best spot: map 21.6, 40.7  world (-10450.0, 250.0)  centroid map 22.1, 40.2
+KKKlllllllllllllllll
+KKllllllllllllllllll
+llllllllllllllllllll
+lllllldddd#######lBB
+lllllddddd#######BBB
+sllldddddd#######BBB
+sssddddddd#######BBB
+sssdddddd########BBB
+sss##############BBB
+sss#######X######BBB
+sss##############BBB
+sss##############BBB
+sss#############BBBB
+ssss##########BBBBBB
+ssssRRRRRRRRRBBBBBBB
+ssssRRRRRRRRRBBBBBBB
+ssssRRRRRRRRRBBBBBBB
+('X' = best spot)
+
+== The Darkened Bank (area 799, 327 chunks) ==
+best spot: map 46.3, 20.4  world (-10083.33, -416.67)  centroid map 46.2, 20.4
+KKKKKKKKKKMMMMMMMJJJJJJCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLCCCCCkkkkkkkkkCCCCCrr
+FKKKKKKKKKMMMMMMMJJJJJJCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLLCCCCCCkkkkkkkkCCCCCrr
+FFKKKKKKKKMMMMMMMJJJJJJNNNNjjjjjjjCCCCCCCCCCCCLLLLLLLLLLLLCCCCCCCkkkkkkCCCCCCrr
+FFFKKKKKKKMMMMMMMJJJJJNNNNNjjjjjjjCCCCCCCC####LLLLLLLLLLLLCCCCCCCCkkkkCCCC##Crr
+FFFFKKKKKKMMMMMMMJJJJNNNNNNjjjjjjjCCCCCC########LLLLLLLLLLCCCCCCCCCCCCCC####BBr
+FFFFKKKKKKKMMMMMMJJJJNNNNNNjjjjjjjCCCCC##################LCCCCCCCCCCCCC####BBBr
+FFFFKKKKKKKMMMMMMJJJJNNNNNNjjjjjjjCCCC##########################CCCCCC###BBBBBB
+FFFFKKKKKKKMMMMMMJJJJNNNNNNjjj##########################################BBBBBBB
+FFFKKKKKKKKMMMMMMJJJJNNNNNNjj##########################################BBBBBBBB
+FFFKKKKKKKKMMM##MJJJJNNNNNN###########X######################BBBBBBBBBBBBBBBBBB
+FFFKKKKKKKK########JJNNNNN########################ccccccccccBBBBBBBBBBBBBBBBBBB
+FFFKKKKKKKK##########################BBBBB#####cccccccccccccBBBBBBBBBBBBBBBBBBB
+FFF##KKKKK##########################BBBBBBBBcccccccccccccccBBBBBBBBBBBBBBBBBBBB
+FFF###########################BBBBBBBBBBBBBBcccccccccccccccBBBtttttttiiiiiiiiBB
+FFF###########ddddggggggg#BBBBBBBBmmmmmmmmmmcccccccccccccccBBttttttttiiiiiiiiGG
+FFFsssss#####dddddgggggggBBBBBBBBBmmmmmmmmmmccccccccccccccBBBttttttttiiiiiiiiGG
+FFFssssss###ddddddgggggggBBBBBBBBmmmmmmmmmmmmcccccccccccccBBBttttttttiiiiiiiiGG
+FFFssssssssdddddddgggggggBBBBBBBBmmmmmmmmmmmmcccccccccccccBBBttttttttiiiiiiGGGG
+FFFssssssssddddddggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccBBBttttttBBBiiiiiGGGG
+FFFssssssssggggggggggggggBBBBBBBBmmmmmmmmmmmmmccccccccccccHHHHtttttBBBiiiiiGzzz
+('X' = best spot)
+
+== The Hushed Bank (area 1097, 98 chunks) ==
+best spot: map 9.3, 44.4  world (-10516.67, 583.33)  centroid map 8.7, 45.0
+FFFllKKKKKlllll
+FFFllllllllllll
+FFFllllllllllld
+FFF#####llllldd
+FFF######lllddd
+FFF########dddd
+FFF########dddd
+FFF########gggg
+FFFF#######gggg
+FFFFF######gggg
+FFFFF###X##gggg
+FFFFFF#####gggg
+FFFFFFF#####ggg
+FFFFFFF#####RRR
+FFFFFFF#####RRR
+ooooooo#####RRR
+ooooooo#####RRR
+ooooooo#####RRR
+ooooooo#####RRR
+ooooooo####BBBB
+oooooFFBBBBBBBB
+ooFFFFFBBBBhhhh
+FFFppppBBBBhhhh
+('X' = best spot)
+
+== The Rotting Orchard (area 241, 70 chunks) ==
+best spot: map 64.8, 70.4  world (-10983.33, -916.67)  centroid map 64.3, 70.6
+BBBBBBcccccBHHH
+BBBBBBBBBBBBHHH
+BBBBBBBBBBBBBHH
+BBBBBB######BBH
+BBBBB#######BBB
+BBBB########BBB
+BBee########BBB
+Beee####X###BBB
+eee#########BBB
+eee#########BBB
+eeBB########BBB
+eBBBB#######BBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBB
+('X' = best spot)
+
+== The Yorgen Farmstead (area 245, 63 chunks) ==
+best spot: map 51.2, 74.1  world (-11050.0, -550.0)  centroid map 51.2, 74.5
+BBBBBBBBBBBBBBBBb
+BBBBBBBBBBBBBBBbb
+BBBBBBBBBBBBBBbbb
+BBB#####BBBB##bbb
+BBB#####BBB###bbb
+BBB##########bbbb
+QBB####X#####bbbb
+QBB#########BBbbb
+QBB########BBBBbb
+QBB######BBBBBBBB
+BBBB#####BBBBBBBB
+BBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBB
+BBBBEEBBBBBBBBBBB
+('X' = best spot)
+
+== Tranquil Gardens Cemetery (area 121, 57 chunks) ==
+best spot: map 79.6, 72.2  world (-11016.67, -1316.67)  centroid map 79.5, 71.5
+HHHHHHBBBBBBB
+HHHHHHBBBBBBB
+HHHHHHBBBBBBB
+HHHHH####BBBB
+BBBB#####BBBB
+BBBB#####BBBB
+BBB######BBBB
+BBB#######BBB
+BBB###X###BBB
+BBB#######BBB
+BBB#######BBB
+BBB######BBBB
+BBBBB###BBBBB
+BBBBBBBBBBBBB
+BBBBBBBBBBBBB
+BBBBBBBBBBBBB
+('X' = best spot)
+
+== Twilight Grove (area 856, 145 chunks) ==
+best spot: map 47.5, 40.7  world (-10450.0, -450.0)  centroid map 47.2, 40.2
+lllllllBBBBBlllllcc
+llllllBBBBBBBBccccc
+BBBBBBBBBBBBBBccccc
+BBBB##########ccccc
+BBBB##########ccccc
+BBB############cccc
+BBB############cccc
+BBB#############ccc
+BBB#############ccc
+BBB######X######ccc
+BBB#############ccc
+BBB#############ccc
+BBBB###########cccc
+BBBB###########cccc
+BBBB#########BBcccc
+BBBBBB#####BBBBcccc
+BBBBBBBBBBBBBBBBccc
+BBBBBBBBBBBBBBBBccc
+BBBBBBBBBBBBBBBBBBB
+('X' = best spot)
+
+== Vul'Gol Ogre Mound (area 93, 74 chunks) ==
+best spot: map 36.4, 74.1  world (-11050.0, -150.0)  centroid map 36.3, 73.6
+hhBBBBBBBBBBBBBBB
+hhhhBBBBBBBBBBBBB
+hhhhBBBBBBBBBBBBB
+hhh#####BBBBBBBBB
+hhh##########BBBe
+hhh##########BBBe
+hhhh#########BBBe
+hhhh####X#####BBe
+hhhh##########BBe
+hhhh##########BBe
+hhhh##########BBe
+hhhhBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBB
+EEEEEEEBBBBBBBBBB
+('X' = best spot)

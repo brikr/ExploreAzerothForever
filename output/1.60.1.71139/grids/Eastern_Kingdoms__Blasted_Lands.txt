@@ -1,0 +1,324 @@
+Blasted Lands (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A       4  Blasted Lands
+  B       8  Swamp of Sorrows
+  C      10  Duskwood
+  D      19  Zul'Gurub
+  E      33  Stranglethorn Vale
+  F      41  Deadwind Pass
+  G      42  Darkshire
+  H      72  The Dark Portal
+  I      73  The Tainted Scar
+  J      74  Pool of Tears
+  K      75  Stonard
+  L     105  Mosh'Ogg Ogre Mound
+  M     116  Misty Valley
+  N     121  Tranquil Gardens Cemetery
+  O     242  Brightwood Grove
+  P     300  Misty Reed Strand
+  Q     576  Beggar's Haunt
+  R     657  The Harborage
+  S    1098  Manor Mistmantle
+  T    1437  Dreadmaul Hold
+  U    1438  Nethergarde Keep
+  V    1439  Dreadmaul Post
+  W    1440  Serpent's Coil
+  X    1441  Altar of Storms
+  Y    1457  Garrison Armory
+  Z    1777  Itharius's Cave
+  a    1778  Sorrowmurk
+  b    1780  Splinterspear Junction
+  c    1797  Stagalbog
+  d    1798  The Shifting Mire
+  e    1978  Misty Reed Post
+  f    2403  The Forbidding Sea
+  g    2517  Rise of the Defiler
+  h    2558  Deadwind Ravine
+  i    2560  Ariden's Camp
+  j    2561  The Vice
+  k    2562  Karazhan
+  l    2563  Morgan's Plot
+  m    2697  Deadman's Crossing
+  n    2938  Sleeping Gorge
+
+== Whole zone (UiMap tile range) ==
+OOCCCCCCCCCCCCCCCCCCCCFFFFFFFFFFFFBBMMMMMMMMMMMMMRRRRRRRddddddddddddddddBBBBBBBBBBBBBBBBBaaaaaaaPPPPffffffffffff
+OCCCCCCCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFMMMMMMMMMMMBBRRRRRRddddddddddddddddBBBBBBBBBBBBBBBBBaaaaaaaPPPPffffffffffff
+OCCCSSSSSSSQQQQQQQQCCFFFFFFFFFFFFFFFFBMMMMMMMMMMBBBBBBBBddddddddddddddddBBBBBBBBJJJJJJJBBaaaaaaaaPPPPPffffffffff
+OCCSSSSSSSSQQQQQQQQFFFFFFFFFFFFFFFFFFBMMMMMMMMMMBBBBBBBBddddddddddddddddBBBBBBBJJJJJJJJJJaaaaaaaaPPPPPffffffffff
+CCCSSSSSSSSQQQQQQQQFFFFFFFFFFFFFFFFFFBBBBBBBMMMMBBBBBBBBddddddddddddddddBBBBBBJJJJJJJJJJJaaaaaaaaPPPPPffffffffff
+CCCSSSSSSSSQQQQQQQQFFFFFFFFFFFFFFFFFFBBBBBBBBbbbbbBBBBBBddddddddddKKKKBBBBBBBJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+CCCSSSSSSSSQQQQQQFFFFFFFFFFFFFFFFFFFFBBBBBBBBbbbbbBBBBBBBBBBBBBdddKKKKBBBBBBBJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+CCCSSSSSSCCCQQQQQFFFFFFFFFFFFFiiiFFFFBBBBBBBBbbbbbBBBBBBBBBBBBBKKKKKKKBBBBBBBJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+GGGGSSSSSCCCQQQQQFmmmFFFFFFFFFiiiiFFFBBBBBBBBbbbbbBBBBBBBBBBBBBKKKKKKKBBBBBBBJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+GGGGGGGGCCCCCCCCCFmmmFFFFFFFFFiiiiFFFFBBBBBBBbbbbbBBBBBBBBBBBBBKKKKKKKBBBBBBJJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+GGGGGGGGCCCCCCCCCFmmmFFFFFFFFFiiiiFFFFBBBBZZZZZZBBBBBBBBBBBBBBBKKKKKKKBBBBBBJJJJJJJJJJJJJaaaaaaaaaPPPPffffffffff
+GGGGGGGGCCCCCCCCCFhhhhhhhhFFFFFiiFFFFFBBBZZZZZZZBBBBBBBBBBBBBBBKKKKKKKBBBBBBJJJJJJJJJJJJJaaaaaaaaPPPPPffffffffff
+GGGGGGGGCCCCCCCCCFhhhhhhhhhhFFFFFFFFFFBBBZZZZZZZBBBBBBBBBBBBBBBKKKKKKKBBBBBBBJJJJJJJJJJJJaaaaaaaaPPPPPffffffffff
+GGGGGGGGGCCCCCCCCFhhhhhhhhhhFFnnFFFFFFBBBZZZZZZZBBBBBBBBBBBBBBBKKKKKKKBBBBBBBBJJJJJJJJJJJaaaaaaaaPPPPPffffffffff
+GGGGGGGGGCCCCCCCCFFhhhhhhhhhFFnnFFFFFFBBZZZZZZZZBBBBBBBBBBBBBBBKKKKKKKBBBBBBBBBBJJJJJJJJBaaaaaaaPPPPPPffffffffff
+GGGGGGGGGCCCCCCCCFFhhhhhhhhhFnnnFFFFFFBBZZZZZZZZBBBBBBBBBBBBBBBAABBBBBBBBBBBBBBBBJJJJJJBBaaaaaaaPPPPPPffffffffff
+GGGGGGGGCCCCCCCCCFFFhhhhhhhFFnnFFFFFFFFFZZZZZZZBBAAAAAAAAAAAAAAAAAAAAAAABBBBBBBccccccBBBBaaaaaaaPPPPPPffffffffff
+GGGGGGGGCCCCCCCCCFFFhhhhhhnnnnnFjjjFFFFFFZZZZZZBAAAAAAAAAAAAAAAAAAAAAAAABBBBBBcccccccBBBBBBBBBBPPPPPPfffffffffff
+GGGGGGGCCCCCCCCCFFFFhhhhhFnnnnFFjjjjFFFFFFFFZTTTTTTAAAAAAAAAAAAAAAAAAAAAAABBBBcccccccBBBBBBBBBPPPPPPPfffffffffff
+GGGGGGGCCCCCCCCFFFFFhhhhhFnnnjjjjjjjjFFFFFFFFTTTTTTTTTTATAAAAAAAAAAAAAAAAAABBBcccccccBBBBBBBBPPPPPPPPfffffffffff
+GGGGGGGCCCCCCCCFFFFFFhhhhhFnnjjjjjjjjjjFFFFFFTTTTTTTTTTTTAAAAAAAAAAAAAAAAAAABBcccccccBBBBeeePPPPPPPPPfffffffffff
+CGGGGGNNNNCCCCCFFFFFFFhhhhhFFjjjjjjjjjjjFFFFATTTTTTTTTTTTAAAUUYYYUUUUUUUUUUAABcccccccBBBBeeePPPPPPPPffffffffffff
+CCCCCNNNNNCCCCCFFFFFFFhhhhhhFjjjjjjjjjjjFFFFATTTTTTTTTTTTAAUUUYYYUUUUUUUUUUUAAcccccccBBBBeeePPPPPPffffffffffffff
+CCCCCNNNNNCCCCCFFFFFFFFhhhhhFjjjjjjjjjjjFFFAATTTTTTTTTTTTAAUUUYYYUUUUUUUUUUUUAcccccccBBBBeePPPPPPPffffffffffffff
+CCCCNNNNNNCCCCCFFFFFFFFkkkkkkkkjjjjjjjjjFFFAATTTTTTTTTTTAAAUUUUUUUUUUUUUUUUUUAAccccccBBBBPPPPPPPPfffffffffffffff
+CCCCNNNNNNNCCCCCFFFFFFkkkkkkkkkkkkjjjjjjAAAAATTTTTTTTTTTAAAAUUUUUUUUUUUUUUUUUAAccccccBBBPPPPPPPfffffffffffffffff
+CCCCNNNNNNNCCCCCFFFFFlkkkkkkkkkkkkjjjjjjAAAAATTTTTTTTTTAAAAAUUUUUUUUUUUUUUUUAAAccccccBBPPPPPPPPfffffffffffffffff
+CCCCNNNNNNNCCCCCCFFFFllkkkkkkkkkkkjjjjjjAAAAATTTTTTTTTTAAAAAUUUUUUUUUUUUUUUUAAAccccPPPPPPPPPPPffffffffffffffffff
+CCCCNNNNNNNCCCCCCFFFFlllkkkkkkkkkkjjjjjjAAAAATTTTTTggggAAAAAUUUUUUUUUUUUUUUUAAAccccPPPPPPPPPPfffffffffffffffffff
+CCCCNNNNNNCCCCCCCFFFFlllkkkkkkkkkkjjjjjjAAAAATTTTTTgggggAAAAUUAAAAUUUUUUUUUAAAABBfffffffffffffffffffffffffffffff
+CCCCCCNNNCCCCCCCCFFFFFkkkkkkkkkkkkjjjjjjAAAAATTTTTggggggAAAAAAAAAAWWWUUUUUAAAAABBfffffffffffffffffffffffffffffff
+CCCCCCCCCCCCCCCCCFFFFFkkkkkkkkkkkkjjjjjFAAXXXXXAAAggggggggAAAAAAAAWWWWWWWAAAAAABBfffffffffffffffffffffffffffffff
+CCCCCCCCCCCCCCCCCCFFFFkkkkkkkkkkkkjjjjFFFXXXXXXAAAggggggggAAAAAAAAWWWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+CCCCCCCCCCCCCCCCCCFFFFkkkkkkkkkkkkjFFFFFFXXXXXXAAAggggggggAAAAAAAAWWWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+CCCCCCCCCCCCCCDDDDFFFFFFFFFFFFFFFFFFFFFFFXXXXXXAAAggggggggAAAAAAAAWWWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+CDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDFFFFFFFFFFXXXXXXAAAggggggggAAAAAAAAWWWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDFFFFFFFFFFXXXXXXAAAAAAgggggAAAAAAAAAWWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDFFFFFFFFAAAAAAAAAAAAAAAAAAAAAAAAAAAAWWWWWAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDFFFFFFFFAAAAAAAAAAAAAVVVAAAAAAAAAAAAAWWWWAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDFFFFFFAAAAAAAAAAAAAAVVVVAAAAAAAAAAAAAAAAAAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAAAAAAAAAAAAAAAAAAAVVVVVAAAAAAAAAAAAAAAAAAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAAIIIIIIIIIAAAAAAAAVVVVVAAAAAAAAAAAAAAAAAAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIAAAAAAAAVVVVVAAAAAAAAAAAAAAAAAAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIIAAAAAAAAVVVAAAAAAAAHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIIIAAAAAAAAAAAAAAAAAHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIIIIIAAAAAAAAAAAAAAHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIIIIIAAAAAAAAAAAAHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDAIIIIIIIIIIIIIIAAAAAAAAAHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIAAAAAAHHHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIAAAAHHHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIAAAHHHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIAAHHHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIAAHHHHHHHHHHHHHHHHHHAAAAAAfffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIAHHHHHHHHHHHHHHHHHHAAAAAffffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIAHHHHHHHHHHHHHHHHHHAAAAAffffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIAAAHHHHHHHHHHHHAAAAAAAAfffffffffffffffffffffffffffffffffff
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAHHHHHHHHAAAAAAAAAffffffffffffffffffffffffffffffffffff
+EDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAAAAAAAAAAAAAAAAfffffffffffffffffffffffffffffffffffff
+EEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAAAAAAAAAAAAAAAffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAAAAAAAAAAAAAffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAAAAAAAAAAAffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAAAAAAAAAffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAAffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAAAfffffffffffffffffffffffffffffffffffffffffffffffffffff
+LEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAfffffffffffffffffffffffffffffffffffffffffffffffffffffff
+LEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAAfffffffffffffffffffffffffffffffffffffffffffffffffffffff
+LEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIAffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+LEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+LEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIIIIIIIIIIIIIIIIIfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDDIIIIIIIII.......IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIIIIffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................IIIII.ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEDDDDDDDDDDDDDDDDDDDDDDDDDDDDD................Ifffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE................ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE................ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+
+== Altar of Storms (area 1441, 35 chunks) ==
+best spot: map 39.0, 32.1  world (-11283.33, -2550.0)  centroid map 38.6, 31.4
+jjAAAAATTTTT
+jjAAAAATTTTT
+jjAAAAATTTTT
+jFAA#####AAA
+FFF######AAA
+FFF######AAA
+FFF###X##AAA
+FFF######AAA
+FFF######AAA
+FFAAAAAAAAAA
+FFAAAAAAAAAA
+AAAAAAAAAAAA
+('X' = best spot)
+
+== Dreadmaul Hold (area 1437, 124 chunks) ==
+best spot: map 45.0, 15.7  world (-10916.67, -2750.0)  centroid map 44.7, 16.4
+ZZZZZZBBBBBBBBBBBB
+ZZZZZBBAAAAAAAAAAA
+ZZZZZBAAAAAAAAAAAA
+FFZ######AAAAAAAAA
+FFF##########A#AAA
+FFF############AAA
+FFA############AAA
+FFA############AAU
+FAA#####X######AAU
+FAA###########AAAU
+AAA###########AAAA
+AAA##########AAAAA
+AAA##########AAAAA
+AAA######ggggAAAAA
+AAA######gggggAAAA
+AAA#####ggggggAAAA
+XXXXXAAAggggggggAA
+XXXXXAAAggggggggAA
+XXXXXAAAggggggggAA
+('X' = best spot)
+
+== Dreadmaul Post (area 1439, 25 chunks) ==
+best spot: map 48.0, 42.5  world (-11516.67, -2850.0)  centroid map 48.2, 41.9
+AAggggggggA
+AAAAAgggggA
+AAAAAAAAAAA
+AAAAA###AAA
+AAAA####AAA
+AAA#####AAA
+AAA##X##AAA
+AAA#####AAA
+AAAA###AAAA
+AAAAAAAAAAA
+AAAAAAAAAAA
+AAAAAAAAAAA
+('X' = best spot)
+
+== Garrison Armory (area 1457, 9 chunks) ==
+best spot: map 58.0, 14.2  world (-10883.33, -3183.33)  centroid map 58.0, 14.2
+AAAAAAAAA
+AAAAAAAAA
+AAAAAAAAA
+AUU###UUU
+UUU#X#UUU
+UUU###UUU
+UUUUUUUUU
+AUUUUUUUU
+AUUUUUUUU
+('X' = best spot)
+
+== Nethergarde Keep (area 1438, 140 chunks) ==
+best spot: map 62.9, 18.7  world (-10983.33, -3350.0)  centroid map 62.9, 18.9
+AAAAAAAAAAAAAAAAAABBBBcc
+TAAAAAAAAAAAAAAAAAABBBcc
+TAAAAAAAAAAAAAAAAAAABBcc
+TAAA##YYY##########AABcc
+TAA###YYY###########AAcc
+TAA###YYY############Acc
+AAA##################AAc
+AAAA########X########AAc
+AAAA################AAAc
+AAAA################AAAc
+AAAA################AAAc
+AAAA##AAAA#########AAAAB
+AAAAAAAAAAWWW#####AAAAAB
+ggAAAAAAAAWWWWWWWAAAAAAB
+ggAAAAAAAAWWWWWWWAAAAAAf
+ggAAAAAAAAWWWWWWWAAAAAAf
+('X' = best spot)
+
+== Rise of the Defiler (area 2517, 60 chunks) ==
+best spot: map 48.0, 29.1  world (-11216.67, -2850.0)  centroid map 48.4, 29.5
+TTTTTTTTTAAAAU
+TTTTTTTTAAAAAU
+TTTTTTTTAAAAAU
+TTTT####AAAAAU
+TTTT#####AAAAU
+TTT######AAAAA
+AAA########AAA
+AAA###X####AAA
+AAA########AAA
+AAA########AAA
+AAA########AAA
+AAAAAA#####AAA
+AAAAAAAAAAAAAA
+AAAAAAVVVAAAAA
+AAAAAVVVVAAAAA
+('X' = best spot)
+
+== Serpent's Coil (area 1440, 53 chunks) ==
+best spot: map 63.9, 32.1  world (-11283.33, -3383.33)  centroid map 64.1, 32.0
+UUUUUUUUUUUUU
+UUUUUUUUUUUUU
+AAAUUUUUUUUUA
+AAA###UUUUUAA
+AAA#######AAA
+AAA#######AAA
+AAA#######AAA
+AAA###X###AAA
+AAA#######AAA
+AAAA######AAA
+AAAAA#####AAA
+AAAAAA####AAA
+AAAAAAAAAAAAA
+AAAAAAAAAAAAA
+AAAAAAAAAAAAA
+('X' = best spot)
+
+== The Dark Portal (area 72, 214 chunks) ==
+best spot: map 59.0, 56.0  world (-11816.67, -3216.67)  centroid map 58.9, 55.5
+VVVVVAAAAAAAAAAAAAAAAAAAA
+VVVVVAAAAAAAAAAAAAAAAAAAA
+VVVVVAAAAAAAAAAAAAAAAAAAA
+AVVVAAAAAAAA##########AAA
+AAAAAAAAAAA###########AAA
+AAAAAAAAAA############AAA
+AAAAAAAA##############AAA
+AAAAA#################AAA
+AAA###################AAA
+AAA###################AAA
+AAA##########X########AAA
+IAA###################AAA
+IIAA##################AAA
+IIIA##################AAA
+IIIA##################AAA
+IIIAAA############AAAAAAA
+IIIIAAAA########AAAAAAAAA
+IIIIAAAAAAAAAAAAAAAAAAAAf
+IIIIAAAAAAAAAAAAAAAAAAAff
+IIIIAAAAAAAAAAAAAAAAAffff
+('X' = best spot)
+
+== The Tainted Scar (area 73, 600 chunks) ==
+best spot: map 38.1, 67.9  world (-12083.33, -2516.67)  centroid map 37.6, 67.5
+DDDFFFFFFFFAAAAAAAAAAAAAVVVAA
+DDDFFFFFFAAAAAAAAAAAAAAVVVVAA
+DDDAAAAAAAAAAAAAAAAAAAVVVVVAA
+DDDAA#########AAAAAAAAVVVVVAA
+DDDA##########AAAAAAAAVVVVVAA
+DDDA###########AAAAAAAAVVVAAA
+DDDA############AAAAAAAAAAAAA
+DDDA##############AAAAAAAAAAA
+DDDA##############AAAAAAAAAAA
+DDDA##############AAAAAAAAAHH
+DDD################AAAAAAHHHH
+DDD##################AAAAHHHH
+DDD###################AAAHHHH
+DDD####################AAHHHH
+DDD#####################AAHHH
+DDD######################AHHH
+DDD######################AHHH
+DDD######################AAAH
+DDD#######################AAA
+DDD#######################AAA
+DDD###########X###########AAA
+DDD#######################AAA
+DDD#######################AAA
+DDD#######################AAA
+DDD#######################AAA
+DDD#######################AAA
+DDD#######################AAf
+DDD#######################AAf
+DDD#######################Aff
+DDD#######################fff
+DDD#######################fff
+DDD#########.......######ffff
+DDD................######ffff
+DDD................######ffff
+DDD................######ffff
+DDD................######ffff
+DDD................######ffff
+DDD................######ffff
+DDD................#####.ffff
+DDD................#fffffffff
+EEE................ffffffffff
+EEE................ffffffffff
+EEE................ffffffffff
+('X' = best spot)

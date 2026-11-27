@@ -1,0 +1,508 @@
+Alterac Mountains (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A      28  Western Plaguelands
+  B      36  Alterac Mountains
+  C      45  Arathi Highlands
+  D      47  The Hinterlands
+  E      85  Tirisfal Glades
+  F     130  Silverpine Forest
+  G     152  The Bulwark
+  H     153  Ruins of Lordaeron
+  I     172  Fenris Isle
+  J     193  Ruins of Andorhal
+  K     196  Uther's Tomb
+  L     197  Sorrow Hill
+  M     201  Gahrron's Withering
+  N     202  The Writhing Haunt
+  O     213  Deep Elem Mine
+  P     227  Valgan's Field
+  Q     231  Beren's Peril
+  R     232  The Dawning Isles
+  S     233  Ambermill
+  T     237  The Decrepit Ferry
+  U     238  Malden's Orchard
+  V     267  Hillsbrad Foothills
+  W     272  Tarren Mill
+  X     275  Durnholde Keep
+  Y     278  Lordamere Internment Camp
+  Z     279  Dalaran
+  a     280  Strahnbrad
+  b     281  Ruins of Alterac
+  c     282  Crushridge Hold
+  d     283  Slaughter Hollow
+  e     284  The Uplands
+  f     286  Hillsbrad Fields
+  g     348  Aerie Peak
+  h     349  Wildhammer Keep
+  i     813  The Bulwark
+  j     927  The Shining Strand
+  k    1056  Darrow Hill
+  l    1057  Thoradin's Wall
+  m    1338  Lordamere Lake
+  n    1339  Lordamere Lake
+  o    1357  Gallows' Corner
+  p    1677  Gavin's Naze
+  q    1678  Sofera's Naze
+  r    1679  Corrahn's Dagger
+  s    1680  The Headland
+  t    1681  Misty Shore
+  u    1682  Dandred's Fold
+  v    1683  Growless Cave
+  w    1684  Chillwind Point
+  x    1857  Thoradin's Wall
+  y    1880  Featherbeard's Hovel
+  z    2297  Darrowmere Lake
+  0    3197  Chillwind Camp
+  1    3486  Ravenholdt Manor
+  2   17707  Old Dalaran Ruins
+
+== Whole zone (UiMap tile range) ==
+FFFFFFFFFFFFEEEEHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEGGGGiiiiiiiAAAJJJJJJJJJJJJJJJJJJNNNNNNNNNNMM
+FFFFFFFFFFFFFEEEHHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEGGGGiiiiiiiAAAJJJJJJJJJJJJJJJJJJJNNNNNNNNNMM
+FFFFFFFFFFFFFFFjjHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEGGGGiiiiiiAAAAJJJJJJJJJJJJJJJJJJJNNNNNNNNNMz
+UUUUFFFFFFFFFFjjjjHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEEEAAiiiiiiAAAAJJJJJJJJJJJJJJJJJJJNNNNNNNNNzz
+UUUUFFFFFFFFFjjjjjHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAAJJJJJJJJJJJJJJJJJJJNNNNNNNNzzz
+UUUUFFFFFFFFjjjjjjjHHHHHHHHHHHHBBBeeeeeBEEEEEEEEEEEEAAAAAAAAAAAAAAJJJJJJJJJJJJJJJJJJJNNNNNNNzzzz
+UUUUFFFFFjjjjjjjjjjHHHHHHHHHHHHnnBeeeeeeeeBAAAAAAAAAAAAAAAAAAAAAAAJJJJJJJJJJJJJJJJJJJNNNNNNzzzzz
+UUFFFFFjjjjjjjmmmmmmHHHHHHHHHHnnnneeeeeuuuuuuuuAAAAAAAAAAAAAAAAAAAAJJJJJJJJJJJJJJJJJJNNNNNzzzzzz
+FFFFjjjjjjjjjjmmmmmmmmmHHHHHnnnnnneeeeuuuuuuuuueeeeAAAAAAAAAAAAAAAAAJJJJJJJJJJJJJJJJLNNNNzzzzzzz
+FjjjjjjjjjjjjmmmmmmmmmmmnnnnnnnnnnneeuuuuuuuuuueeeeeeAeeAAAAAAAAAAAAAJJJJJJJJJJJJJLLLLNNzzzzzzzz
+jjjjjjjjmmmmmmmmmmmmmmmmnnnnnnnnnnnnnnuuuuuuuuueeeeeeeeeAAAAAAAAAAAAAAJJJJJJJJJJJLLLLLLLzzzzzzzz
+jjjjjjjmmmmmmmmmmmRRRRRRnnnnnnnnnnnnnnnuuuuuuuueeeeeeeeeAAAAAAAAAAAAAAAJJJJJJJJJJLLLLLLLzzzzzzzz
+jjjjjjmmmmmmmmIIIIRRRRRRnnnnnnnnnnnnnnnuuuuuuuueeeeeeeeeeAAAAAAAAAAAAAAAAAAAAJJJLLLLLLLLLzzzzzzz
+jjjjjmmmmmmIIIIIIIIIRRRRRRRnnnnnnnnnnnnuuuuuuuueeeeeeeeeeAAAAAAAAAAAAAAAAAAAALLLLLLLLLLLLLzzzzzz
+mmmmmmmmmIIIIIIIIIIIIRRRRRRnnnnnnnnnnnnuuuuuuuueeeeeeeeeeeAAAAAAAAAAAAAAAAAAALLLLLLLLKKLLLLzzzzz
+mmmmmmmmIIIIIIIIIIIIIRRRRRRnnnnnnnnnnnuuuuuuueeeeeeeeeeeeeeAAAAAAAAAAAAAAAAAALLLLLLLLKKLLLLLLzzz
+mmmmmmmIIIIIIIIIIIIIIRRRRRRRnnnnnnnnnneuuuuueeeeeeeeeeeeeeeBAAAAAAAAAAAAAAAAALLLLLLLLKKKLLLLLLzz
+mmmmmmIIIIIIIIIIImmmmmRRRRRRRnnnnnnnneeeuuuueeeeeeeeeeeeeeeeAAAAAAAAAAAAAAAAALLLLLLLLKKKLLLLLLLL
+PmmmmmIIIIIIIIIIImmmmmmRRRRRRnnnnnnneeeeeuuueeeedeeeeeeeeeeeBAAAAAAAAAAAA0000LLLLLLLLKKKKLLLLLLL
+PmmmmmIIIIIIIIIIImmmmmmmRRRRRnnnnnneeeeeeeddddddddeeeeeeeeeeBAAAAAAAAAAAA000000wLLLLLKKKKLLLLLLL
+PmmmmmmIIIIIIIIIImmmmmmmRRRRRRnnnneeeeebbdddddddddeeeeeeeeeeeBAAAAAAAAAAA000000wwALLLKKKKLLLLLLA
+PmmmmmmIIIIIIIIIImmmmmmmRRRRRRRnnneeeebbbddddddddddeeeeeeeeeeeAAAAAAAAAAA000000wwAAALLLLLLLLAAAA
+TmmmmmmmIIIIIIIImmmmmmmmRRRRRRRnnnttttbbbbdddddddddeeeeeeeeeeeeAAAAAAAAABBBwwwwwwAAAAAAAAAAAAAAA
+TmmmmmmmIIIIIIIImmmmmmmRRRRRRRRnnttttbbbbbbbbddddddcceeeeeeeeeeBBBBBBBBBBBBwwwBwwAAAAAAAAAAAAAAA
+TmmmmmmmIIIIIIIImmmmmmRRRRRRRRRnttttbbbbbbbbbbddddcccceaaaaaaaaBBBBBBBBBBBBwwBBBAAAAAAAAAAAAAAAA
+TTmmmmmmmIIIIIIIImmmmRRRRRRRRRntttttbbbbbbbbbbdddccccccaaaaaaaaBBBBBBBBBBBBwwBBBAAAAAAAAAAAAAAAA
+TTmmmmmmmIIIIIIIIIIIIIRRRRRnnntttttbbbbbbbbbbbddcccccccaaaaaaaaBBBBBBBBBBwwwwBBBBBBBAAAAAAAAAAAA
+TTTmmmmmmIIIIIIIIIIIIIIRRRnnntttttbbbbbbbbbbbbbccccccccaaaaaaaaBBBBBBBBBwwwwwBBBBBBBBAAAAAAAAAAA
+TTTTmmmmmmIIIIIIIIIIIIInnnntttttttbbbbbbbbbbbbbbcccccccaaaaaaaaBBBBBBBBwwwwwwwBBBBBBBAAAAAAAAAAD
+TTTTFFmmmmmIIIIIIIIIIIInnnttttttbbbbbbbbbbbbbbbbbccccoaaaaaaaaaBBBBBBBwwwwwwwwBBBBBBBAAAADDDDDDD
+FFFFFFFmmmmmmIIIIIIInnnnn222tttbbbbbbbbbbbbbbbbbbbcoooaaaaaaaBBBBBBBBBwwwwwwwwwBBBBBBADDDDDDDDDD
+FFFFFFFFFFmmmmmmZZZZZZZ222222ttbbbbbbbbbbbbbbbbbbooooooaaaaaBBBBBBBBBBwwwwwwwwwwBBBBBDDDDDDDDDDD
+FFFFFFFFFFmmmmmmZZZZZZZ2222222tbbbbbbbbbbbbbbbbboooooooooooBBBBBBBBBBBwwwwwwwwwwBBBBBDDDDDDDDDDD
+FFFFFFFFFFFmmmmmZZZZZZZ22222222bbbbbbbbbbbbbbboooooooooooBBBBBBBBBBBBBwwwwwwwwwwBBBBDDDDDDDDDDDD
+FFFFFFFFFFFFmmmFZZZZZZZZZ222222bbbbbbbbbbbbbboooooooooooBBBBBBBBBBBBBBwwwwwwwwwwBBBBDDDDDDDDDDDD
+OOFFFFFFFFFFFFFFZZZZZZZZZZ22222bbbbbbbbbbbbbooooooooooqBBBBBBBBBBBBBBBwwwwwwwwwBBBBBDDDDDDgggggg
+OOFFFFFFFFFFFFFFZZZZZZZZZZZ2222bbbbbbbbbbbbboooooooooqqqBBBBBBBBBBBBBBwwwwwwwwwBBBBBDDDDDggggghh
+OOFFFFFFFFFFFFFZZZZZZZZZZZZZ222bbbbbbbbbbbvvvoooooooBqqqqqBBBBBBBBBBBBwwwwwwwwwwBBBBBDDDDggggghh
+OOFFFFFFFFFFFFFZZZZZZZZZZZZZZ222bbbbbbvvvvvvvvoooooBBqqqqqqBBVVVVVBBBBwwwwwwwwwwBBBBBDDDgggggghg
+OFFFFFFFFFFFFFFZZZZZZZZZZZZZZ22Z2bbbbbvvvvvvvvvoooBBBqqqqqqqVVVVVVVBBBwwwwwwwwwwBBBBBDDDgggggghh
+FFFFFFFFFFFFFFFZZZZZZZZZZZZZZZ2222bbbbvvvvvvvvvrrBBBBBqqqqqqVVVVVVVVBBBwwwwwwwwBBBBBBDDDgggggggg
+FFFFFFFFFFFFFFFZZZZZZZZZZZZZZZ222222vvvvvvvvvvvrrrBBBVVqqqqqVVVVVVVVVBBBBBBwwwBBBBBBBDDDgggggggg
+FFFFFFFFFFFFFFFFZZZZZZZZZZZZZZ222222vvvvvvvvvvrrrrrBVVVqqqqqVVVVVVVVVVBBBBBBBBBBBBBBBVDDgggggggg
+FFFFFFFFFFFFFFFFFZZZZZZZZZZZZZZZZZ22vvvvvvvvvrrrrrrVVVVVqqqVVVVVVVVVVVVVBBBBBBBBBBBBBVDDDDDDDDDD
+FFFFFFFFFFFFFFFFFZZZZZZZZZZZZZZZZZZpvvvvvvvvrrrrrrrVVVVWWWWWWWVVVVVVVVVVVBBBB11BBBBBBVDDDDDDDyyy
+FFFFFFSSSSSSFFFFFFZZZZZZZZZZZZZZZZZppvvvvvvrrrrrrrrVVVWWWWWWWWWVVVVVVVVVVVV11111BBBBBVDDDDDDDyyy
+FSSSSSSSSSSSSFFFFFZZZZZZZZZZZZZZZpppppppsssrrrrrrrrVVVWWWWWWWWWWVVVVVVVVVVV1111111BBBVDDDDDDDyyy
+SSSSSSSSSSSSSSFFFFZZZZZZZZZZZZZZZpppppppssssrrrrrrrrVVWWWWWWWWWWWVVVVVVVVVVV111111BBBVDDDDDDDyyy
+SSSSSSSSSSSSSSFFFFFZZZZZZZZZZZZZZpppppppssssrrrrrrrrVVWWWWWWWWWWWVVVVVVVVVVVV11111VVVVDDDDDDDDDD
+SSSSSSSSSSSSSSFFFFYZZZZZZZZZZZZfpppppppssssssrrrrrrrVVWWWWWWWWWWWVVVVVVVVVVVVV111VVVVVDDDDDDDDDD
+SSSSSSSSSSSSSSFFYYYYYZZZZZZZZZffppppppsssssssrrrrrrrVVWWWWWWWWWWWVVVVVVVVVVVVVV1VVVVVVDDDDDDDDDD
+SSSSSSSSSSSSSSFFYYYYYYYYZZZZZZffpppppfsssssssrrrrrrrVVWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVDDDDDDDDDD
+SSSSSSSSSSSSSSFFFFYYYYYYYYYZZZffppppffsssssskkkkrrrrVVWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVDDDDDDDDD
+SSSSSSSSSSSSSFFFFFYYYYYYYYYfffffffffffsssssskkkkrrrVVVWWWWWWWWWWWVVVVVVVVVXXXXXXVVVVVVVDDDDDDDDD
+SSSSSSSSSSSSFFFFFFFYYYYYYYfffffffffffffssssskkkkkkkVVVVWWWWWWWWWVVVVVVVVVXXXXXXXXVVVVVVVVVVVCCCC
+SSSSSSSSSSSSFFFFFFFYYYYYYffffffffffffffsssskkkkkkkkVVVVVVVVVVVVVVVVVVVVXXXXXXXXXXXVVVVVVVVVVCCCC
+SSSSSSSSSSSFFFFFFFFFYYYYffffffffffffffffssskkkkkkkkVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXVVVVVVVVVCCCC
+FFQSSSSSSSFFFFFFFFFFVVVffffffffffffffffffkkkkkkkkkVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXVVVVCCCCC
+FFQQQQQFFFFFFFFFFFFFVVVffffffffffffffffffkkkkkkkkkVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXXVllCCCCCC
+FFQQQQQFFFFFFFFFFFVVVVVfffffffffffffffffVVkkkkkkkVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXXXllllCCCCC
+FFQQQQQQFFFFFFFFFVVVVVffffffffffffffffffVVVVkkkkVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXXXllllCCCCC
+FFQQQQQQFFFFFFFFVVVVVVfffffffffffffffffVVVVVVVVVVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXXXllxxCCCCC
+FFQQQQQQQFFFFFFVVVVVVVfffffffffffffffffVVVVVVVVVVVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXXllxxCCCCCC
+FFFFFFFFFFFFFFVVVVVVVVfffffffffffffffffVVVVVVVVVVVVVVVVVVVVVVVVVVVVXXXXXXXXXXXXXXXXXXllxxxCCCCCC
+
+== Chillwind Point (area 1684, 152 chunks) ==
+best spot: map 79.8, 52.7  world (516.67, -1450.0)  centroid map 79.5, 53.2
+AAAAAAAAAALLLLLLL
+AAAAAAAAAALLLLLLL
+AAAAAA0000LLLLLLL
+AAAAAA000000#LLLL
+AAAAAA000000##ALL
+AAAAAA000000##AAA
+AAAAABBB######AAA
+BBBBBBBB###B##AAA
+BBBBBBBB##BBBAAAA
+BBBBBBBB##BBBAAAA
+BBBBBB####BBBBBBB
+BBBBB#####BBBBBBB
+BBBB#######BBBBBB
+BBB########BBBBBB
+BBB#########BBBBB
+BBB##########BBBB
+BBB#####X####BBBB
+BBB##########BBBB
+BBB##########BBBB
+BBB#########BBBBB
+BBB#########BBBBB
+BBB##########BBBB
+BBB##########BBBB
+BBB##########BBBB
+VBBB########BBBBB
+VVBBBBBB###BBBBBB
+VVVBBBBBBBBBBBBBB
+VVVVVBBBBBBBBBBBB
+VVVVVVBBBB11BBBBB
+('X' = best spot)
+
+== Corrahn's Dagger (area 1679, 83 chunks) ==
+best spot: map 47.6, 79.5  world (16.67, -550.0)  centroid map 47.1, 79.1
+bbvvvoooooooBqq
+vvvvvvoooooBBqq
+vvvvvvvoooBBBqq
+vvvvvvv##BBBBBq
+vvvvvvv###BBBVV
+vvvvvv#####BVVV
+vvvvv######VVVV
+vvvv#######VVVV
+vvv########VVVW
+sss########VVVW
+ssss####X###VVW
+ssss########VVW
+sssss#######VVW
+sssss#######VVW
+sssss#######VVW
+sssskkkk####VVW
+sssskkkk###VVVW
+sssskkkkkkkVVVV
+ssskkkkkkkkVVVV
+ssskkkkkkkkVVVV
+('X' = best spot)
+
+== Crushridge Hold (area 282, 39 chunks) ==
+best spot: map 51.2, 42.0  world (716.67, -650.0)  centroid map 51.2, 42.8
+ddddddeeeeeeee
+dddddddeeeeeee
+dddddddeeeeeee
+bdddddd##eeeee
+bbdddd####eaaa
+bbddd######aaa
+bbdd###X###aaa
+bbb########aaa
+bbbb#######aaa
+bbbbb####oaaaa
+bbbbbb#oooaaaa
+bbbbbooooooaaa
+bbbboooooooooo
+bboooooooooooB
+('X' = best spot)
+
+== Dalaran (area 279, 263 chunks) ==
+best spot: map 17.9, 70.5  world (183.33, 283.33)  centroid map 18.1, 70.1
+IIIIIIIIIIInnnntttttttbbbb
+IIIIIIIIIIInnnttttttbbbbbb
+mIIIIIIInnnnn222tttbbbbbbb
+mmmm#######222222ttbbbbbbb
+mmmm#######2222222tbbbbbbb
+mmmm#######22222222bbbbbbb
+mmmF#########222222bbbbbbb
+FFFF##########22222bbbbbbb
+FFFF###########2222bbbbbbb
+FFF#############222bbbbbbb
+FFF##############222bbbbbb
+FFF##############22#2bbbbb
+FFF###############2222bbbb
+FFF###############222222vv
+FFFF#######X######222222vv
+FFFFF#################22vv
+FFFFF##################pvv
+FFFFFF#################ppv
+SFFFFF###############ppppp
+SSFFFF###############ppppp
+SSFFFFF##############ppppp
+SSFFFFY############fpppppp
+SSFFYYYYY#########ffpppppp
+SSFFYYYYYYYY######ffpppppf
+SSFFFFYYYYYYYYY###ffppppff
+SFFFFFYYYYYYYYYfffffffffff
+FFFFFFFYYYYYYYffffffffffff
+FFFFFFFYYYYYYfffffffffffff
+('X' = best spot)
+
+== Dandred's Fold (area 1682, 87 chunks) ==
+best spot: map 40.5, 17.0  world (1183.33, -350.0)  centroid map 40.5, 16.4
+EEEEEEEEEEEEEEEE
+eeeeeBEEEEEEEEEE
+eeeeeeeeBAAAAAAA
+eeeee########AAA
+eeee#########eee
+nee##########eee
+nnnn#########eee
+nnnnn########eee
+nnnnn###X####eee
+nnnnn########eee
+nnnnn########eee
+nnnn#######eeeee
+nnnne#####eeeeee
+nnneee####eeeeee
+nneeeee###eeeede
+neeeeeeedddddddd
+eeeeebbddddddddd
+eeeebbbddddddddd
+('X' = best spot)
+
+== Gallows' Corner (area 1357, 77 chunks) ==
+best spot: map 50.0, 56.2  world (450.0, -616.67)  centroid map 50.0, 56.6
+bbbbbddcccccccaaaaaaa
+bbbbbbccccccccaaaaaaa
+bbbbbbbcccccccaaaaaaa
+bbbbbbbbcccc#aaaaaaaa
+bbbbbbbbbc###aaaaaaaB
+bbbbbbbb######aaaaaBB
+bbbbbbb###########BBB
+bbbbb###########BBBBB
+bbbb#####X#####BBBBBB
+bbb##########qBBBBBBB
+bbb#########qqqBBBBBB
+bvvv#######BqqqqqBBBB
+vvvvv#####BBqqqqqqBBV
+vvvvvv###BBBqqqqqqqVV
+vvvvvvrrBBBBBqqqqqqVV
+vvvvvvrrrBBBVVqqqqqVV
+vvvvvrrrrrBVVVqqqqqVV
+('X' = best spot)
+
+== Gavin's Naze (area 1677, 46 chunks) ==
+best spot: map 32.1, 81.2  world (-16.67, -116.67)  centroid map 32.4, 82.0
+Z222222vvvvvvv
+Z222222vvvvvvv
+ZZZZZ22vvvvvvv
+ZZZZZZ#vvvvvvv
+ZZZZZZ##vvvvvv
+ZZZZ#######sss
+ZZZZ#######sss
+ZZZZ##X####sss
+ZZf#######ssss
+Zff######sssss
+Zff#####fsssss
+Zff####ffsssss
+fffffffffsssss
+ffffffffffssss
+ffffffffffssss
+('X' = best spot)
+
+== Growless Cave (area 1683, 73 chunks) ==
+best spot: map 39.3, 68.8  world (216.67, -316.67)  centroid map 39.2, 69.1
+bbbbbbbbbbbbooooo
+bbbbbbbbbbboooooo
+bbbbbbbbbbboooooo
+bbbbbbbbb###ooooo
+bbbbb########oooo
+bbbbb#########ooo
+2bbbb#########rrB
+222#####X#####rrr
+222##########rrrr
+Z22#########rrrrr
+ZZp########rrrrrr
+ZZpp######rrrrrrr
+pppppppsssrrrrrrr
+pppppppssssrrrrrr
+pppppppssssrrrrrr
+('X' = best spot)
+
+== Lordamere Internment Camp (area 278, 49 chunks) ==
+best spot: map 15.5, 90.2  world (-183.33, 350.0)  centroid map 15.5, 89.7
+FFFFFZZZZZZZZZZZZ
+SFFFFZZZZZZZZZZZZ
+SFFFFFZZZZZZZZZZZ
+SFFFF#ZZZZZZZZZZZ
+SFF#####ZZZZZZZZZ
+SFF########ZZZZZZ
+SFFFF#########ZZZ
+FFFFF###X#####fff
+FFFFFF#######ffff
+FFFFFF######fffff
+FFFFFFF####ffffff
+FFFFFFFVVVfffffff
+FFFFFFFVVVfffffff
+FFFFFVVVVVfffffff
+('X' = best spot)
+
+== Misty Shore (area 1681, 46 chunks) ==
+best spot: map 28.6, 43.8  world (683.33, -16.67)  centroid map 28.0, 42.9
+mRRRRRnnnnnneeeeee
+mRRRRRRnnnneeeeebb
+mRRRRRRRnnneeeebbb
+mRRRRRRRnnn####bbb
+RRRRRRRRnn####bbbb
+RRRRRRRRn####bbbbb
+RRRRRRRn#####bbbbb
+RRRRnnn#####bbbbbb
+RRRnnn###X#bbbbbbb
+nnnn#######bbbbbbb
+nnn######bbbbbbbbb
+nn222###bbbbbbbbbb
+222222##bbbbbbbbbb
+2222222#bbbbbbbbbb
+22222222bbbbbbbbbb
+ZZ222222bbbbbbbbbb
+ZZZ22222bbbbbbbbbb
+('X' = best spot)
+
+== Ravenholdt Manor (area 3486, 29 chunks) ==
+best spot: map 83.3, 79.5  world (16.67, -1550.0)  centroid map 83.6, 78.9
+BBBwwwBBBBBBB
+BBBBBBBBBBBBB
+BBBBBBBBBBBBB
+VBBBB##BBBBBB
+VVV#####BBBBB
+VVV#######BBB
+VVVV##X###BBB
+VVVVV#####VVV
+VVVVVV###VVVV
+VVVVVVV#VVVVV
+VVVVVVVVVVVVV
+VVVVVVVVVVVVV
+VVXXXXXXVVVVV
+('X' = best spot)
+
+== Ruins of Alterac (area 281, 227 chunks) ==
+best spot: map 36.9, 50.9  world (550.0, -250.0)  centroid map 36.7, 50.1
+Rnnnnnnnneeeuuuueeeeeeeee
+Rnnnnnnneeeeeuuueeeedeeee
+Rnnnnnneeeeeeeddddddddeee
+RRnnnneeeee##dddddddddeee
+RRRnnneeee###ddddddddddee
+RRRnnntttt####dddddddddee
+RRRnntttt########ddddddcc
+RRRntttt##########ddddccc
+RRnttttt##########dddcccc
+nnttttt###########ddccccc
+nttttt#############cccccc
+tttttt##############ccccc
+tttt#################cccc
+ttt###################coo
+2tt########X#########oooo
+22t#################ooooo
+222###############ooooooo
+222##############oooooooo
+222#############ooooooooo
+222#############ooooooooo
+222###########vvvoooooooB
+Z222######vvvvvvvvoooooBB
+Z22Z2#####vvvvvvvvvoooBBB
+ZZ2222####vvvvvvvvvrrBBBB
+ZZ222222vvvvvvvvvvvrrrBBB
+ZZ222222vvvvvvvvvvrrrrrBV
+ZZZZZZ22vvvvvvvvvrrrrrrVV
+('X' = best spot)
+
+== Slaughter Hollow (area 283, 52 chunks) ==
+best spot: map 45.2, 34.8  world (850.0, -483.33)  centroid map 45.3, 34.0
+uuuuuuueeeeeeeee
+euuuuueeeeeeeeee
+eeuuuueeeeeeeeee
+eeeuuueeee#eeeee
+eeee########eeee
+ebb#########eeee
+bbb##########eee
+bbbb####X####eee
+bbbbbbb######cce
+bbbbbbbb####cccc
+bbbbbbbb###ccccc
+bbbbbbbb##cccccc
+bbbbbbbbbccccccc
+bbbbbbbbbbcccccc
+bbbbbbbbbbbcccco
+('X' = best spot)
+
+== Sofera's Naze (area 1678, 41 chunks) ==
+best spot: map 57.1, 65.2  world (283.33, -816.67)  centroid map 57.1, 65.8
+oooooooooBBBB
+oooooooBBBBBB
+ooooooBBBBBBB
+oooo#BBBBBBBB
+ooo###BBBBBBB
+ooB#####BBBBB
+oBB######BBVV
+BBB###X###VVV
+BBBB######VVV
+BBBVV#####VVV
+rBVVV#####VVV
+rVVVVV###VVVV
+rVVVVWWWWWWWV
+rVVVWWWWWWWWW
+rVVVWWWWWWWWW
+('X' = best spot)
+
+== Strahnbrad (area 280, 61 chunks) ==
+best spot: map 59.5, 43.8  world (683.33, -883.33)  centroid map 59.7, 44.3
+eeeeeeeeeeeAAAA
+eeeeeeeeeeeeAAA
+cceeeeeeeeeeBBB
+ccce########BBB
+cccc########BBB
+cccc########BBB
+cccc###X####BBB
+cccc########BBB
+cco#########BBB
+ooo#######BBBBB
+oooo#####BBBBBB
+ooooooooBBBBBBB
+ooooooBBBBBBBBB
+oooooBBBBBBBBBB
+('X' = best spot)
+
+== The Headland (area 1680, 55 chunks) ==
+best spot: map 39.3, 86.6  world (-116.67, -316.67)  centroid map 39.3, 86.7
+2vvvvvvvvvrrr
+pvvvvvvvvrrrr
+ppvvvvvvrrrrr
+ppppp###rrrrr
+ppppp####rrrr
+ppppp####rrrr
+pppp######rrr
+ppp#######rrr
+ppf###X###rrr
+pff######kkkk
+fff######kkkk
+ffff#####kkkk
+ffff####kkkkk
+fffff###kkkkk
+ffffffkkkkkkk
+ffffffkkkkkkk
+fffffVVkkkkkk
+('X' = best spot)
+
+== The Uplands (area 284, 225 chunks) ==
+best spot: map 48.8, 22.3  world (1083.33, -583.33)  centroid map 49.1, 23.1
+HHHEEEEEEEEEEEEEEEEEEGGGGiiiiiiAAAA
+HHEEEEEEEEEEEEEEEEEEEEEAAiiiiiiAAAA
+HEEEEEEEEEEEEEEEEEEEEEAAAAAAAAAAAAA
+BBB#####BEEEEEEEEEEEEAAAAAAAAAAAAAA
+nnB########BAAAAAAAAAAAAAAAAAAAAAAA
+nnn#####uuuuuuuuAAAAAAAAAAAAAAAAAAA
+nnn####uuuuuuuuu####AAAAAAAAAAAAAAA
+nnnn##uuuuuuuuuu######A##AAAAAAAAAA
+nnnnnnnuuuuuuuuu#########AAAAAAAAAA
+nnnnnnnnuuuuuuuu#########AAAAAAAAAA
+nnnnnnnnuuuuuuuu##########AAAAAAAAA
+nnnnnnnnuuuuuuuu##########AAAAAAAAA
+nnnnnnnnuuuuuuuu###########AAAAAAAA
+nnnnnnnuuuuuuu####X#########AAAAAAA
+nnnnnnn#uuuuu###############BAAAAAA
+nnnnnn###uuuu################AAAAAA
+nnnnn#####uuu####d###########BAAAAA
+nnnn#######dddddddd##########BAAAAA
+nnn#####bbddddddddd###########BAAAA
+nnn####bbbdddddddddd###########AAAA
+nnnttttbbbbddddddddd############AAA
+nnttttbbbbbbbbddddddcc##########BBB
+nttttbbbbbbbbbbddddcccc#aaaaaaaaBBB
+tttttbbbbbbbbbbdddccccccaaaaaaaaBBB
+ttttbbbbbbbbbbbddcccccccaaaaaaaaBBB
+tttbbbbbbbbbbbbbccccccccaaaaaaaaBBB
+('X' = best spot)

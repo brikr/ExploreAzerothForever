@@ -1,0 +1,420 @@
+Darkshore (Kalimdor), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A     148  Darkshore
+  B     331  Ashenvale
+  C     361  Felwood
+  D     411  Bathran's Haunt
+  E     412  The Ruins of Ordil'Aran
+  F     414  The Zoram Strand
+  G     442  Auberdine
+  H     443  Ruins of Mathystra
+  I     444  Tower of Althalaxx
+  J     445  Cliffspring Falls
+  K     446  Bashal'Aran
+  L     447  Ameth'Aran
+  M     448  Grove of the Ancients
+  N     449  The Master's Glaive
+  O     450  Remtravel's Excavation
+  P     452  Mist's Edge
+  Q     453  The Long Wash
+  R     454  Wildbend River
+  S     455  Blackwood Den
+  T     456  Cliffspring River
+  U     493  Moonglade
+  V     616  Mount Hyjal
+  W     618  Winterspring
+  X     656  Lake Elune'ara
+  Y     702  Rut'theran Village
+  Z    1761  Deadwood Village
+  a    1762  Felpaw Village
+  b    1763  Jaedenar
+  c    1764  Bloodvenom River
+  d    1765  Bloodvenom Falls
+  e    1766  Shatter Scar Vale
+  f    1767  Irontree Woods
+  g    1769  Timbermaw Hold
+  h    1997  Bloodvenom Post 
+  i    1998  Talonbranch Glade 
+  j    2077  Twilight Vale
+  k    2078  Twilight Shore
+  l    2241  Frostsaber Rock
+  m    2243  Timbermaw Post
+  n    2246  Frostfire Hot Springs
+  o    2322  The Veiled Sea
+  p    2325  The Veiled Sea
+  q    2326  The Veiled Sea
+  r    2361  Nighthaven
+  s    2362  Shrine of Remulos
+  t    2363  Stormrage Barrow Dens
+  u    2457  Nightsong Woods
+  v    2478  Morlos'Aran
+  w    2479  Emerald Sanctuary
+  x    2480  Jadefire Glen
+  y    2481  Ruins of Constellas
+  z    2618  Jadefire Run
+  0   16848  Elderwild
+  1   16849  Summit of Eternity
+  2   16853  Tainted Foothills
+  3   16866  Dae'gun
+  4   16867  Shrine of Aviana
+  5   16868  Mourning's Rest
+  6   17050  Felblood Scar
+  7   17144  Malorne's Retreat
+  8   17145  Cradle of Tranquility
+
+== Whole zone (UiMap tile range) ==
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooYYYYYYYYooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooYYYYYYYYoooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooYYYYYYoooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqPPqqqqqqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooYYYYoooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqPPPqqqqqqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqPPPqqqPPPPPPPPqqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqPPPPqqqPPPPPPPPPqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqPPPPPPPPPPPPPPPPqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqPPPPPPPPPPPPPPPPqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqPPPPPPPPPPPPPPPPPPqqqqqqqqqqqqqqqqqqqUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUrrrrUUUUUUUUUUUUUUUUUUUU............llll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUrrrrrrrrUUUUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUrrrrrrrrrrrUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUrrrrrrrrrrrrUUUUUUUUUUUUU............llll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqPPPPPqqqqqPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUrrrrrrrrrrrrUUUUUUUUUUUUUU............llll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUrrrrrrrrrrrUUUUUUUUUUUUUUU...........Wllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUrrrrrrrrrrUUUUUUUUUUUUUUUU...........Wllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUsssssUUUrrrrrrrrXXXXUUUUUUUUUUUUUU..........WWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUssssssUUrrrrrrrrXXXXXUUUUUUUUUUUUU..........WWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUssssssUUUrrrrrrrrXXXXXXXUUUUUUUUUU.........WWWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUssssssUUUrrrrrrrrXXXXXXXttttttUUUU.........WWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUsssssUUUUrrrrrrrrXXXXXXttttttttUUU........WWWWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUXXXXrrrXrrrXXXXXXttttttttttUU........WWWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUXXXXXXXXXXXXXXXXXttttttttttUU.......WWWWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUXXXXXXXXXXXXXXXXXttttttttttUU.......WWWWWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUXXXXXXXXXXXXXXXXXXtttttttttUU.......WWWWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUXXXXXXXXXXXXXXttttttttUU.......WWWWWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUXXXXXXXXXXXXXXtttttttttU.......WWWWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUXXXXXXXXXXXXtttttttttU........WWWWllll
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUXXXXXXXXXtttttttttU.........WWWllll
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUXXXXXXXXUtttttttttU.........WWWllll
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPHHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUXXXXUUUUUttttttttUU..........WWllll
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPTTTTTPPPAAAAAAHHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUXXXXUUUUUUUUUUUUUUU............WWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPTTTTTPPPAAAAAAHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUXXXXUUUUUUUUUUUUUUU.............WWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPAAPPPAAAPPPPPTTTTTPPPAAAAAAHHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU..............WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAPTTTTTPPAAAAAAAHHHHHHHHHHHHAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAPTTTTTPPAAAAAAIIHHHHHHHHHAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTAAAAAAIIIIIHHHHHHHHAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU................
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTTAAAAAIIIIIIHHHHHHHAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU....................
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTTAAAAAIIIIIIHHHHHHHAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU...................WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTTAAAAIIIIIIHHHHHHAAAAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU.....................WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTTAAAIIIIIIHHHHHHAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUUWUUUUUUUUUUUUUUUUUUU......................WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAATTTTTTAAAAIIIIIHHHHHAAAAAAAAAAAAAAAAAUUUUUUUUUUUUUUUUUUUWWWWWUUUUUUUUUUUUU.........................WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAATTTTTTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCWWWWWWWWWWWWWWWWWWWW.......................WW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAATTTTTTTAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCCWWWWWWWWWWWWWWWWWWWWWW.....................WWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAATTTTTTTAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCaaaaaaaaaaCCCCWWWWWWWWWWWWWWWWWnWWWW.....WWWWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAATTTTTJJJJAAAAAAAAAAAAAAAAAAAAAACCCCCCCCaaaaaaaaaaCCCCWWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAATTTTTJJJJAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaCCCCWWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAAAATTTTTJJJJAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaagggCWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPAAAPPAAAAAAAAAAAAAAAAAAATTTTJJJJJAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaagggCWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAAAAKKKKKKAAAAAAAATJJJJJAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaagggCWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAKKKKKKKKKKKAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaagggCWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPAAAAAAAAAAKKKKKKKKKKKKKAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaggCCWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPAAAAAAAAAKKKKKKKKKKKKKKKAAAAAAAAAAAAACCCCzCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaagggCWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPAAAAAAAAAKKKKKKKKKKKKKKKKAAAAAAAAAAAzzzzzzzzzCCCCCCCCCCCCCCCCCCCCCaaaaaaaaagggCWWWnnnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPPPAAAAAAAAAKKKKKKKKKKKKKKKKAAAAAAAAAAzzzzzzzzzzCCCCCCCCCCCCCCCCCCCCCaaaaaaaaagggCWWWWnnnnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPGGGGAAAAAAAAAAKKKKKKKKKKKKKKKAAAAAAAACCzzzzzzzzzzCCCCCCCCCCCCCCCCCCCCCCaaaaaaaagggCWWWWWnnnnnnnnnnnnnnnnnnnnnnnWWWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPGGGGGAAAAAAAAAKKKKKKKKKKKKKKAAAAAAAAACzzzzzzzzzzzzCCCCCffffffffCCCCCCCCCaaaaaaaCCCCWWWWWnnnnnnnnnnnnnnnnnnnWWWWWWWmmmmmmmmmmmWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPGGGGGGAAAAAAAAAKKKKKKKKKKKKKAAAAAAAAAzzzzzzzzzzzzzzCCfffffffffffffCCCCCCCCCCCCCCCCCWWWWWWWWWWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPPGGGGGGAAAAAAAAAKKKKKKKKKKKKAAAAAAAACCzzzzzzzzzzzzzCCfffffffffffffffCCCCCCCCCCCCCCCCWWWWWWWWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqPPPPPPPPPPPPPPPPPGGGGGGGGGGAAAAAAAAAAAAAAAAAAAAAAAAACCCCzzzzzzzzzzzzzCCfffffffffffffffffCCCCCCCCCCCCCCCWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQGGGGGGGGGGAAAAAAAAAAAAAAAAAAAAAAAAACCCzzzzzzzzzzzzzCCCffffffffffffffffffffCCCCCCCCCiiiWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQGGGGGGGGGGAAAAAAAAAAAAAAAAAAAAAAAACCCzzzzzzzzzzzzzCCCfffffffffffffffffffffCCCCCCCCiiiiWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQGGGGGGGGGAAAAAAAAAAAAAAAAAAAAAAACCCCzzzzzzzzzzzzzCCffffffffffffffffffffffCiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQGGGGGGGAAAAAAAAAAAAAAAAAAAAAAAACCzzzzzzzzzzzzzzzCfffffffffffffffffffffffiiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQGGGGAAAAAAAAAAAAAAAAAAAAAAAAAAACCzzzzzzzzzzzzzzCCffffffffffffffffffffffCiiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWmmmmmmmmmmmmmmmmmmmmmmmmWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAAAAACCzzzzzCCCCzzzzCCfffffffffffffffffffffffiiiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAACCCCzzzzCCCCCCCCCCffffffffffffffffffffffffiiiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAACCCCzzzCCCCCCCCCCffffffffffffffffffffffffiiiiiiiiiiiiiiWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCfffffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWWWWWWWWWWWWWVVVVVVVVVVWWWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCfffffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWWWWWWWWWWWVVVVVVVVVVVVVVWWWWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCfffffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVWWWW
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCffffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCffffffffffffffffffffffiiiiiiiiiiiiiCWWWWWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCfffffffffffffffffffffCCCCCCCCCCCCCCCWWWWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCffffffffffffffffCCfCCCCCCCCCCCCCCCCWWWWWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqQQQQQQQQQQQQQQQQQQQQQQQAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCCCCCCCeeeCCffffffffffffCCCCCCCCCCCCCCCCCCCCCCWWWWWWWVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjLLLLLLLLLLLjjjjjjjCCCCCCCCCCCCCCeeeeeeCCffffffffffCCCCCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjLLLLLLLLLLLjjjjjjjCCCCCCCCCCCCCCeeeeeeeCfffffffffCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV11111VVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjjjLLLLLLLLLLLLjjjjjjjCCCCCCCCCCeeeeeeeeeeeeeeffffffCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV333333VVV11111111VVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjjjLLLLLLLLLLLLjjjjjjjCCCCCCCCCeeeeeeeeeeeeeeeeeffCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV3333333333V11111111111VVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjLLLLLLLLLLLLjjjjjjjCCCCCCCCCeeeeeeeeeeeeeeeeeCCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV333333333333333311111111111VV11
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjLLLLLLLLLLLLLjjjjjjjCCCCCCCCCeeeeeeeeeeeeeeeeeeCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVV333333333333333333333111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjjLLLLLLLLLLLLLjjjjjjjCCCCCCCCeeeeeeeeeeeeeeeeeeeCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVV333333333333333333333111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjLLLLLLLLLLLLjjjjjjjjCCCCCCCeeeeeeeeeeeeeeeeeeeeCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVV333333333333333333333111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjLLLLLLLLLLLLjjjjjjjjCCCCCCCeeeeeeeeeeeeeeeeeeeeCCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVV33333333333333333333311111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjLLLLLLLLLLLLjjjjjjjjCCCCCCCeeeeeeeeeeeeeeeeeeeeCCCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV33333333333333333333311111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkjjjjjLLLLLLLLLLLLjjjjjjjjCCCCCCCeeeeeeeeeeeeeeeeeeeCCCCCCCVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV33333333333333333333311111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjCCCCCCCCeeeeeeeeeeeeeeeeeeCCCCCCCVVVVVVVVVVVVVVV8888888VVVVVVVVVVV33333333333333333333311111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjCCCCCCCCeeeeeeeeeeeeeeeeeCCCCCCCCVVVVVVVVVVVVVV888888888VVVVVVVVV333333333333333333333331111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjCCCCCCCCeeeeeeeeeeeeeeeeeCCCCCCCCVVVVVVVVVVVV888888888888VVVVVVVV333333333333333333333333111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjCCCCCCCCCeeeeeeeeeeeeeeeCCCCCCCCCVVVVVVVVVVV888888888888888VVVVVV333333333333333333333333111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjCCCCCCCCCCdddddeeeeeeeeeCCCVVVVVVVVVVVVVVV888888888888888888VVVV3333333333333333333333333111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjCCCCcccccCdddddeeeeeeeeCCCVVVVVVV000VVVVVV8888888888888888888VV33333333333333333333333333111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjccccccccccccccdddddeeeeeeeCCVVVVV0000000VVVVVV8888888888888888888VV33333333333333333333333331111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjccccccccccccccdddddeeeeeeCCCVV0000000000VVVV5558888888888888888888V33333333333333333333333311111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjccccccccccccccdddddddCCCCCCVV00000000000VVV55555888888888888888888V33333333333333333333331111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkjjjRRRjjjjjjjjjjjjjjjCChhhhCCCCCCCCddddddddCCCCCVV00000000000VV555555588888888888888888883333333333333333333331111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkjjRRRRRjjjjjjjjjjjjjjCChhhhCCCCCCCCCCCddddddCCCCVV00000000000VV55555555888888888888888888V333333333333333333311111111111111111
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkjjRRRRRRRRRRRjjjjjjjjCChhhhCCCCCCCCCCCCdddddCCCCVV00000000000VV555555555588888888888888888V33333333333333333V111111111111111VV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkjjRRRRRRRRRRRjjjjjjjjCChhhhCCCCCCCCCCCCCddddCCCCVV00000000000VV555555555588888888888888888444433333333333333VV1111111111VVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjRRRRRRRRRRRjjjjjjjjCChhhhbbbbbbbbCCCCCCCCCCCCCVVV0000000000VV555555555588888888888888844444444444333333333VVV1111111VVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjRRRRRRRMMMMjjjjjjjjCChhhhbbbbbbbbbCCCCCCCCCCCCVVV000000000VVV555555555588888888888888444444444444443333333VVVV111VVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjRRRRRMMMMMMjjjjjjjCChhhbbbbbbbbbbCCCCCCCCCCCCVVV000000000VVV555555555588888888888888444444444444444433333VVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjMMMMMMjjjjjjjCCCbbbbbbbbbbbbCCCCCCCCCCCCVVVV0000000VVVV555555555588888888888888444444444444444VVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjMMMMMMjjjjjjjCCbbbbbbbbbbbbbCCCCCCCCCCCCVVVVVVV000VVVVVVV55555555888888888888V4444444444444444VVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjMMMMMjjjjjjjjCbbbbbbbbbbbbbbCCCCCCCCCCCCVVVVVVVVVVVVVVVVVVVV55555888VVVVVVVVVV4444444444444444VVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjMMMMMjjjjjjjjbbbbbbbbbbbbbbbCCCCCCCCCCCCVVVVVVVVVVVVVVVVV77755555VVVVVVVVVVVVV4444444444444444VVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjMMMMMjjjjjjjjbbbbbbbbbbbbbbbCCCCCCCCCCCCVVVVVVVVVVVVVVVV777755555VVVVVVVVVVVVV666666664444444VVVVVVVVVVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjMMMMMjjjjjjjjbbbbbbbbbbbbbbbCCCCCCCCCCCCVVVVVVVVVVVVVVV777777555V7777777777776666666666444444VVVVVV22VVVVVVVVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjMMMMMjjjjjjjybbbbbbbbbbbbbbbCCCCCCCCCC.....VVVVVVVVVVVV7777775557777777777777666666666666444VVV222222222222VVVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkOOjjjjjjjjjjjjjjjjjjjjjjjybbbbbbbbbbbbbbCCCCCCCCCCCC....VVVVVVVVVVVVV777777777777777777777666666666666VVV2222222222222222VVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkOOOOjjjjjjjjjjjjjjjjjjjjjjyyybbbbbbbbbCCCCCCCCCCCCCCC....VVVVVVVVVVVVV7777777777777777777766666666666666V222222222222222222VVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkOOOOjjNNNNNjjjjjjSSSSjjjjyyyyyyyyyyyyyyyyyCCCCCCCCCCC....VVVVVVVVVVVVVV77777777777777777776666666666666622222222222222222222VVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjSSSSjjjjyyyyyyyyyyyyyyyyyyCCCCCCCCCCC...VVVVVVVVVVVVVVV77777777777777777666666666666666222222222222222222222VVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjSSSSjjjjyyyyyyyyyyyyyyyyyyyCCCCCCCCCCC..VVVVVVVVVVVVVVV77777777777777777666666666666666222222222222222222222VVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjjSSSjjjjyyyyyyyyyyyyyyyyyyyCCCCCCCCCCC..VVVVVVVVVVVVVVVV7777777777777776666666666666666222222222222222222222VVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjjjjjjjjjyyyyyyyyyyyyyyyyyyyCCCCCCCCCCC..VVVVVVVVVVVVVVVVV77777777777766666666666666666622222222222222222222VVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjjjjjjjjjyyyyyyyyyyyyyyyyyyyCCCCCCCCCCCC..VVVVVVVVVVVVVVVVVVVVVVVVVVVV6666666666666666622222222222222222222VVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkOOOOONNNNNNNjjjjjjjjjjjjjjyyyyyyyyyyyyyyyyyyyCCCCCCCCCCCC..VVVVVVVVVVVVVVVVVVVVVVVVVVVVV666666666666666622222222222VVVVV222VVVVVVVVVV
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkjjjjjNNNNNNNjjjjjjjjjjjjjjyyyyyyyyyyyyyyyyyyCCCCCCCCCCCC....VVVVVVVVVVVVVVVVVVVVVVVVVVVV6666666666666662222222222VVVVVVVVVVVVVVVVVV.
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkjjjjjNNNNNNjjjjjjjjjjjjjjyyyyyyyyyyyyyyyyyyCCCCCCCCCCCCC...........VVVVVVVVVVVVVVVVVVVVVVV66666666666222222222VVVVVVVVVVVVVVVVVVV..
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjjjCCCyyyyyyyyyyyyyyCCCCCCCCCCCCCC...........VVVVVVVVVVVVVVVVVVVVVVV666666666622222222VVVVVVVVVVVVVVVVVVV...
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjjjjCCCyyyyyyyyyyyyyCCCCCCCCCCCCCCCC............VVVVVVVVVVVVVVVVVVVVV66666VVVVV222222VVVVVVVVVVVVVVVVVVV.....
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjjjjjCCCyyyyyyyyyyyyyCCCCCCCCCCCCCCCC..............VVVVVVVVVVVVVVVVVVVV666VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV.....
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjjjjjjjCCCCyyyyyyyyyyCCCCCCCCCCCCCCCCCCC...................VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV........
+pppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFkjjjjjjjjjjjjjjjjjjjjjjjjjjjjBBBBBCCCCyyyyyyyyyCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV.............
+pppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFBjjjjjjjjjjjjjjjjjjjjjjjjjjBBBBBBCCCCCyyyyyyyCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC............VVVVVVVVVVVVVVVVVVVVVVVVVVVV................
+pppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBjjjjjjjjjjjjjjjjBBBBjjjjBBBBBBBCCCCCCCyyyCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..............VVVVVVVVVVVVVVVVVVVVVVVV..................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBBjjjjjjjjjjjjjjBBBBBjjBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCwwCCCCCCCCCCCCCCCC................VVVVVVVVVVVVVVVVVVV.....................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBjjjjjjjjjjjjBBBBBBBBBBBBBBBBCCCCCCCxxxxCCCCCCCCCCCCCCCCCCCwwwwCCCCCCCCCCCCCCC........................................................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBjjjjjjjjjjjBBBBBBBBBBBBBBBBCCCCCCCxxxxCCCCCCCCCCCCCCCCCCwwwwwwwCCCCCCCCCCCCC........................................................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBjjjjjjBBBBBBBBBBBBBBBBCCCCCCCxxxxCCCCCCCCCCCCCCCCCwwwwwwwwwCCCCCCCCCCCC........................................................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCCxxxxxCCCCCCCCCCCCCCCwwwwwwwwwvvvvvvvvCCCCC........................................................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCxxxxxxCCCCCCCCCCCCCwwwwwwwwwwvvvvvvvvvCCCC........................................................
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDBCxxxxxxxCCCCCCCCCCCCwwwwwwwwwvvvvvvvvvvvCCC........................................................
+pppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDBCxxxxxxxxxxCCCCCCCCCCwwwwwwvvvvvvvvvvvvCCC........................................................
+pppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDBCxxxxxxxxxxxCCCCCCCCCCCwwwwvvvvvvvvvvvvvCC........................................................
+pppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDCCxxxxxxxxxxxCCCCCCCCCCCCCCCvvvvvvvvvvvvvv..................................................uuuuuu
+pppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDBBCxxxxxxxxxxCCCCCCZZZZZCCCCCvvvvvvvvvvvvv..................................................uuuuuu
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDBBCCxxxxxxxxxCCCCCZZZZZZZCCCCCvvvvvvvvvvvv..................................................uuuuuu
+ppppppppppppppppppppppppppppppppppppppppppppppFFFFFFFFFFFFFFFFFFFFFFFFFFFBBBBBBBBBBBBBBBBBBBBBBBBBEDDDDDDDDDDDBBCCCxxxxxxxxCCCCZZZZZZZZCCCCCCvvvvvvvvvvv..................................................uuuuuu
+
+== Ameth'Aran (area 447, 132 chunks) ==
+best spot: map 43.6, 59.9  world (5716.67, 83.33)  centroid map 43.7, 60.0
+AAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAA
+jjjjj###########jjj
+jjjjj###########jjj
+jjjj############jjj
+jjjj############jjj
+jjjj############jjj
+jjj######X######jjj
+jjj#############jjj
+jjj############jjjj
+jjj############jjjj
+jjj############jjjj
+jjj############jjjj
+jjjjjjjjjjjjjjjjjjj
+jjjjjjjjjjjjjjjjjjj
+jjjjjjjjjjjjjjjjjjj
+('X' = best spot)
+
+== Auberdine (area 442, 71 chunks) ==
+best spot: map 37.5, 43.1  world (6450.0, 483.33)  centroid map 37.4, 43.0
+PPPPPPPPPPAAAAAA
+PPPPPPPPPPAAAAAA
+PPPPPPPPPPAAAAAA
+PPPPPP####AAAAAA
+PPPPPP#####AAAAA
+PPPPPP######AAAA
+PPPPPP######AAAA
+PPP##########AAA
+QQQ#####X####AAA
+QQQ##########AAA
+QQQQ#########AAA
+QQQQQ#######AAAA
+QQQQQ####AAAAAAA
+QQQQQQQQAAAAAAAA
+QQQQQQQQQAAAAAAA
+QQQQQQQQQAAAAAAA
+('X' = best spot)
+
+== Bashal'Aran (area 446, 131 chunks) ==
+best spot: map 47.2, 38.5  world (6650.0, -150.0)  centroid map 47.0, 38.4
+PPPPPAAAAAAAAAAAAAAATT
+PPPPAAAAAAAAAAAAAAAATT
+PAAAAAAAAAAAAAAAAAAATT
+AAAAAAAAA######AAAAAAA
+AAAAA###########AAAAAA
+AAAA#############AAAAA
+AAA###############AAAA
+AAA################AAA
+AAA########X#######AAA
+AAAA###############AAA
+AAAA##############AAAA
+AAAAA#############AAAA
+AAAAA############AAAAA
+AAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAC
+('X' = best spot)
+
+== Cliffspring Falls (area 445, 22 chunks) ==
+best spot: map 54.8, 33.2  world (6883.33, -650.0)  centroid map 55.0, 33.3
+TTTAAAAAAAA
+TTTTAAAAAAA
+TTTTTAAAAAA
+TTTT####AAA
+TTTT####AAA
+TTTT#X##AAA
+TTT#####AAA
+AAT#####AAA
+AAAAAAAAAAA
+AAAAAAAAAAA
+AAAAAAAAAAC
+('X' = best spot)
+
+== Cliffspring River (area 456, 100 chunks) ==
+best spot: map 51.8, 27.9  world (7116.67, -450.0)  centroid map 51.7, 27.6
+PPPPPPPPPPPPPPPP
+PPPPPPPPPPPPPPPP
+PPPPPPPPPPPPPPPP
+PPP#####PPPAAAAA
+PPP#####PPPAAAAA
+PPP#####PPPAAAAA
+AAP#####PPAAAAAA
+AAP#####PPAAAAAA
+AAA#####AAAAAAII
+AAA######AAAAAII
+AAA######AAAAAII
+AAAA######AAAAII
+AAAAA##X###AAAII
+AAAAA######AAAAI
+AAAAA######AAAAA
+AAAAA#######AAAA
+AAAAAA#######AAA
+AAAAAAA#####JJJJ
+AAAAAAA#####JJJJ
+AAAAAAA#####JJJJ
+AAAAAAA####JJJJJ
+KKAAAAAAAA#JJJJJ
+KKKAAAAAAAAAAAAA
+KKKKAAAAAAAAAAAA
+KKKKKAAAAAAAAAAA
+('X' = best spot)
+
+== Grove of the Ancients (area 448, 47 chunks) ==
+best spot: map 43.1, 78.2  world (4916.67, 116.67)  centroid map 43.2, 78.2
+RRRRRRRRjjjj
+RRRRRRRRjjjj
+RRRRRRRRjjjj
+RRRR####jjjj
+RRR######jjj
+jjj######jjj
+jjj######jjj
+jjj##X##jjjj
+jjj#####jjjj
+jjj#####jjjj
+jjj#####jjjj
+jjj#####jjjj
+jjjjjjjjjjjj
+jjjjjjjjjjjj
+jjjjjjSSSSjj
+('X' = best spot)
+
+== Remtravel's Excavation (area 450, 40 chunks) ==
+best spot: map 35.5, 85.1  world (4616.67, 616.67)  centroid map 35.6, 85.4
+kkkkkkkkkjj
+kkkkkkkkjjj
+kkkkkkkjjjj
+kkkkk##jjjj
+kkkk####jjj
+kkkk####jjN
+kkk#####NNN
+kkk##X##NNN
+kkk#####NNN
+kkk#####NNN
+kkk#####NNN
+kkk#####NNN
+kkkkjjjjjNN
+kkkkkjjjjjN
+kkkkkjjjjjj
+('X' = best spot)
+
+== Ruins of Mathystra (area 443, 192 chunks) ==
+best spot: map 59.9, 21.0  world (7416.67, -983.33)  centroid map 60.0, 21.1
+PPPPPPPAAAAAAAAAAAAA
+PPPPPPAAAAAAAAAAAAAA
+PPPPPPAAAAAAAAAAAAAA
+PPPPPP#####AAAAAAAAA
+PPPP############AAAA
+PPPP############AAAA
+PPPP############AAAA
+PPPP############AAAA
+PPPP############AAAA
+PPP#############AAAA
+PPP##############AAA
+AAA######X#######AAA
+AAA#############AAAA
+AAA#############AAAA
+AAA############AAAAA
+AAII#########AAAAAAA
+IIIII########AAAAAAA
+IIIIII#######AAAAAAA
+IIIIII#######AAAAAAA
+IIIIII######AAAAAAAA
+IIIIII######AAAAAAAA
+AIIIII#####AAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+('X' = best spot)
+
+== The Master's Glaive (area 449, 60 chunks) ==
+best spot: map 38.5, 86.6  world (4550.0, 416.67)  centroid map 38.7, 86.7
+kkjjjjjjjjjjjM
+OOjjjjjjjjjjjj
+OOOjjjjjjjjjjj
+OOOjj#####jjjj
+OOO#######jjjj
+OOO#######jjjj
+OOO#######jjjj
+OOO###X###jjjj
+OOO#######jjjj
+OOO#######jjjj
+jjjj#######jjj
+jjjjj######jjj
+jjjjjjjjjjjjjj
+jjjjjjjjjjjjjj
+jjjjjjjjjjjjjj
+('X' = best spot)
+
+== Tower of Althalaxx (area 444, 36 chunks) ==
+best spot: map 56.4, 26.3  world (7183.33, -750.0)  centroid map 56.6, 26.6
+AAAAAAHHHHHH
+AAAAAAHHHHHH
+AAAAAAHHHHHH
+AAAAA##HHHHH
+AAA#####HHHH
+AAA######HHH
+AAA##X###HHH
+AAA######HHH
+AAA######HHH
+AAAA#####HHH
+AAAAAAAAAAAA
+TAAAAAAAAAAA
+TTAAAAAAAAAA
+('X' = best spot)

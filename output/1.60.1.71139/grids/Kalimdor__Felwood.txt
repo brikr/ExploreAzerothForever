@@ -1,0 +1,529 @@
+Felwood (Kalimdor), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A      16  Azshara
+  B     148  Darkshore
+  C     331  Ashenvale
+  D     361  Felwood
+  E     411  Bathran's Haunt
+  F     412  The Ruins of Ordil'Aran
+  G     413  Maestra's Post
+  H     414  The Zoram Strand
+  I     419  The Howling Vale
+  J     424  Iris Lake
+  K     438  Bough Shadow
+  L     441  Lake Falathim
+  M     442  Auberdine
+  N     443  Ruins of Mathystra
+  O     444  Tower of Althalaxx
+  P     445  Cliffspring Falls
+  Q     446  Bashal'Aran
+  R     447  Ameth'Aran
+  S     448  Grove of the Ancients
+  T     449  The Master's Glaive
+  U     450  Remtravel's Excavation
+  V     452  Mist's Edge
+  W     453  The Long Wash
+  X     454  Wildbend River
+  Y     455  Blackwood Den
+  Z     456  Cliffspring River
+  a     493  Moonglade
+  b     616  Mount Hyjal
+  c     618  Winterspring
+  d     656  Lake Elune'ara
+  e     878  Southfury River
+  f     879  Southfury River
+  g    1236  Haldarr Encampment
+  h    1761  Deadwood Village
+  i    1762  Felpaw Village
+  j    1763  Jaedenar
+  k    1764  Bloodvenom River
+  l    1765  Bloodvenom Falls
+  m    1766  Shatter Scar Vale
+  n    1767  Irontree Woods
+  o    1769  Timbermaw Hold
+  p    1997  Bloodvenom Post 
+  q    1998  Talonbranch Glade 
+  r    2077  Twilight Vale
+  s    2078  Twilight Shore
+  t    2241  Frostsaber Rock
+  u    2243  Timbermaw Post
+  v    2245  Mazthoril
+  w    2246  Frostfire Hot Springs
+  x    2251  Lake Kel'Theril
+  y    2252  The Ruins of Kel'Theril
+  z    2253  Starfall Village
+  0    2256  Darkwhisper Gorge
+  1    2301  Thistlefur Village
+  2    2325  The Veiled Sea
+  3    2326  The Veiled Sea
+  4    2358  Forest Song
+  5    2363  Stormrage Barrow Dens
+  6    2457  Nightsong Woods
+  7    2478  Morlos'Aran
+  8    2479  Emerald Sanctuary
+  9    2480  Jadefire Glen
+  @    2481  Ruins of Constellas
+  $    2618  Jadefire Run
+  %    2897  Zoram'gar Outpost
+  &   16848  Elderwild
+  *   16849  Summit of Eternity
+  +   16853  Tainted Foothills
+  =   16866  Dae'gun
+  ?   16867  Shrine of Aviana
+  !   16868  Mourning's Rest
+  <   17050  Felblood Scar
+  >   17144  Malorne's Retreat
+  ~   17145  Cradle of Tranquility
+
+== Whole zone (UiMap tile range) ==
+3333333333333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaddddaaaaa55555555aa..........ccttttttttczzzzzcccccc
+3333333333333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVZZZZZVVVBBBBBBNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaddddaaaaaaaaaaaaaaa............cccccccczzzzzzzccccc
+3333333333333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVZZZZZVVVBBBBBBNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaddddaaaaaaaaaaaaaaa.............cccccczzzzzzzzccccc
+33333333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVBBVVVBBBVVVVVZZZZZVVVBBBBBBNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa..............cccczzzzzzzzzccccc
+3333333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBVZZZZZVVBBBBBBBNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa................czzzzzzzzzzccccc
+3333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBVZZZZZVVBBBBBBOONNNNNNNNNBBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa................czzzzzzzzzzzcccc
+333333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZBBBBBBOOOOONNNNNNNNBBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.................zzzzzzzzzzzcccc
+33333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZZBBBBBOOOOOONNNNNNNBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....................zzzzzzzzzzzcccc
+33333333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZZBBBBBOOOOOONNNNNNNBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...................ccczzzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZZBBBBOOOOOONNNNNNBBBBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....................ccczzzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZZBBBOOOOOONNNNNNBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaa......................ccczzzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBZZZZZZBBBBOOOOONNNNNBBBBBBBBBBBBBBBBBaaaaaaaaaaaaaaaaaaacccccaaaaaaaaaaaaa.........................ccczzzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBZZZZZZBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDcccccccccccccccccccc.......................ccczzzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBZZZZZZZBBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDDcccccccccccccccccccccc.....................ccccczzzzzzzzzzcccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBBZZZZZZZBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDiiiiiiiiiiDDDDcccccccccccccccccwcccc.....cccccccccccccccccccccczzzzzzzzccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBBZZZZZPPPPBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDiiiiiiiiiiDDDDccccwwwwwwwwwwwwwwwwwwwwwwwwwwwwcccccccccccccccccczzzzzzzccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBBZZZZZPPPPBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiiDDDDccccwwwwwwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccccczzzzzcccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBBBBZZZZZPPPPBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiioooDcccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccccczzzzccccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVBBBVVBBBBBBBBBBBBBBBBBBBZZZZPPPPPBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiioooDccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccccczzccccccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBBBBQQQQQQBBBBBBBBZPPPPPBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiioooDccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwcccccccccccccccccccccccccccccc
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVVBBBBBBBBBBQQQQQQQQQQQBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiioooDccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwcccccccccccccccccccccxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVBBBBBBBBBBQQQQQQQQQQQQQBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiiiooDDcccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwcccccccccccccccccccxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVBBBBBBBBBQQQQQQQQQQQQQQQBBBBBBBBBBBBBDDDD$DDDDDDDDDDDDDDDDDDDDDDDDiiiiiiiiioooDcccwwwwwwwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccccxxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVBBBBBBBBBQQQQQQQQQQQQQQQQBBBBBBBBBBB$$$$$$$$$DDDDDDDDDDDDDDDDDDDDDiiiiiiiiioooDcccwwwwwwwwwwwwwwwwwwwwwwwwwwwwcccccccccccccccccxxxxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVVVVVBBBBBBBBBQQQQQQQQQQQQQQQQBBBBBBBBBB$$$$$$$$$$DDDDDDDDDDDDDDDDDDDDDiiiiiiiiioooDccccwwwwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccxxxxxxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVMMMMBBBBBBBBBBQQQQQQQQQQQQQQQBBBBBBBBDD$$$$$$$$$$DDDDDDDDDDDDDDDDDDDDDDiiiiiiiioooDcccccwwwwwwwwwwwwwwwwwwwwwwwccccccccccccccccccxxxxxxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVMMMMMBBBBBBBBBQQQQQQQQQQQQQQBBBBBBBBBD$$$$$$$$$$$$DDDDDnnnnnnnnDDDDDDDDDiiiiiiiDDDDcccccwwwwwwwwwwwwwwwwwwwcccccccuuuuuuuuuuucccccxxxxxxxxxxxxxxx
+3333333333333333333333333333333VVVVVVVVVVVVVVVVMMMMMMBBBBBBBBBQQQQQQQQQQQQQBBBBBBBBB$$$$$$$$$$$$$$DDnnnnnnnnnnnnnDDDDDDDDDDDDDDDDDccccccccccccccccccccccccccccuuuuuuuuuuuuuuccccccxxxxxxxxxxxxxx
+33333333333333333333333333333VVVVVVVVVVVVVVVVVVMMMMMMBBBBBBBBBQQQQQQQQQQQQBBBBBBBBDD$$$$$$$$$$$$$DDnnnnnnnnnnnnnnnDDDDDDDDDDDDDDDDccccccccccccccccccccccccccuuuuuuuuuuuuuuuuuccccccxxxxxxxxxxxxy
+333333333333333333333333333VVVVVVVVVVVVVVVVVMMMMMMMMMMBBBBBBBBBBBBBBBBBBBBBBBBBDDDD$$$$$$$$$$$$$DDnnnnnnnnnnnnnnnnnDDDDDDDDDDDDDDDcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuuccccccxxxxxxxxxxxyy
+333333333333333333333333333WWWWWWWWWWWWWWWWWMMMMMMMMMMBBBBBBBBBBBBBBBBBBBBBBBBBDDD$$$$$$$$$$$$$DDDnnnnnnnnnnnnnnnnnnnnDDDDDDDDDqqqcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuucccccyyyyyyyyyyyyyy
+33333333333333333333333333WWWWWWWWWWWWWWWWWWMMMMMMMMMMBBBBBBBBBBBBBBBBBBBBBBBBDDD$$$$$$$$$$$$$DDDnnnnnnnnnnnnnnnnnnnnnDDDDDDDDqqqqcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuuccccyyyyyyyyyyyyyyy
+3333333333333333333333333WWWWWWWWWWWWWWWWWWWWMMMMMMMMMBBBBBBBBBBBBBBBBBBBBBBBDDDD$$$$$$$$$$$$$DDnnnnnnnnnnnnnnnnnnnnnnDqqqqqqqqqqqcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuuccccyyyyyyyyyyyyyyy
+3333333333333333333333333WWWWWWWWWWWWWWWWWWWWWMMMMMMMBBBBBBBBBBBBBBBBBBBBBBBBDD$$$$$$$$$$$$$$$Dnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuuccccyyyyyyyyyyyyyyy
+33333333333333333333333333WWWWWWWWWWWWWWWWWWWWMMMMBBBBBBBBBBBBBBBBBBBBBBBBBBBDD$$$$$$$$$$$$$$DDnnnnnnnnnnnnnnnnnnnnnnDqqqqqqqqqqqqcccccccccccccccccccuuuuuuuuuuuuuuuuuuuuuuuucccccyyyyyyyyyyyvvv
+333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBBBBDD$$$$$DDDD$$$$DDnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqccccccccccccccccccccccccccccccccccccccccccccccccyyyyyyyyyyvvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBDDDD$$$$DDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqccccccccccccccccccccccccccccccccccccccccccccccccyyyyyyyyyyvvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBDDDD$$$DDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqqccccccccccccccccccccccccccccccccccccccccccccccccyyyyyyyyyyvvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDcccccccccccccccccccccccccccbbbbbbbbbbcccccccccccyyyyyyyyyyvvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDcccccccccccccccccccccccccbbbbbbbbbbbbbbccccccccccyyyyyyyyyvvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDccccccccccccccccccccccbbbbbbbbbbbbbbbbbbbbcccccccccyccyyyycvvv
+33333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDccccccccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccvvv
+333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDccccccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccvvv
+333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnnqqqqqqqqqqqqqDcccccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccvvv
+333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnnnnnnDDDDDDDDDDDDDDDccccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccvvv
+333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDDDDDnnnnnnnnnnnnnnnnDDnDDDDDDDDDDDDDDDDcccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccvvv
+3333333333333333333333333333WWWWWWWWWWWWWWWWWWWWWWWBBBBBBBBBBBBBBBBBBBBBBBBDDDDDDDDDDDDDDDDmmmDDnnnnnnnnnnnnDDDDDDDDDDDDDDDDDDDDDDcccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccvvv
+3333333333333333333333333333sssssssssssssssssssssssrrrrrrRRRRRRRRRRRrrrrrrrDDDDDDDDDDDDDDmmmmmmDDnnnnnnnnnnDDDDDDDDDDDDDDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccvvv
+3333333333333333333333333333sssssssssssssssssssssssrrrrrrRRRRRRRRRRRrrrrrrrDDDDDDDDDDDDDDmmmmmmmDnnnnnnnnnDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb*****bbbbbbbbbbbbbbbbbbcccccv
+3333333333333333333333333333ssssssssssssssssssssssrrrrrrRRRRRRRRRRRRrrrrrrrDDDDDDDDDDmmmmmmmmmmmmmmnnnnnnDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb======bbb********bbbbbbbbbbbbbbbbbccccc
+3333333333333333333333333333ssssssssssssssssssssssrrrrrrRRRRRRRRRRRRrrrrrrrDDDDDDDDDmmmmmmmmmmmmmmmmmnnDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb==========b***********bbbbbbbbbbbbbbbbbccc
+3333333333333333333333333333sssssssssssssssssssssssrrrrrRRRRRRRRRRRRrrrrrrrDDDDDDDDDmmmmmmmmmmmmmmmmmDDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb================***********bb***bbbbbbbbbbbbbbc
+3333333333333333333333333333sssssssssssssssssssssssrrrrRRRRRRRRRRRRRrrrrrrrDDDDDDDDDmmmmmmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================*****************bbbbbbbbbbbbbc
+3333333333333333333333333333ssssssssssssssssssssssrrrrrRRRRRRRRRRRRRrrrrrrrDDDDDDDDmmmmmmmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================******************bbbbbbbbbbbbc
+33333333333333333333333333333ssssssssssssssssssssssrrrrRRRRRRRRRRRRrrrrrrrrDDDDDDDmmmmmmmmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================******************bbbbbbbbbbbbc
+33333333333333333333333333333ssssssssssssssssssssssrrrrRRRRRRRRRRRRrrrrrrrrDDDDDDDmmmmmmmmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================******************bbbbbbbbbbbc
+33333333333333333333333333333ssssssssssssssssssssssrrrrRRRRRRRRRRRRrrrrrrrrDDDDDDDmmmmmmmmmmmmmmmmmmmmDDDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================*********************bbbbbbbbc
+33333333333333333333333333333sssssssssssssssssssssrrrrrRRRRRRRRRRRRrrrrrrrrDDDDDDDmmmmmmmmmmmmmmmmmmmDDDDDDDbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb=====================*********************bbbbbbbbc
+33333333333333333333333333333ssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrDDDDDDDDmmmmmmmmmmmmmmmmmmDDDDDDDbbbbbbbbbbbbbbb~~~~~~~bbbbbbbbbbb=====================*********************bbbbbbbbc
+33333333333333333333333333sssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrDDDDDDDDmmmmmmmmmmmmmmmmmDDDDDDDDbbbbbbbbbbbbbb~~~~~~~~~bbbbbbbbb=======================********************bbbbbbbbc
+3333333333333333333333333ssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrDDDDDDDDmmmmmmmmmmmmmmmmmDDDDDDDDbbbbbbbbbbbb~~~~~~~~~~~~bbbbbbbb========================*******************bbbbbbbbc
+3333333333333333333333333sssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrDDDDDDDDDmmmmmmmmmmmmmmmDDDDDDDDDbbbbbbbbbbb~~~~~~~~~~~~~~~bbbbbb========================******************bbbbbbbbbc
+333333333333333333333333ssssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrDDDDDDDDDDlllllmmmmmmmmmDDDbbbbbbbbbbbbbbb~~~~~~~~~~~~~~~~~~bbbb=========================*****************bbbbbbbbbbc
+33333333333333333333333ssssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrDDDDkkkkkDlllllmmmmmmmmDDDbbbbbbb&&&bbbbbb~~~~~~~~~~~~~~~~~~~bb==========================****************bbbbbbbbbbbc
+33333333333333333333333sssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrkkkkkkkkkkkkkklllllmmmmmmmDDbbbbb&&&&&&&bbbbbb~~~~~~~~~~~~~~~~~~~bb=========================****************bbbbbbbbbbbcc
+333333333333333333333333ssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrkkkkkkkkkkkkkklllllmmmmmmDDDbb&&&&&&&&&&bbbb!!!~~~~~~~~~~~~~~~~~~~b========================****************bbbbbbbbbbbbcc
+3333333333333333333333333ssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrkkkkkkkkkkkkkklllllllDDDDDDbb&&&&&&&&&&&bbb!!!!!~~~~~~~~~~~~~~~~~~b======================*****************bbbbbbbbbbbbccc
+33333333333333333333333333ssssssssssssssssssssssssrrrXXXrrrrrrrrrrrrrrrDDppppDDDDDDDDllllllllDDDDDbb&&&&&&&&&&&bb!!!!!!!~~~~~~~~~~~~~~~~~~~=====================****************bbbbbbbbbbbbbccc
+33333333333333333333333333ssssssssssssssssssssssssrrXXXXXrrrrrrrrrrrrrrDDppppDDDDDDDDDDDllllllDDDDbb&&&&&&&&&&&bb!!!!!!!!~~~~~~~~~~~~~~~~~~b===================*****************bbbbbbbbbbbbbccc
+33333333333333333333333333ssssssssssssssssssssssssrrXXXXXXXXXXXrrrrrrrrDDppppDDDDDDDDDDDDlllllDDDDbb&&&&&&&&&&&bb!!!!!!!!!!~~~~~~~~~~~~~~~~~b=================b***************bbbbbbbbbbbbbbbccc
+33333333333333333333333333ssssssssssssssssssssssssrrXXXXXXXXXXXrrrrrrrrDDppppDDDDDDDDDDDDDllllDDDDbb&&&&&&&&&&&bb!!!!!!!!!!~~~~~~~~~~~~~~~~~????==============bb**********bbbbbbbbbbbbbbbbbbbccc
+33333333333333333333333333sssssssssssssssssssssssrrrXXXXXXXXXXXrrrrrrrrDDppppjjjjjjjjDDDDDDDDDDDDDbbb&&&&&&&&&&bb!!!!!!!!!!~~~~~~~~~~~~~~~???????????=========bbb*******bbbbbbbbbbbbbbbbbbbbcccc
+3333333333333333333333333ssssssssssssssssssssssssssrXXXXXXXSSSSrrrrrrrrDDppppjjjjjjjjjDDDDDDDDDDDDbbb&&&&&&&&&bbb!!!!!!!!!!~~~~~~~~~~~~~~??????????????=======bbbb***bbbbbbbbbbbbbbbbbbbbbbbcccc
+3333333333333333333333333ssssssssssssssssssssssssssrrXXXXXSSSSSSrrrrrrrDDpppjjjjjjjjjjDDDDDDDDDDDDbbb&&&&&&&&&bbb!!!!!!!!!!~~~~~~~~~~~~~~????????????????=====bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb0000
+3333333333333333333333333ssssssssssssssssssssssssssrrrrrrrSSSSSSrrrrrrrDDDjjjjjjjjjjjjDDDDDDDDDDDDbbbb&&&&&&&bbbb!!!!!!!!!!~~~~~~~~~~~~~~???????????????bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb00000
+3333333333333333333333333sssssssssssssssssssssssssrrrrrrrrSSSSSSrrrrrrrDDjjjjjjjjjjjjjDDDDDDDDDDDDbbbbbbb&&&bbbbbbb!!!!!!!!~~~~~~~~~~~~b????????????????bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb000000
+33333333333333333333333333sssssssssssssssssssssssrrrrrrrrrSSSSSrrrrrrrrDjjjjjjjjjjjjjjDDDDDDDDDDDDbbbbbbbbbbbbbbbbbbbb!!!!!~~~bbbbbbbbbb????????????????bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb000000
+33333333333333333333333333sssssssssssssssssssssssrrrrrrrrrSSSSSrrrrrrrrjjjjjjjjjjjjjjjDDDDDDDDDDDDbbbbbbbbbbbbbbbbb>>>!!!!!bbbbbbbbbbbbb????????????????bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb00000000
+33333333333333333333333333sssssssssssssssssssssssrrrrrrrrrSSSSSrrrrrrrrjjjjjjjjjjjjjjjDDDDDDDDDDDDbbbbbbbbbbbbbbbb>>>>!!!!!bbbbbbbbbbbbb<<<<<<<<???????bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb000000000
+33333333333333333333333333ssssssssssssssssssssssrrrrrrrrrrSSSSSrrrrrrrrjjjjjjjjjjjjjjjDDDDDDDDDDDDbbbbbbbbbbbbbbb>>>>>>!!!b>>>>>>>>>>>><<<<<<<<<<??????bbbbbb++bbbbbbbbbbbbbbbbbbbbbbbb000000000
+33333333333333333333333333sssssssssssssssssssssrrrrrrrrrrrSSSSSrrrrrrr@jjjjjjjjjjjjjjjDDDDDDDDDD.....bbbbbbbbbbbb>>>>>>!!!>>>>>>>>>>>>><<<<<<<<<<<<???bbb++++++++++++bbbbbbbbbbbbbbbbbb000000000
+33333333333333333333333333sssssssssssssssssssUUrrrrrrrrrrrrrrrrrrrrrrr@jjjjjjjjjjjjjjDDDDDDDDDDDD....bbbbbbbbbbbbb>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<bbb++++++++++++++++bbbbbbbbbbbbbbbbb000000000
+33333333333333333333333333ssssssssssssssssssUUUUrrrrrrrrrrrrrrrrrrrrrr@@@jjjjjjjjjDDDDDDDDDDDDDDD....bbbbbbbbbbbbb>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<b++++++++++++++++++bbbbbbbbbbbbbbbb000000000
+33333333333333333333333333ssssssssssssssssssUUUUrrTTTTTrrrrrrYYYYrrrr@@@@@@@@@@@@@@@@@DDDDDDDDDDD....bbbbbbbbbbbbbb>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<++++++++++++++++++++bbbbbbbbbbbbbbb000000000
+33333333333333333333333333sssssssssssssssssUUUUUTTTTTTTrrrrrrYYYYrrrr@@@@@@@@@@@@@@@@@@DDDDDDDDDDD...bbbbbbbbbbbbbbb>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<+++++++++++++++++++++bbbbbbbbbbbbbb000000000
+33333333333333333333333333sssssssssssssssssUUUUUTTTTTTTrrrrrrYYYYrrrr@@@@@@@@@@@@@@@@@@@DDDDDDDDDDD..bbbbbbbbbbbbbbb>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<+++++++++++++++++++++bbbbbbbbbbbbbb000000000
+33333333333333333333333333sssssssssssssssssUUUUUTTTTTTTrrrrrrrYYYrrrr@@@@@@@@@@@@@@@@@@@DDDDDDDDDDD..bbbbbbbbbbbbbbbb>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<+++++++++++++++++++++bbbbbbbbbbbbb0000000000
+333333333333333333333333333ssssssssssssssssUUUUUTTTTTTTrrrrrrrrrrrrrr@@@@@@@@@@@@@@@@@@@DDDDDDDDDDD..bbbbbbbbbbbbbbbbb>>>>>>>>>>>><<<<<<<<<<<<<<<<<<++++++++++++++++++++bbbbbbbbbbbbb00000000000
+333333333333333333333333333ssssssssssssssssUUUUUTTTTTTTrrrrrrrrrrrrrr@@@@@@@@@@@@@@@@@@@DDDDDDDDDDDD..bbbbbbbbbbbbbbbbbbbbbbbbbbbb<<<<<<<<<<<<<<<<<++++++++++++++++++++bbbbbbbbbbbbb000000000000
+333333333333333333333333333ssssssssssssssssUUUUUTTTTTTTrrrrrrrrrrrrrr@@@@@@@@@@@@@@@@@@@DDDDDDDDDDDD..bbbbbbbbbbbbbbbbbbbbbbbbbbbbb<<<<<<<<<<<<<<<<+++++++++++bbbbb+++bbbbbbbbbb0000000000000000
+333333333333333333333333333sssssssssssssssssrrrrrTTTTTTTrrrrrrrrrrrrrr@@@@@@@@@@@@@@@@@@DDDDDDDDDDDD....bbbbbbbbbbbbbbbbbbbbbbbbbbbb<<<<<<<<<<<<<<<++++++++++bbbbbbbbbbbbbbbbbb.0000000000000000
+3333333333333333333333333ssssssssssssssssssssrrrrrTTTTTTrrrrrrrrrrrrrr@@@@@@@@@@@@@@@@@@DDDDDDDDDDDDD...........bbbbbbbbbbbbbbbbbbbbbbb<<<<<<<<<<<+++++++++bbbbbbbbbbbbbbbbbbb..0000000000000000
+3333333333333333333333sssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrrrDDD@@@@@@@@@@@@@@DDDDDDDDDDDDDD...........bbbbbbbbbbbbbbbbbbbbbbb<<<<<<<<<<++++++++bbbbbbbbbbbbbbbbbbb...0000000000000000
+3333333333333333333sssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrrrrDDD@@@@@@@@@@@@@DDDDDDDDDDDDDDDD............bbbbbbbbbbbbbbbbbbbbb<<<<<bbbbb++++++bbbbbbbbbbbbbbbbbbb.....0000000000000000
+33333333333333333ssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrrrrrDDD@@@@@@@@@@@@@DDDDDDDDDDDDDDDD..............bbbbbbbbbbbbbbbbbbbb<<<bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.....0000000000000000
+33333333333333333ssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrrrrrrrrrrDDDD@@@@@@@@@@DDDDDDDDDDDDDDDDDDD...................bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb........0000000000000000
+2222222222222HHHHHHHHHHHHHHHHHHHHHHHHsrrrrrrrrrrrrrrrrrrrrrrrrrrrrCCCCCDDDD@@@@@@@@@DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD.........bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.............0000000000000000
+2222222222222HHHHHHHHHHHHHHHHHHHHHHHHHCrrrrrrrrrrrrrrrrrrrrrrrrrrCCCCCCDDDDD@@@@@@@DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD............bbbbbbbbbbbbbbbbbbbbbbbbbbbb................0000000000000000
+2222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCrrrrrrrrrrrrrrrrCCCCrrrrCCCCCCCDDDDDDD@@@DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD..............bbbbbbbbbbbbbbbbbbbbbbbb..................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCrrrrrrrrrrrrrrCCCCCrrCCCCCCCCDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD88DDDDDDDDDDDDDDDD................bbbbbbbbbbbbbbbbbbb.....................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCrrrrrrrrrrrrCCCCCCCCCCCCCCCCDDDDDDD9999DDDDDDDDDDDDDDDDDDD8888DDDDDDDDDDDDDDD........................................................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCrrrrrrrrrrrCCCCCCCCCCCCCCCCDDDDDDD9999DDDDDDDDDDDDDDDDDD8888888DDDDDDDDDDDDD........................................................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCrrrrrrCCCCCCCCCCCCCCCCDDDDDDD9999DDDDDDDDDDDDDDDDD888888888DDDDDDDDDDDD........................................................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDDD99999DDDDDDDDDDDDDDD88888888877777777DDDDD........................................................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCDD999999DDDDDDDDDDDDD8888888888777777777DDDD........................................................0000000000000000
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEECD9999999DDDDDDDDDDDD88888888877777777777DDD........................................................0000000000000000
+222222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEEEECD9999999999DDDDDDDDDD888888777777777777DDD........................................................6666600000000000
+222222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEEEEECD99999999999DDDDDDDDDDD88887777777777777DD........................................................6666666..00000AA
+222222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEEEEEEDD99999999999DDDDDDDDDDDDDDD77777777777777..................................................66666666666feeeAAAAAAA
+222222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEEEEEECCD9999999999DDDDDDhhhhhDDDDD7777777777777..................................................66666666666feeeAAAAAAA
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCEEEEEEEEEEEECCDD999999999DDDDDhhhhhhhDDDDD777777777777..................................................66666666666feeeAAAAAAA
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFEEEEEEEEEEECCDDD99999999DDDDhhhhhhhhDDDDDD77777777777..................................................66666666666feeeAAAAAAA
+22222222222222HHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFFFEEEECCCCCCCCCCDDD9999999DDhhhhhhhhhDDDDDD77777777777..................................................66666666666feeeAAAAAAA
+22222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFCCCCCCCCDDD99999999hhhhhhhhhhDDDDDD77777777777..................................................66666666666feeeAAAAAAA
+22222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFCCCCCCCCDDDDD999999hhhhhhhhhhDDDDDDD7777777777..................................................66666666666feeeAAAAAAA
+2222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFFCCCCCCCCDDDDDDD9999hhhhhhhhhhDDDDDDD7777777777.................................................666666666666feeeAAAAAAA
+222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFFCCCCCCCCDDDDDDDDDDhhhhhhhhhhhDDDDDDD7777777777.................................................666666666666feeeAAAAAAA
+222222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFFFCC11111CCCDDDDDDDDhhhhhhhhhhhDD666666666666666.................................................666666666666ffeeAAAAAAA
+222222HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFFF11111111CCCCCDDDDDDhhhhhhhhhhhD6666666666666666...............................................6666KKKKKKKKKKffeeeAAAAAA
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCFFFFFFFFF111111111CCCCCCCDDDDhhhhhhhhhhD66666666666666666..............................................6666KKKKKKKKKKKffeeeeAAAAA
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCGGGGGGFFFFFFFF111111111111CCCCCCDDDDhhhhhhhhD666666666666666666.............................................66666KKKKKKKKKKKKffeeeeAAAg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH%%%HCCCCCCCCCCCCCCCCCCCCGGGGGGGGFFFFFF11111111111111CCCCCCDDDDhhhhhhhC666666666666666666...........................................6666666KKKKKKKKKKKKffeeeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH%%%%%CCCCCCCCCCCCCCCCCCCGGGGGGGGGFFFFF1111111111111111CCCCCCCCDDhhhhhCC666666666666666666........................................666666666KKKKKKKKKKKKKfffeeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH%%%%%CCCCLLLLLLLLLCCCCCCGGGGGGGGGGG1111111111111111111CCCCCCCCCCCCCCCCC66666666666666666666......................................666666KKKKKKKKKKKKKKKKKffeeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH%%%%%CCCLLLLLLLLLLLCCCCCGGGGGGGGGG11111111111111111111CCCCCCCCCCCCCCCCC666666666666666666666.....................................666666KKKKKKKKKKKKKKKKKffeeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH%%%CCCLLLLLLLLLLLLCCCCCGGGGGGGGGG11111111111111111111CCCCCCCCCCCCCCCCC666666666666666666666....................................6666666KKKKKKKKKKKKKKKKKKffeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCLLLLLLLLLLLLLCCCCGGGGGGGGG111111111111111111111CCCCCCCCCCCCIIIIII666666666666666666666.................................666666644KKKKKKKKKKKKKKKKKKffeegggg
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHCCCCCLLLLLLLLLLLLLCCCCGGGGGGGG1111111111111111111111JJJJCCCCCCCCIIIIIII66666666666666666666................................6666664444KKKKKKKKKKKKKKKKKKffeegggg
+
+== Bloodvenom Falls (area 1765, 50 chunks) ==
+best spot: map 43.3, 49.1  world (5250.0, -850.0)  centroid map 43.1, 49.1
+Dmmmmmmmmmmmmmm
+Dmmmmmmmmmmmmmm
+DDmmmmmmmmmmmmm
+DDD#####mmmmmmm
+kkD#####mmmmmmm
+kkk#####mmmmmmm
+kkk#####mmmmmmD
+kkk####X##DDDDD
+DDD########DDDD
+DDDDDD######DDD
+DDDDDDD#####DDD
+DDDDDDDD####DDD
+jjjDDDDDDDDDDDD
+jjjjDDDDDDDDDDD
+jjjjDDDDDDDDDDD
+('X' = best spot)
+
+== Deadwood Village (area 1761, 122 chunks) ==
+best spot: map 48.0, 92.6  world (3583.33, -1116.67)  centroid map 48.2, 92.2
+DDDDDDDDDD8888887
+9DDDDDDDDDDD88887
+99DDDDDDDDDDDDDDD
+99DDDDDD#####DDDD
+99DDDDD#######DDD
+99DDDD########DDD
+999DD#########DDD
+9999##########DDD
+9999##########DDD
+9999##########DDD
+DDD#####X#####DDD
+DDD###########DD6
+DDD###########D66
+DDD##########D666
+DDDD########D6666
+CDDDD#######C6666
+CCCCDD#####CC6666
+CCCCCCCCCCCCC6666
+CCCCCCCCCCCCC6666
+CCCCCCCCCCCCC6666
+('X' = best spot)
+
+== Emerald Sanctuary (area 2479, 60 chunks) ==
+best spot: map 50.9, 81.3  world (4016.67, -1283.33)  centroid map 50.9, 81.6
+DDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDD
+DDDDDDDD##DDDDDDD
+DDDDDDD####DDDDDD
+DDDDDD#######DDDD
+DDDDD#########DDD
+DDDD####X####7777
+DDD##########7777
+DDD#########77777
+DDDDD######777777
+DDDDDDD####777777
+DDDDDDDDDDDD77777
+DDDhhhhhDDDDD7777
+DDhhhhhhhDDDDD777
+('X' = best spot)
+
+== Felpaw Village (area 1762, 122 chunks) ==
+best spot: map 61.9, 9.1  world (6783.33, -1916.67)  centroid map 61.8, 8.9
+aaaaaaaaaaaaaaaa
+DDDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDD
+DDD##########DDD
+DDD##########DDD
+DDD##########DDD
+DDD##########ooo
+DDD##########ooo
+DDD##########ooo
+DDD#####X####ooo
+DDD##########ooD
+DDDD#########ooo
+DDDD#########ooo
+DDDD#########ooo
+DDDDD########ooo
+DDDDDD#######DDD
+DDDDDDDDDDDDDDDD
+nDDDDDDDDDDDDDDD
+nnDDDDDDDDDDDDDD
+('X' = best spot)
+
+== Irontree Woods (area 1767, 452 chunks) ==
+best spot: map 52.0, 23.9  world (6216.67, -1350.0)  centroid map 52.3, 24.1
+$$$$$$$$DDDDDDDDDDDDDDDDDDDDDiiii
+$$$$$$$$DDDDDDDDDDDDDDDDDDDDDiiii
+$$$$$$$$DDDDDDDDDDDDDDDDDDDDDDiii
+$$$$$$$$$DDDDD########DDDDDDDDDii
+$$$$$$$$$$DD#############DDDDDDDD
+$$$$$$$$$DD###############DDDDDDD
+$$$$$$$$DD#################DDDDDD
+$$$$$$$DDD####################DDD
+$$$$$$DDD#####################DDD
+$$$$$$DD######################Dqq
+$$$$$$D#######################qqq
+$$$$$DD######################Dqqq
+$$$$DD#######################qqqq
+DDDDD########################qqqq
+DDDD############X###########qqqqq
+DDD#########################qqqqq
+DDD#########################qqqqq
+DDD#########################qqqqq
+DDDD########################qqqqq
+DDDDDD######################qqqqq
+DDDDDD######################qqqqq
+DDDDDD#####################DDDDDD
+DDDDDDD################DD#DDDDDDD
+DDDmmmDD############DDDDDDDDDDDDD
+DmmmmmmDD##########DDDDDDDDDDDDDD
+DmmmmmmmD#########DDDDDDbbbbbbbbb
+mmmmmmmmmmm######DDDDDDDbbbbbbbbb
+mmmmmmmmmmmmm##DDDDDDDDDbbbbbbbbb
+mmmmmmmmmmmmmDDDDDDDDDDDbbbbbbbbb
+mmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbb
+mmmmmmmmmmmmmmDDDDDDDDDDbbbbbbbbb
+('X' = best spot)
+
+== Jadefire Glen (area 2480, 114 chunks) ==
+best spot: map 41.0, 85.7  world (3850.0, -716.67)  centroid map 40.8, 85.6
+D@@@@@@@DDDDDDDDDDDDD
+DDD@@@DDDDDDDDDDDDDDD
+DDDDDDDDDDDDDDDDDDDDD
+DDD####DDDDDDDDDDDDDD
+DDD####DDDDDDDDDDDDDD
+DDD####DDDDDDDDDDDDDD
+DDD#####DDDDDDDDDDDDD
+CDD######DDDDDDDDDDDD
+ECD#######DDDDDDDDDDD
+EECD##########DDDDDDD
+EECD###########DDDDDD
+EEEDD#####X#####DDDDD
+EEECCD##########DDDDD
+EEECCDD#########DDDDD
+EEECCDDD########DDDDh
+CCCCCCCDDD#######DDhh
+CCCCCCCDDD########hhh
+CCCCCCCDDDDD######hhh
+CCCCCCCDDDDDDD####hhh
+CCCCCCCDDDDDDDDDDhhhh
+C11111CCCDDDDDDDDhhhh
+111111CCCCCDDDDDDhhhh
+('X' = best spot)
+
+== Jadefire Run (area 2618, 166 chunks) ==
+best spot: map 42.8, 17.8  world (6450.0, -816.67)  centroid map 42.8, 17.4
+BBBBZPPPPPBBBDDDDDDDDDDDD
+BBBBBBBBBBBBBDDDDDDDDDDDD
+BBBBBBBBBBBBBDDDDDDDDDDDD
+BBBBBBBBBBBBDDDD#DDDDDDDD
+BBBBBBBBBBB#########DDDDD
+BBBBBBBBBB##########DDDDD
+BBBBBBBBDD##########DDDDD
+BBBBBBBBD############DDDD
+BBBBBBBB##############DDn
+BBBBBBDD#############DDnn
+BBBDDDD#############DDnnn
+BBBDDD######X######DDDnnn
+BBDDD#############DDDnnnn
+BDDDD#############DDnnnnn
+BDD###############Dnnnnnn
+BDD##############DDnnnnnn
+BDD#####DDDD####DDnnnnnnn
+DDD####DDDDDDDDDDnnnnnnnn
+DDD###DDDDDDDDDDnnnnnnnnn
+DDDDDDDDDDDDDDDnnnnnnnnnn
+DDDDDDDDDDDDDDDnnnnnnnnnn
+DDDDDDDDDDDDDDDnnnnnnnnnn
+('X' = best spot)
+
+== Jaedenar (area 1763, 149 chunks) ==
+best spot: map 37.5, 58.7  world (4883.33, -516.67)  centroid map 37.3, 58.6
+rrrDDppppDDDDDDDDDDDl
+rrrDDppppDDDDDDDDDDDD
+rrrDDppppDDDDDDDDDDDD
+rrrDDpppp########DDDD
+rrrDDpppp#########DDD
+rrrDDppp##########DDD
+rrrDDD############DDD
+rrrDD#############DDD
+rrrD##############DDD
+rrr########X######DDD
+rrr###############DDD
+rrr###############DDD
+rr@###############DDD
+rr@##############DDDD
+rr@@@#########DDDDDDD
+r@@@@@@@@@@@@@@@@@DDD
+r@@@@@@@@@@@@@@@@@@DD
+r@@@@@@@@@@@@@@@@@@@D
+('X' = best spot)
+
+== Morlos'Aran (area 2478, 155 chunks) ==
+best spot: map 57.2, 87.4  world (3783.33, -1650.0)  centroid map 57.1, 87.0
+888DDDDDDDDDDDDDDD...
+88888DDDDDDDDDDDDD...
+888888DDDDDDDDDDDD...
+88888########DDDDD...
+88888#########DDDD...
+8888###########DDD...
+888############DDD...
+888#############DD...
+DDDD##############...
+DDDDD#############...
+hDDDDD#####X######...
+hDDDDDD###########...
+hDDDDDD###########...
+hDDDDDD###########...
+hDDDDDDD##########...
+hDDDDDDD##########...
+hDDDDDDD##########...
+hDD666666666666666...
+hD6666666666666666...
+D66666666666666666...
+('X' = best spot)
+
+== Ruins of Constellas (area 2481, 240 chunks) ==
+best spot: map 37.0, 69.1  world (4483.33, -483.33)  centroid map 37.1, 69.1
+rrrrrjjjjjjjjjjjjjjjDDDDD
+rrrrrjjjjjjjjjjjjjjjDDDDD
+rrrrrjjjjjjjjjjjjjjjDDDDD
+rrrr#jjjjjjjjjjjjjjjDDDDD
+rrrr#jjjjjjjjjjjjjjDDDDDD
+rrrr###jjjjjjjjjDDDDDDDDD
+rrr#################DDDDD
+rrr##################DDDD
+rrr###################DDD
+rrr###################DDD
+rrr###################DDD
+rrr###################DDD
+rrr#########X#########DDD
+rrrr##################DDD
+rrrr##################DDD
+rrrrrDDD##############DDD
+rrrrrDDD#############DDDD
+rrrrrDDD#############DDDD
+rrrrrDDDD##########DDDDDD
+CCCCCDDDD#########DDDDDDD
+CCCCCDDDDD#######DDDDDDDD
+CCCCCDDDDDDD###DDDDDDDDDD
+CCCCCDDDDDDDDDDDDDDDDDDDD
+CCCCCDDDDDDD9999DDDDDDDDD
+CCCCCDDDDDDD9999DDDDDDDDD
+('X' = best spot)
+
+== Shatter Scar Vale (area 1766, 277 chunks) ==
+best spot: map 45.1, 39.6  world (5616.67, -950.0)  centroid map 44.9, 40.0
+DDDDDDDDDDDDDDDnnnnnnnnnnn
+DDDDDDDDDDDDDDDnnnnnnnnnnn
+DDDDDDDDDDDDDDDDnnnnnnnnnn
+DDDDDDDDDDDD###DDnnnnnnnnn
+DDDDDDDDDD######DDnnnnnnnn
+DDDDDDDDDD#######Dnnnnnnnn
+DDDDDD##############nnnnnn
+DDDDD#################nnDD
+DDDDD#################DDDD
+DDDDD##################DDD
+DDDD###################DDD
+DDD####################DDD
+DDD##########X#########DDD
+DDD####################DDD
+DDD###################DDDD
+DDDD##################DDDD
+DDDD#################DDDDD
+DDDD#################DDDDD
+DDDDD###############DDDDDD
+DDDDDDlllll#########DDDbbb
+kkkkkDlllll########DDDbbbb
+kkkkkklllll#######DDbbbbb&
+kkkkkklllll######DDDbb&&&&
+kkkkkklllllllDDDDDDbb&&&&&
+DDDDDDllllllllDDDDDbb&&&&&
+DDDDDDDDDllllllDDDDbb&&&&&
+('X' = best spot)
+
+== Talonbranch Glade  (area 1998, 160 chunks) ==
+best spot: map 63.0, 23.9  world (6216.67, -1983.33)  centroid map 62.9, 24.2
+DDDDDDDDDDDDDDDDDccc
+nDDDDDDDDDDDDDDDDccc
+nnDDDDDDDDDDDDDDDccc
+nnnnnDDDDDDDDD###ccc
+nnnnnDDDDDDDD####ccc
+nnnnnD###########ccc
+nnnnn############ccc
+nnnnD############ccc
+nnnn#############ccc
+nnnn#############ccc
+nnn#######X######ccc
+nnn#############Dccc
+nnn#############Dccc
+nnn#############Dccc
+nnn#############Dccc
+nnn#############Dccc
+nnn#############Dccc
+nnDDDDDDDDDDDDDDDccc
+nDDDDDDDDDDDDDDDDccc
+DDDDDDDDDDDDDDDDDccc
+('X' = best spot)
+
+== Timbermaw Hold (area 1769, 26 chunks) ==
+best spot: map 65.4, 10.0  world (6750.0, -2116.67)  centroid map 65.3, 10.0
+iiiDDDDcc
+iiiDDDDcc
+iiiDDDDcc
+iii###Dcc
+iii###Dcc
+iii###Dcc
+iii###Dcc
+iii#XDDcc
+iii###Dcc
+iii###Dcc
+iii###Dcc
+iii###Dcc
+iiiDDDDcc
+DDDDDDDcc
+DDDDDDDcc
+('X' = best spot)

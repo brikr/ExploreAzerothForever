@@ -1,0 +1,436 @@
+Hillsbrad Foothills (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A      36  Alterac Mountains
+  B      45  Arathi Highlands
+  C      47  The Hinterlands
+  D     130  Silverpine Forest
+  E     213  Deep Elem Mine
+  F     230  The Greymane Wall
+  G     231  Beren's Peril
+  H     233  Ambermill
+  I     267  Hillsbrad Foothills
+  J     271  Southshore
+  K     272  Tarren Mill
+  L     275  Durnholde Keep
+  M     278  Lordamere Internment Camp
+  N     279  Dalaran
+  O     281  Ruins of Alterac
+  P     285  Southpoint Tower
+  Q     286  Hillsbrad Fields
+  R     288  Azurelode Mine
+  S     289  Nethander Stead
+  T     290  Dun Garok
+  U     294  Eastern Strand
+  V     295  Western Strand
+  W     313  Northfold Manor
+  X     324  Stromgarde Keep
+  Y     327  Faldir's Cove
+  Z     328  The Drowned Reef
+  a     334  Circle of West Binding
+  b     335  Circle of Inner Binding
+  c     348  Aerie Peak
+  d     349  Wildhammer Keep
+  e     896  Purgation Isle
+  f    1056  Darrow Hill
+  g    1057  Thoradin's Wall
+  h    1338  Lordamere Lake
+  i    1357  Gallows' Corner
+  j    1677  Gavin's Naze
+  k    1678  Sofera's Naze
+  l    1679  Corrahn's Dagger
+  m    1680  The Headland
+  n    1681  Misty Shore
+  o    1683  Growless Cave
+  p    1684  Chillwind Point
+  q    1857  Thoradin's Wall
+  r    1858  Boulder'gor
+  s    1880  Featherbeard's Hovel
+  t    2397  The Great Sea
+  u    3486  Ravenholdt Manor
+  v   17065  Gilneas
+  w   17066  Shark-Infested Waters
+  x   17707  Old Dalaran Ruins
+
+== Whole zone (UiMap tile range) ==
+DDDDDDDDDDhhhhhhNNNNNNNxxxxxxxnOOOOOOOOOOOOOOOOOiiiiiiiiiiiAAAAAAAAAAAppppppppppAAAAACCCCCCCCCCC
+DDDDDDDDDDDhhhhhNNNNNNNxxxxxxxxOOOOOOOOOOOOOOOiiiiiiiiiiiAAAAAAAAAAAAAppppppppppAAAACCCCCCCCCCCC
+DDDDDDDDDDDDhhhDNNNNNNNNNxxxxxxOOOOOOOOOOOOOOiiiiiiiiiiiAAAAAAAAAAAAAAppppppppppAAAACCCCCCCCCCCC
+EEDDDDDDDDDDDDDDNNNNNNNNNNxxxxxOOOOOOOOOOOOOiiiiiiiiiikAAAAAAAAAAAAAAApppppppppAAAAACCCCCCcccccc
+EEDDDDDDDDDDDDDDNNNNNNNNNNNxxxxOOOOOOOOOOOOOiiiiiiiiikkkAAAAAAAAAAAAAApppppppppAAAAACCCCCcccccdd
+EEDDDDDDDDDDDDDNNNNNNNNNNNNNxxxOOOOOOOOOOOoooiiiiiiiAkkkkkAAAAAAAAAAAAppppppppppAAAAACCCCcccccdd
+EEDDDDDDDDDDDDDNNNNNNNNNNNNNNxxxOOOOOOooooooooiiiiiAAkkkkkkAAIIIIIAAAAppppppppppAAAAACCCccccccdc
+EDDDDDDDDDDDDDDNNNNNNNNNNNNNNxxNxOOOOOoooooooooiiiAAAkkkkkkkIIIIIIIAAAppppppppppAAAAACCCccccccdd
+DDDDDDDDDDDDDDDNNNNNNNNNNNNNNNxxxxOOOOooooooooollAAAAAkkkkkkIIIIIIIIAAAppppppppAAAAAACCCcccccccc
+DDDDDDDDDDDDDDDNNNNNNNNNNNNNNNxxxxxxooooooooooolllAAAIIkkkkkIIIIIIIIIAAAAAApppAAAAAAACCCcccccccc
+DDDDDDDDDDDDDDDDNNNNNNNNNNNNNNxxxxxxoooooooooolllllAIIIkkkkkIIIIIIIIIIAAAAAAAAAAAAAAAICCcccccccc
+DDDDDDDDDDDDDDDDDNNNNNNNNNNNNNNNNNxxooooooooollllllIIIIIkkkIIIIIIIIIIIIIAAAAAAAAAAAAAICCCCCCCCCC
+DDDDDDDDDDDDDDDDDNNNNNNNNNNNNNNNNNNjoooooooolllllllIIIIKKKKKKKIIIIIIIIIIIAAAAuuAAAAAAICCCCCCCsss
+DDDDDDHHHHHHDDDDDDNNNNNNNNNNNNNNNNNjjoooooollllllllIIIKKKKKKKKKIIIIIIIIIIIIuuuuuAAAAAICCCCCCCsss
+DHHHHHHHHHHHHDDDDDNNNNNNNNNNNNNNNjjjjjjjmmmllllllllIIIKKKKKKKKKKIIIIIIIIIIIuuuuuuuAAAICCCCCCCsss
+HHHHHHHHHHHHHHDDDDNNNNNNNNNNNNNNNjjjjjjjmmmmllllllllIIKKKKKKKKKKKIIIIIIIIIIIuuuuuuAAAICCCCCCCsss
+HHHHHHHHHHHHHHDDDDDNNNNNNNNNNNNNNjjjjjjjmmmmllllllllIIKKKKKKKKKKKIIIIIIIIIIIIuuuuuIIIICCCCCCCCCC
+HHHHHHHHHHHHHHDDDDMNNNNNNNNNNNNQjjjjjjjmmmmmmlllllllIIKKKKKKKKKKKIIIIIIIIIIIIIuuuIIIIICCCCCCCCCC
+HHHHHHHHHHHHHHDDMMMMMNNNNNNNNNQQjjjjjjmmmmmmmlllllllIIKKKKKKKKKKKIIIIIIIIIIIIIIuIIIIIICCCCCCCCCC
+HHHHHHHHHHHHHHDDMMMMMMMMNNNNNNQQjjjjjQmmmmmmmlllllllIIKKKKKKKKKKKIIIIIIIIIIIIIIIIIIIIICCCCCCCCCC
+HHHHHHHHHHHHHHDDDDMMMMMMMMMNNNQQjjjjQQmmmmmmffffllllIIKKKKKKKKKKKIIIIIIIIIIIIIIIIIIIIIICCCCCCCCC
+HHHHHHHHHHHHHDDDDDMMMMMMMMMQQQQQQQQQQQmmmmmmfffflllIIIKKKKKKKKKKKIIIIIIIIILLLLLLIIIIIIICCCCCCCCC
+HHHHHHHHHHHHDDDDDDDMMMMMMMQQQQQQQQQQQQQmmmmmfffffffIIIIKKKKKKKKKIIIIIIIIILLLLLLLLIIIIIIIIIIIBBBB
+HHHHHHHHHHHHDDDDDDDMMMMMMQQQQQQQQQQQQQQmmmmffffffffIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLIIIIIIIIIIBBBB
+HHHHHHHHHHHDDDDDDDDDMMMMQQQQQQQQQQQQQQQQmmmffffffffIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLIIIIIIIIIBBBB
+DDGHHHHHHHDDDDDDDDDDIIIQQQQQQQQQQQQQQQQQQfffffffffIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLIIIIBBBBB
+DDGGGGGDDDDDDDDDDDDDIIIQQQQQQQQQQQQQQQQQQfffffffffIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLLIggBBBBBB
+DDGGGGGDDDDDDDDDDDIIIIIQQQQQQQQQQQQQQQQQIIfffffffIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLLLggggBBBBB
+DDGGGGGGDDDDDDDDDIIIIIQQQQQQQQQQQQQQQQQQIIIIffffIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLLLggggBBBBB
+DDGGGGGGDDDDDDDDIIIIIIQQQQQQQQQQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLLLggqqBBBBB
+DDGGGGGGGDDDDDDIIIIIIIQQQQQQQQQQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLLggqqBBBBBB
+DDDDDDDDDDDDDDIIIIIIIIQQQQQQQQQQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLggqqqBBBBBB
+DDDDDDDDDDDDDDIIIIIIIIQQQQQQQQQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLLLggqqBBBBBBB
+DDDDDDDDDDDDDIIIIIIIIIIQQQQQQQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLLLLggqqBBBBBBWW
+DDDDDDDDDDDDDIIIIPPPPIIIIIIQQQQQQQQIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLLLLggqqqBBBBWWWW
+DDDDDDDDDDDDIIIIPPPPPPPPIIIIIIIIIIIIIIIIIIIJJJJJJJJIIIIIIIIIIIIIIIIIIIIILLLLLLLLLLggqqqBBBBWWWWW
+DDDDDDDDDDDDIIIIPPPPPPPPIIIIIIIIIIIIIIIIIIIJJJJJJJJJIIIIIIIIIIIIIIIIIIIIILLLLLLLLggqqqBBBBWWWWWW
+DDDDDDDDDDDDIIIIPPPPPPPPRRRRRIIIIIIIIIIIIIIJJJJJJJJJJIIISSSSSIIIIIIIIIIIIIILLLLLggqqqBBBBWWWWWWW
+DDDDDDDDDDDDIIIIPPPPPPPRRRRRRIIIIIIIIIIIIIIJJJJJJJJJJIIISSSSSSIIIIIIIIIIIIIIILgggqqqaaaaBWWWWWWW
+DDDDDDDDDDDDIIIIPPPPPPRRRRRRRRIIIIIIIIIIIIIJJJJJJJJJJIIISSSSSSSSSSSIIIIIIIIIIIgggqqaaaaaaWWWWWWW
+DDDDDDDDDDDDDDIIIPPPPRRRRRRRRRRIIIIIIIIIIIIJJJJJJJJJJIIISSSSSSSSSSSSIIIIIIIIIgggqqqaaaaaaWWWWWWW
+FFFFDDDDDDDDDDIIIIIIIRRRRRRRRRRRIIIIIIIIIIIJJJJJJJJJJIIISSSSSSSSSSSSIIIIIIIIgggqqqaaaaaaaWWWWWWW
+FFFFFDDDDDDDDDIIIIIIIRRRRRRRRRRRIIIIIIIIIIIJJJJJJJJJJIISSSSSSSSSSSSSIIIIIIIIggqqqBaaaaaaaWWWWWWW
+vvvFFFDDDDDDIIIIIIIVVRRRRRRRRRRRIIIIIIIIIIIJJJJJJJJUUUISSSSSSSSSSSSSIIIIIIIIgqqqBBBaaaaaBBWWWWWW
+vvvvFFFDDDDIIIIIIVVVVVVVRRRRRRRRIIIIIIIIIIIVVJJJJJJUUUUSSSSSSSSSSSSSIIIIIIIggqqBBBBBaaaBBBBWWWWW
+vvvvvFFFDDIIIIIIIVVVVVVVVRRRRRRRIIIIIIIIIVVVVVJJJJJUUUUUSSSSSSSSSSSTIIIIIIIgqqqBBBBBBBBBBBBBBBBB
+vvvvvvFFFIIIIIIIIVVVVVVVVRRRRRRRVVVVVVVVVVVVVVVJJJUUUUUUUSSSSSSSSTTTTIIIIIggqqBBBBBBBBBBBBBBBrrr
+vvvvvvvFFFIIIIIIIVVVVVVVVVRRRRRVVVVVVVVVVVVVVVVVVVUUUUUUUSSSSSSSTTTTTIIIIggqqBBBBBBBBBBBBBBBrrrr
+vvvvvvvFFFIIIVVVVVVVVVVVVVRRRRVVVVVVVVVVVVVVVVVVVVUUUUUUUUSSSSSTTTTTTTIIIggqqBBBBBBBBBBBBBBrrrrr
+vvvvvvvvFFwVVVVeeeeeeVVVVVVVVVVVVVVVVVVVVVVVVVVVVUUUUUUUUUSSSSTTTTTTTTIIggqqBBBBBBBBBBBBBBrrrrrr
+vvvvvvvvFwwVVeeeeeeeeeVVVVVVVVVVVVVVVVVVVVVVVVVVUUUUUUUUUUUSSTTTTTTTTTTIgqqqBBBBBBBBBBBBBBrrrrrr
+vvvvvvvwwwwVeeeeeeeeeeeeVVVVVVVVVVVVVVVVVVVVVVVVUUUUUUUUUUUUUTTTTTTTTTTggqqBBBBBBBBBBBBBBBrrrrrr
+vvvvvvvwwwweeeeeeeeeeeeeeVVVVVVVVVVVVVVVVVVVVVVVUUUUUUUUUUUUUUTTTTTTTTTggqqBBBBBBBBBBBBBBBrrrrrr
+vvvvvvvwwweeeeeeeeeeeeeeeVVVVVVVVVVVVVVVVVVVVVUUUUUUUUUUUUUUUUUTTTTTTTTIBqBBBBBBBBBBBBBBBBrrrrrr
+vvvvvwwwweeeeeeeeeeeeeeeeeVVVVVVVVVVVVVVVVVVVUUUUUUUUUUUUUUUUUUUTTTTTTTIBBBBBBBBBBBBBBBBBBrrrrrr
+vvvvvwwwweeeeeeeeeeeeeeeeeVVVVVVVVVVVttttVVVVUUUUUUUUUUUUUUUUUUUUTTTTTIIBBBBBBBBBBBBBBBBBBBrrrrr
+vvvvvvwweeeeeeeeeeeeeeeeeeVVVtttttttttttttttVUUUUUUUUUUUUUUUUUUUUTTTTTIIBBBBBBBBBBBBBBBBBBBBrrrr
+vvvvvvwweeeeeeeeeeeeeeeeeVVVVtttttttttttttttttUUUUUUUUUUUUUUUUUUUTTTTTIIBBBBBBBBBBBBBBBBBBBBBBBB
+vvvvvwwweeeeeeeeeeeeeeeeeVVtttttttttttttttttttUUUUUUUUUUUUUUUUUUUUTTTIIIBBBBBBBBBBBBBBBBBBBbbbbb
+vvvvvvwwweeeeeeeeeeeeeeetttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUTTTIIIBBBBBBBBBBBBBBBBBBBbbbbb
+vvvvvvwwwweeeeeeeeeeeeeettttttttttttttttttttttttUUUUUUUUUUUUUUUUUUIIIIIIBBBBBBBBBXXXXXXXXXXbbbbb
+vvvvvvwwwwweeeeeeeeeeeeetttttttttttttttttttttttttUUUUUUUUUUUUUUUUUIIIIIIBBBBBBBBXXXXXXXXXXXbbbbb
+vvvvvvwwwwwwweeeeeeeeeeettttttttttttttttttttttttttUUUUUUUUUUUUUUUUIIIIIIBBBBBBBXXXXXXXXXXXXbbbbb
+vvvvvvvwwwwwwweeeeeeeeetttttttttttttttttttttttttttUUUUUUUUUUUUUUUUIIIIIBBBBBBBBXXXXXXXXXXXXbbbbb
+vvvvvvvvwwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUIIIIBBBBBBBXXXXXXXXXXXXXbbbbb
+vvvvvvvvwwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUIIBBBBBBXXXXXXXXXXXXXXbbbbb
+vvvvvvvvwwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUBBBBBBXXXXXXXXXXXXXXXbbbbb
+vvvvvvvvwwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUUUUBBXXXXXXXXXXXXXXXXBBBBB
+vvvvvvvvvwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUUUUBXXXXXXXXXXXXXXXXXBBBBB
+vvvvvvvvvwwwwwwwwwwtttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUUUUBXXXXXXXXXXBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwttttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUUUUBBXXXXXXXXBBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwwtttttttttttttttttttttttttttttUUUUUUUUUUUUUUUUUUUUUUUBBBXXXXXXBBBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwwtttttttttttttttttttttttttttttUUUUUUttttttttttttUUUUUZZZZZZZBBBBBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwwwttttttttttttttttttttttttttttUUUtttttttttttttttUUUUZZZZZZZZBBBBBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwwwttttttttttttttttttttttttttttUUUttttttttttttttttUUZZZZZZZZZBBBBBBBBBBBBBBBB
+vvvvvvvvvwwwwwwwwwwwwwttttttttttttttttttttttttttttttttttttttttttttttttZZZZZZZZZZBBBBBBBBBYYYYYYY
+vvvvvvvvvwwwwwwwwwwwwwtttttttttttttttttttttttttttttttttttttttttttttttttZZZZZZZZZYYYYYYYYYYYYYYYY
+vvvvvvvvvvvwwwwwwwwwwwttttttttttttttttttttttttttttttttttttttttttttttttttZZZZZZZZYYYYYYYYYYYYYYYY
+vvvvvvvvvvvwwwwwwwwwwwttttttttttttttttttttttttttttttttttttttttttttttttttZZZZZZZZYYYYYYYYYYYYYYYY
+vvvvvvvvvvvwwwwwwwwwwwttttttttttttttttttttttttttttttttttttttttttttttttttZZZZZZZZYYZZYYYYYYYYYYYY
+
+== Azurelode Mine (area 288, 93 chunks) ==
+best spot: map 27.6, 60.2  world (-883.33, 183.33)  centroid map 28.1, 60.5
+PPPIIIIIIQQQQQQQQ
+PPPPPPIIIIIIIIIII
+PPPPPPIIIIIIIIIII
+PPPPPP#####IIIIII
+PPPPP######IIIIII
+PPPP########IIIII
+PPP##########IIII
+III###########III
+III#####X#####III
+IVV###########III
+VVVVVV########III
+VVVVVVV#######III
+VVVVVVV#######VVV
+VVVVVVVV#####VVVV
+VVVVVVVV####VVVVV
+eeeVVVVVVVVVVVVVV
+eeeeVVVVVVVVVVVVV
+eeeeeeVVVVVVVVVVV
+('X' = best spot)
+
+== Darrow Hill (area 1056, 60 chunks) ==
+best spot: map 48.4, 32.0  world (-283.33, -483.33)  centroid map 48.2, 32.4
+jmmmmmmlllllllII
+mmmmmmmlllllllII
+mmmmmmmlllllllII
+mmmmmm####llllII
+mmmmmm####lllIII
+Qmmmmm#######III
+Qmmmm########III
+QQmmm###X####III
+QQQ#########IIII
+QQQ#########IIII
+QQII#######IIIII
+QQIIII####IIIIII
+QIIIIIIIIIIIIIII
+QIIIIIIIIIIIIIII
+QIIIIIIIIIIIIIII
+('X' = best spot)
+
+== Dun Garok (area 290, 90 chunks) ==
+best spot: map 69.3, 75.8  world (-1216.67, -1150.0)  centroid map 69.5, 75.5
+SSSSSSSSSSIIIIII
+SSSSSSSSSSIIIIII
+SSSSSSSSSSIIIIII
+SSSSSSSSS#IIIIII
+SSSSSSS####IIIII
+SSSSSS#####IIIIg
+SSSSS#######IIIg
+SSSS########IIgg
+USS##########Igq
+UUU##########ggq
+UUUU####X####ggq
+UUUUU########IBq
+UUUUUU#######IBB
+UUUUUUU#####IIBB
+UUUUUUU#####IIBB
+UUUUUUU#####IIBB
+UUUUUUUU###IIIBB
+UUUUUUUU###IIIBB
+UUUUUUUUIIIIIIBB
+UUUUUUUUIIIIIIBB
+UUUUUUUUIIIIIIBB
+('X' = best spot)
+
+== Durnholde Keep (area 275, 249 chunks) ==
+best spot: map 79.7, 39.8  world (-450.0, -1483.33)  centroid map 79.8, 39.6
+KKIIIIIIIIIIIIIIuIIIIIICCCC
+KKIIIIIIIIIIIIIIIIIIIIICCCC
+KKIIIIIIIIIIIIIIIIIIIIIICCC
+KKIIIIIIIII######IIIIIIICCC
+KIIIIIIIII########IIIIIIIII
+IIIIIIII###########IIIIIIII
+IIIIII##############IIIIIII
+IIIII###################III
+IIII####################Igg
+III#####################ggg
+III#####################ggg
+III##########X##########ggq
+IIII###################ggqq
+IIII##################ggqqq
+IIII##################ggqqB
+IIIII################ggqqBB
+IIIIIII#############ggqqqBB
+IIIIIIIII##########ggqqqBBB
+IIIIIIIIII########ggqqqBBBB
+IIIIIIIIIIII#####ggqqqBBBBW
+IIIIIIIIIIIIII#gggqqqaaaaBW
+SSSSIIIIIIIIIIIgggqqaaaaaaW
+SSSSSIIIIIIIIIgggqqqaaaaaaW
+SSSSSIIIIIIIIgggqqqaaaaaaaW
+('X' = best spot)
+
+== Eastern Strand (area 294, 476 chunks) ==
+best spot: map 59.9, 89.8  world (-1516.67, -850.0)  centroid map 60.0, 89.2
+IJJJJJJJJJJIIISSSSSSSSSSSSIIIIIIII
+IJJJJJJJJJJIIISSSSSSSSSSSSIIIIIIII
+IJJJJJJJJJJIISSSSSSSSSSSSSIIIIIIII
+IJJJJJJJJ###ISSSSSSSSSSSSSIIIIIIII
+IVVJJJJJJ####SSSSSSSSSSSSSIIIIIIIg
+VVVVJJJJJ#####SSSSSSSSSSSTIIIIIIIg
+VVVVVJJJ#######SSSSSSSSTTTTIIIIIgg
+VVVVVVVV#######SSSSSSSTTTTTIIIIggq
+VVVVVVVV########SSSSSTTTTTTTIIIggq
+VVVVVVV#########SSSSTTTTTTTTIIggqq
+VVVVVV###########SSTTTTTTTTTTIgqqq
+VVVVVV#############TTTTTTTTTTggqqB
+VVVVVV##############TTTTTTTTTggqqB
+VVVV#################TTTTTTTTIBqBB
+VVV###################TTTTTTTIBBBB
+VVV####################TTTTTIIBBBB
+ttV####################TTTTTIIBBBB
+tttt###################TTTTTIIBBBB
+tttt####################TTTIIIBBBB
+ttttt###################TTTIIIBBBB
+tttttt##################IIIIIIBBBB
+ttttttt########X########IIIIIIBBBB
+tttttttt################IIIIIIBBBB
+tttttttt################IIIIIBBBBB
+tttttttt#################IIIIBBBBB
+tttttttt###################IIBBBBB
+tttttttt####################BBBBBB
+tttttttt#######################BBX
+tttttttt#######################BXX
+tttttttt#######################BXX
+tttttttt#######################BBX
+tttttttt#######################BBB
+tttttttt######tttttttttttt#####ZZZ
+tttttttt###ttttttttttttttt####ZZZZ
+tttttttt###tttttttttttttttt##ZZZZZ
+ttttttttttttttttttttttttttttZZZZZZ
+tttttttttttttttttttttttttttttZZZZZ
+ttttttttttttttttttttttttttttttZZZZ
+('X' = best spot)
+
+== Hillsbrad Fields (area 286, 224 chunks) ==
+best spot: map 32.8, 36.7  world (-383.33, 16.67)  centroid map 32.6, 36.9
+NNNNNNNNNNNNNNjjjjjjjmmml
+NNNNNNNNNNNNNNjjjjjjjmmmm
+NNNNNNNNNNNNNNjjjjjjjmmmm
+NNNNNNNNNNNN#jjjjjjjmmmmm
+MMNNNNNNNNN##jjjjjjmmmmmm
+MMMMMNNNNNN##jjjjj#mmmmmm
+MMMMMMMMNNN##jjjj##mmmmmm
+MMMMMMMM###########mmmmmm
+MMMMMMM#############mmmmm
+MMMMMM##############mmmmf
+DMMMM################mmmf
+DIII##################fff
+DIII##################fff
+IIII########X########IIff
+III##################IIII
+III#################IIIII
+III#################IIIII
+III#################IIIII
+III################IIIIII
+IIII##############IIIIIII
+PPIIIIII########IIIIIIIII
+PPPPPIIIIIIIIIIIIIIIIIIIJ
+PPPPPIIIIIIIIIIIIIIIIIIIJ
+PPPPPRRRRRIIIIIIIIIIIIIIJ
+('X' = best spot)
+
+== Nethander Stead (area 289, 122 chunks) ==
+best spot: map 64.1, 61.7  world (-916.67, -983.33)  centroid map 63.7, 61.4
+IIIIIIIIIIIIIIIIIIL
+IIIIIIIIIIIIIIIIIII
+IIIIIIIIIIIIIIIIIII
+JIII#####IIIIIIIIII
+JIII######IIIIIIIII
+JIII###########IIII
+JIII############III
+JIII############III
+JII#############III
+UUI######X######III
+UUU#############III
+UUUU###########TIII
+UUUUU########TTTTII
+UUUUU#######TTTTTII
+UUUUUU#####TTTTTTTI
+UUUUUU####TTTTTTTTI
+UUUUUUU##TTTTTTTTTT
+UUUUUUUUUTTTTTTTTTT
+UUUUUUUUUUTTTTTTTTT
+UUUUUUUUUUUTTTTTTTT
+('X' = best spot)
+
+== Purgation Isle (area 896, 204 chunks) ==
+best spot: map 18.2, 82.0  world (-1350.0, 483.33)  centroid map 18.1, 82.3
+vFFFIIIIIIIIVVVVVVVVRRRR
+vvFFFIIIIIIIVVVVVVVVVRRR
+vvFFFIIIVVVVVVVVVVVVVRRR
+vvvFFwVVVV######VVVVVVVV
+vvvFwwVV#########VVVVVVV
+vvwwwwV############VVVVV
+vvwwww##############VVVV
+vvwww###############VVVV
+wwww#################VVV
+wwww#################VVV
+vww#########X########VVV
+vww#################VVVV
+www#################VVtt
+vwww###############ttttt
+vwwww##############ttttt
+vwwwww#############ttttt
+vwwwwwww###########ttttt
+vvwwwwwww#########tttttt
+vvvwwwwwwwwwwwtttttttttt
+vvvwwwwwwwwwwwtttttttttt
+vvvwwwwwwwwwwwtttttttttt
+('X' = best spot)
+
+== Southpoint Tower (area 285, 45 chunks) ==
+best spot: map 20.3, 52.3  world (-716.67, 416.67)  centroid map 20.4, 52.2
+DIIIIIIIIQQQQQ
+DIIIIIIIIQQQQQ
+IIIIIIIIIIQQQQ
+IIII####IIIIII
+III########III
+III########III
+III###X####RRR
+III#######RRRR
+III######RRRRR
+DIII####RRRRRR
+DIIIIIIIRRRRRR
+DIIIIIIIRRRRRR
+IIIIIIVVRRRRRR
+('X' = best spot)
+
+== Southshore (area 271, 99 chunks) ==
+best spot: map 49.5, 57.0  world (-816.67, -516.67)  centroid map 49.8, 56.8
+IIIIIIIIIIIIIIII
+IIIIIIIIIIIIIIII
+IIIIIIIIIIIIIIII
+III########IIIII
+III#########IIII
+III##########III
+III##########III
+III##########III
+III####X#####III
+III##########III
+III##########IIS
+III########UUUIS
+IIIVV######UUUUS
+IVVVVV#####UUUUU
+VVVVVVV###UUUUUU
+VVVVVVVVVVUUUUUU
+VVVVVVVVVVUUUUUU
+VVVVVVVVVUUUUUUU
+('X' = best spot)
+
+== Tarren Mill (area 272, 112 chunks) ==
+best spot: map 62.0, 21.1  world (-50.0, -916.67)  centroid map 61.8, 21.4
+AAIIkkkkkIIIIIIII
+AIIIkkkkkIIIIIIII
+IIIIIkkkIIIIIIIII
+IIII#######IIIIII
+III#########IIIII
+III##########IIII
+lII###########III
+lII###########III
+lII#####X#####III
+lII###########III
+lII###########III
+lII###########III
+III###########III
+IIII#########IIII
+IIIIIIIIIIIIIIIII
+IIIIIIIIIIIIIIIII
+IIIIIIIIIIIIIIIII
+('X' = best spot)
+
+== Western Strand (area 295, 281 chunks) ==
+best spot: map 34.9, 72.7  world (-1150.0, -50.0)  centroid map 34.6, 72.4
+DDDDDDIIIPPPPRRRRRRRRRRIIIIIIIIIIIIJJJJJJJJJJ
+DDDDDDIIIIIIIRRRRRRRRRRRIIIIIIIIIIIJJJJJJJJJJ
+DDDDDDIIIIIIIRRRRRRRRRRRIIIIIIIIIIIJJJJJJJJJJ
+DDDDIIIIIII##RRRRRRRRRRRIIIIIIIIIIIJJJJJJJJUU
+DDDIIIIII#######RRRRRRRRIIIIIIIIIII##JJJJJJUU
+DDIIIIIII########RRRRRRRIIIIIIIII#####JJJJJUU
+FIIIIIIII########RRRRRRR###############JJJUUU
+FFIIIIIII#########RRRRR###################UUU
+FFIII#############RRRR####################UUU
+FFw####eeeeee############################UUUU
+Fww##eeeeeeeee###########X##############UUUUU
+www#eeeeeeeeeeee########################UUUUU
+wwweeeeeeeeeeeeee#######################UUUUU
+wweeeeeeeeeeeeeee#####################UUUUUUU
+weeeeeeeeeeeeeeeee###################UUUUUUUU
+weeeeeeeeeeeeeeeee###########tttt####UUUUUUUU
+eeeeeeeeeeeeeeeeee###ttttttttttttttt#UUUUUUUU
+eeeeeeeeeeeeeeeee####tttttttttttttttttUUUUUUU
+eeeeeeeeeeeeeeeee##tttttttttttttttttttUUUUUUU
+weeeeeeeeeeeeeeetttttttttttttttttttttttUUUUUU
+wweeeeeeeeeeeeeettttttttttttttttttttttttUUUUU
+wwweeeeeeeeeeeeetttttttttttttttttttttttttUUUU
+('X' = best spot)

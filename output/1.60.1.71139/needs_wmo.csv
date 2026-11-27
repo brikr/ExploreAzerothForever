@@ -1,0 +1,4 @@
+continent,zone,subzone,area_id,area_bit,criterion,criteria_id,overlay_id
+Eastern Kingdoms,Badlands,Uldaman,1517,686,The Maker's Terrace,1026,593
+Eastern Kingdoms,Dun Morogh,Anvilmar,77,174,Anvilmar,514,161
+Eastern Kingdoms,Tirisfal Glades,Undercity,1497,685,Undercity,1045,228

@@ -1,0 +1,417 @@
+Badlands (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A       1  Dun Morogh
+  B       3  Badlands
+  C      38  Loch Modan
+  D      46  Burning Steppes
+  E      51  Searing Gorge
+  F     134  Gol'Bolar Quarry
+  G     142  Ironband's Excavation Site
+  H     147  The Farstrider Lodge
+  I     246  The Cauldron
+  J     247  Grimesilt Dig Site
+  K     249  Dreadmaul Rock
+  L     250  Ruins of Thaurissan
+  M     251  Flame Crest
+  N     253  The Pillar of Ash
+  O     337  Apocryphan's Rest
+  P     338  Angor Fortress
+  Q     339  Lethlor Ravine
+  R     340  Kargath
+  S     341  Camp Kosh
+  T     342  Camp Boff
+  U     343  Camp Wurg
+  V     344  Camp Cagg
+  W     345  Agmond's End
+  X     346  Hammertoe's Digsite
+  Y     347  Dustbelch Grotto
+  Z     716  Ironband's Compound
+  a     923  Stonesplinter Valley
+  b     924  Valley of Kings
+  c     936  Grizzlepaw Ridge
+  d    1444  The Sea of Cinders
+  e    1517  Uldaman
+  f    1877  Valley of Fangs
+  g    1878  The Dustbowl
+  h    1879  Mirage Flats
+  i    1897  The Maker's Terrace
+  j    1898  Dustwind Gulch
+  k    1958  Tanner Camp
+  l    1959  Dustfire Valley
+  m    2402  The Forbidding Sea
+  n    2403  The Forbidding Sea
+  o    2419  Slither Rock
+  p    2420  Terror Wing Path
+  q   16591  Riverglades
+  r   16685  Twilight's Shroud
+  s   16723  Sunnyglade
+  t   16734  Elbrim's Farm
+  u   16743  Rog'mar
+  v   16820  The Forbidding Sea
+  w   17780  Krol'dok Stronghold
+
+== Whole zone (UiMap tile range) ==
+FFAAAAAZZZZZZZZZZAAAAAAAbbbbbbbbbbbaaaaaaacccccCCCCCCCCCCCCCCCCCGGGGGGGGCHHHHHHHHHmmmmmmmmmmmmmm
+FFAAAAAZZZZZZZZZAAAAAAAAbbbbbbbbbbbaaaaaaaccccCCCCCCCCCCCCCCCCCCCGGGGGGCCHHHHHHHHHmmmmmmmmmmmmmm
+AAAAAAAZZZZZZZZAAAAAAAAbbbbbbbbbbbaaaaaaaaaccCCCCCCCCCCCCCCCCCCCCGGGGGGCCHHHHHHHHHmmmmmmmmmmmmmm
+AAAAAAAAZZZZZZZAAAAAAAAbbbbbbbbbbcaaaaaaaaaaCCCCCCCCCCCCCCCCCCCCCGGGGGGCCCCCCCmmmmmmmmmmmmmmmmmm
+AAAAAAAAAAAAAAAAAAAAAACbbbbbbbbbbaaaaaaaaaaaCiiiiiiiiiBBBBBCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+AAAAAAAAAAAAAAAAAAAAAACbbbbbbbbbbaaaaaaaaaaaCiiiiiiiiiBBBBBCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+AAAAAAAAAAAAAAAAAAAAAACbbbbbbbbbCaaaaaaaaaaaCiiiiiiiiiBBBBBBCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+EEEEEEEEEEEEEEEEEEEEEEEbbbbbbbbCCaaaaaaaaaaaCiiiiiiiiiBBBBBBBBBBBBCCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+EEEEEEEEEEEEEEEEEEEEEEECbbbbbbbCCaaaaaaaaaaaCiiiiiiiiBBBBBBBBBBBBBBCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+EEEEEEEEEEEEEEEEEEEEEEECCCCCCCCCCaaaaaaaaaaaCiiiiiiiBBBBBBBBBBBBBBBCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+EEEEEEEEEEEEEEEEEEEEEEECCCCCCCCCCaaaaaaaaaaaBBiiiiiBBBBBBBBSSSSSSSBCCCCCCCCCCCmmmmmmmmmmmmmmmmmm
+EEEElllllllllllEEEEEEEEBBBBBBBBBBaaaaaaaaaaaBBBiiiiBBBBBBBBSSSSSSSSBBBBBBBBBBBmmmmmmmmmmmmmmmmmm
+EEEEllllllllllllEEEEEBBBBBBBBBBBBBBBaaaBBBBBBBBBBBBBBBBBBBBSSSSSSSSBBBBBBBBBBBmmmmmmmmmmmmmmmmmm
+EEEEllllllllllllEEEEEBBBBBBBBBBBBBBBBBBBBBBPPPPPBBBBBBBBBBBSSSSSSSSBBBQQQQQQQQQQQQQmmmmmmmmmmmmm
+EEEEllllllllllllEEEEEBBBBBBBBBBBBBBBBBBBBBBPPPPPPBBXXXXXXBBjjjjjjjjjjjjQQQQQQQQQQQQmmmmmmmmmmmmm
+EEEEllllllllllllEEEEEBBBBBBBBBBBBBBBBBBBBBBPPPPPPPBXXXXXXBBjjjjjjjjjjjjQQQQQQQQQQQQmmmmmmmmmmmmm
+EEEEllllllllllllBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPXXXXXXBBjjjjjjjjjjjjQQQQQQQQQQQQQmmmmmmmmmmmn
+EEEEllllllllllllBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPXXXXXXBBjjjjjjjjjjjjQQQQQQQQQQQQQmmmmmmmmmmmn
+EEEElllllllllllBBBBBBBBBBBBBBggggggggggggggPPPPPPPBXXXXXXBBjjjjjjjjjjjjQQQQQQQQQQQQQmmmmmmmmmmmn
+EEEEElllllllllBBBBBBBBBBBBBBgggggggggggggggPPPPPPBBBXXXXXBBjjjjjjjjjBQQQQQQQQQQQQQQQmmmmmmmmmmmv
+EEEEEElllllllEBBRRRRRRBBBBBggggggggggggggggPPPPPPBBBBBBBBBjjjjjjjBBBBQQQQQQQQQQQQQQQmmmmmmmmmqqq
+EEEEEElllllllEBRRRRRRRBBBBggggggggggggggggggPPPPBBBBBBBBBBjjjjjjjBBBBQQQQQQQQQQQQQQQqqqqqqqqqqqq
+EEEEEEEllllllEBRRRRRRRBBBgggggggggggggggggggBBBBBBBBBBBBBBjjjjjjjBBBQQQQQQQQQQQQQQQQqqqqqqqqqqqq
+EIIIEEEElllllEBRRRRRRRBBBgggggggggggggggggggBBfffffBBBBBBBBjjjjjjBBQQQQQQQQQQQQQQQQQqqqqwwwwwwww
+IIIIEEEEEElllEBRRRRRRRBBggggggggggggggggggggffffffffBBBBBBBBBBBBBBQQQQQQQQQQQQQQQQQBqqqwwwwwwwww
+IIIIEEEEEEEEEEBRRRRRBBBBggggggggggggggggggggfffffffffBBBBBBBBBBBQQQQQQQQQQQQQQQQQQQBqqwwwwwwwwww
+IIIIEEEEEEEEEEBRRRRRBBBBggggggggggUUUUUgggggfffffffffBBBBBBBBBBBQQQQQQQQQQQQQQQQQQQBqqwwwwwwwwww
+IIIIEEEEEEEEEEBBBBBBBBOOOgggggggggUUUUUgggggfffffffffBBBBBBBBBBBQQQQQQQQQQQQQQQQQQQBqwwwwwwwwwww
+IIIEEEEEEEEEEEBBBBBBBBOOOOOOOOggggUUUUUgggggffffffffBBBBBBBBBBBBQQQQQQQQQQQQQQQQQQQBwwwwwwwwwwww
+IEEEEEEEEEEEEEBBBBBBBBOOOOOOOOggggUUUUUgggggfffffffBBBBBBBBBBBBBBQQQQQQQQQQQQQQQQQQwwwwwwwwwwwww
+EEEEEEEEEEEEEEBBBBBBBBOOOOOOOOggggUUUUUgggggffffffBBBBBBBBBBBBBBBQQQQQQQQQQQQQQQQQQwwwwwwwwwwwww
+EEEEEEEEEEEEEEBBBBBBBBOOOOOOOOggghhhhhhhhhhhhhhBBBWWWBBBBBBBTTTTBQQQQQQQQQQQQQQQQQwwwwwwwwwwwwww
+EEEEEEEEEEEEEEBBBBBBBBOOOOOOOOBBhhhhhhhhhhhhhhhBBWWWWWBBBBBTTTTTBQQQQQQQQQQQQQQQQwwwwwwwwwwwwwww
+EEEJJJJJEEEEEEBBBBBBBBBOOOOOOOBBhhhhhhhhhhhhhhhBWWWWWWWBBBTTTTTTBQQQQQQQQQQQQQQQwwwwwwwwwwwwwwww
+EJJJJJJJEEEEEBBBBBBBBBBBBBBBBBBBhhhhhhhhhhhhhhhhWWWWWWWWBTTTTTTTBBQQQQQQQQQQQQQwwwwwwwwwwwwwwwww
+EJJJJJJJEEEEEBBBBBBBBBBBBBBBBBBBhhhhhhhhhhhhhhhhWWWWWWWWBTTTTTTTBBQQQQQQQQQQQQwwwwwwwwwwwwwwwwww
+dJJJJJJJEEEEEBBBBBBBBBBBBBBBBBBBhhhhhhhhhhhhhhhhWWWWWWWWBTTTTTTTBBQQQQQQQQQQwwwwwwwwwwwwwwwwwwww
+ddJJJJJJEEEEEBBBBVVVVVVVVVVVBBBBhhhhhhhhhhhhhhhhWWWWWWWWBTTTTTTTBBQQQQQQwwwwwwwwwwwwwwwwwwwwwwww
+ddkkkkkkEEEEEBBBBVVVVVVVVVVVBBBBBhhhhhhhhhhhhhhhWWWWWWWWBTTTTTTTBBBBqwwwwwwwwwwwwwwwwwwwwwwwwwww
+ddkkkkkkEEEEEBBBBVVVVVVVVVVVBBBBBhhhhhhhhhhhhhhhWWWWWWWBBBBBBBBBBBqqwwwwwwwwwwwwwwwwwwwwwwwwwwww
+ddkkkkkkEEEEEBBBBVVVVVVVVVVVBBBBBhhhhhhhhhhhBBBBWWWWWBBBBBBBBBBBBqwwwwwwwwwwwwwwwwwwwwwwwwwwwwww
+ddkkkkkkEEEEEBBBBVYYYVVVVVVVBBBBBhhhhhhhhhhhBBBBBBBBBBBBBBBBBBBBqwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww
+ddkkkkkkEEEEEBBBBVYYYYYVVVVVBBBBBhhhhhBBBBBBBBBBBBBBBBBBBBBBBBBwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwq
+ddkkkkkkEEEEEBBBBVYYYYYVVVVVBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwqq
+ddkkkkkkEEEEEEBBBVYYYYYVVVVVBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqwwwwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqq
+dddddddEEEEEEEBBBBYYYYYVVVVVBBBBBpBBBBBBBBBBBBBBBBBBBBBBBBBBwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqq
+DDDDDDDDDDLLDDDBBBBBBBBVVVVVBBppppppppppppppBBBBBBBBBBBBBBBBwwwwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqq
+DDDDDDDLLLLLLLDDDDDDDDDDDVVDDDppppppppppppppppppqqqqqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqq
+DDDDDDDLLLLLLLMMMMMMDDDDDDDKKKppppppppppppppppppqqqqqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqq
+DDDDDDDLLLLLLLMMMMMMDDDDDDDKKKpppppppppppppppppqqqqqqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqqq
+DDDDDDDLLLLLLLLMMMMDDDDDDDDKKKppppppppppoooooppqqqqqqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqqqq
+DDDDDDDLLLLLLLLLMMMDDDDDDDDKKKppppppppppooooopqqqqqqqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqqqq
+DDDDDDDLLLLLLLLLMMMDDDDDDDDKKKKpppppppppooooopqqrrrrqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqqqqq
+DDDDDDDLLLLLLLLLLLLLLLDDDDKKKKKKppppppppoooooprrrrrrrqqqqqqqqwwwwwwwwwwwwwwwwwwwwwwqqqqqqqqqqqqq
+DDDDDDDLLLLLLLLLLLLLLLLLLKKKKKKKKpppppppoooooprrrrrrrrqqqqqqqwwwwwwwwwwwwwwwwwwwwqqqqqqqqqqqqqqq
+DDDDDDLLLLLLLLLLLLLLLLLLLKKKKKKKKKKKpppppooooprrrrrrrrrqqqqqqwwwwwwwwwwwwwwwwwwwqqqqqqqqqqqqqqqq
+DDDDDLLLLLLLLLLLLLLLLLLLLKKKKKKKKKKKpppppppprrrrrrrrrrrrqqqqqwwwwwwwwwwwwwwwwwwwqqqqtttqqqqqqqqq
+DDDDDLLLLLLLLLLLLLLLLLLLLKKKKKKKKKKKpppppppprrrrrrrrrrrrrqqqqqwwwwwwwwwwwwwwwwwwwqqttttqqqqqqqqq
+DDDDDLLLLLLLLLLLLLLLLLLLLKKKKKKKKKKppppppppprrrrrrrrrrrrrrqqqqwwwwwwwwwwwwwwwwwwwtttttttqqqqqqqq
+DDDDDLLLLLLLLLLLLLLLLLLDDKKKKKKKKKKppppppppprrrrrrrrrrrrrrrqqqwwwwwqqqqqqqsssssssttttttttqqqqqqq
+DDDDDLLLLLLLLLLLLLLLLLLDDKKKKKKKKKKppppppppprrrrrrrrrrrrrrrqqqwwwqqqqqqqqssssssssstttttttqquuuuu
+DDDDDDDLLLLLLLLLLLLLLDDDDKKKKKKKKKKppppppppprrrrrrrrrrrrrrrqqqqqqqqqqqqqsssssssssstttttttqquuuuu
+DDDDDDDLLLLLLLLLLLLLDDDDDKKKKKKKKKKppppppppprrrrrrrrrrrrrrqqqqqqqqqqqqqqsssssssssssttttttqquuuuu
+DDDDDNNNNNDDDDDDDDDDDDDDDKKKKKKKKKKpppppppppprrrrrrrrrrrrrqqqqqqqqqqqqqsssssssssssssttttqqquuuuu
+
+== Agmond's End (area 345, 67 chunks) ==
+best spot: map 49.8, 72.0  world (-7083.33, -3316.67)  centroid map 50.0, 71.5
+fffffffBBBBBBB
+ffffffBBBBBBBB
+fffffBBBBBBBBB
+hhBBB###BBBBBB
+hhBB#####BBBBB
+hhB#######BBBT
+hhh########BTT
+hhh########BTT
+hhh###X####BTT
+hhh########BTT
+hhh########BTT
+hhh#######BBBB
+BBB#####BBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+('X' = best spot)
+
+== Angor Fortress (area 338, 57 chunks) ==
+best spot: map 43.0, 33.8  world (-6450.0, -3150.0)  centroid map 42.9, 33.5
+aaaaBBiiiiiBBB
+aaaaBBBiiiiBBB
+BBBBBBBBBBBBBB
+BBB#####BBBBBB
+BBB######BBXXX
+BBB#######BXXX
+BBB########XXX
+BBB###X####XXX
+ggg#######BXXX
+ggg######BBBXX
+ggg######BBBBB
+gggg####BBBBBB
+ggggBBBBBBBBBB
+ggggBBfffffBBB
+ggggffffffffBB
+('X' = best spot)
+
+== Apocryphan's Rest (area 337, 50 chunks) ==
+best spot: map 14.9, 59.9  world (-6883.33, -2450.0)  centroid map 15.5, 60.4
+RRRBBggggggggg
+RBBBBggggggggg
+RBBBBggggggggg
+BBB###gggggggg
+BBB########ggg
+BBB########ggg
+BBB###X####ggg
+BBB########ggg
+BBB########BBh
+BBBB#######BBh
+BBBBBBBBBBBBBh
+BBBBBBBBBBBBBh
+BBBBBBBBBBBBBh
+('X' = best spot)
+
+== Camp Boff (area 342, 50 chunks) ==
+best spot: map 61.8, 70.0  world (-7050.0, -3616.67)  centroid map 62.2, 69.7
+BBBBBBBBBBQQQ
+BBBBBBBBBBBQQ
+BBBBBBBBBBBQQ
+BBBBBB####BQQ
+BBBBB#####BQQ
+WBBB######BQQ
+WWB#######BBQ
+WWB###X###BBQ
+WWB#######BBQ
+WWB#######BBQ
+WWB#######BBB
+WBBBBBBBBBBBq
+BBBBBBBBBBBqw
+BBBBBBBBBBqww
+('X' = best spot)
+
+== Camp Cagg (area 344, 82 chunks) ==
+best spot: map 12.2, 82.0  world (-7250.0, -2383.33)  centroid map 12.1, 81.6
+BBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBB
+BBB###########BBB
+BBB###########BBB
+BBB###########BBB
+BBB###########BBB
+BBB#YYY##X####BBB
+BBB#YYYYY#####BBB
+BBB#YYYYY#####BBB
+BBB#YYYYY#####BBB
+BBBBYYYYY#####BBB
+DBBBBBBBB#####BBp
+DDDDDDDDDDD##DDDp
+MMMMMMDDDDDDDKKKp
+MMMMMMDDDDDDDKKKp
+LMMMMDDDDDDDDKKKp
+('X' = best spot)
+
+== Camp Kosh (area 341, 31 chunks) ==
+best spot: map 64.5, 23.7  world (-6283.33, -3683.33)  centroid map 65.0, 22.8
+BBBBBBBBBBCCCC
+BBBBBBBBBBBCCC
+BBBBBBBBBBBCCC
+BBB#######BCCC
+BBB########BBB
+BBB###X####BBB
+BBB########BBB
+XBBjjjjjjjjjjj
+XBBjjjjjjjjjjj
+XBBjjjjjjjjjjj
+('X' = best spot)
+
+== Dustbelch Grotto (area 347, 23 chunks) ==
+best spot: map 8.2, 86.1  world (-7316.67, -2283.33)  centroid map 8.0, 86.4
+BBVVVVVVVVV
+BBVVVVVVVVV
+BBVVVVVVVVV
+BBV###VVVVV
+BBV#####VVV
+BBV##X##VVV
+BBV#####VVV
+BBB#####VVV
+BBBBBBBBVVV
+DDDDDDDDDDV
+MMMMMDDDDDD
+('X' = best spot)
+
+== Dustwind Gulch (area 1898, 96 chunks) ==
+best spot: map 65.8, 35.8  world (-6483.33, -3716.67)  centroid map 66.4, 35.4
+BBBBSSSSSSSSBBBBBBB
+BBBBSSSSSSSSBBBBBBB
+BBBBSSSSSSSSBBBQQQQ
+XXBB############QQQ
+XXBB############QQQ
+XXBB############QQQ
+XXBB############QQQ
+XXBB####X#######QQQ
+XXBB#########BQQQQQ
+BBB#######BBBBQQQQQ
+BBB#######BBBBQQQQQ
+BBB#######BBBQQQQQQ
+BBBB######BBQQQQQQQ
+BBBBBBBBBBBQQQQQQQQ
+BBBBBBBBBQQQQQQQQQQ
+BBBBBBBBBQQQQQQQQQQ
+('X' = best spot)
+
+== Hammertoe's Digsite (area 346, 35 chunks) ==
+best spot: map 53.8, 31.8  world (-6416.67, -3416.67)  centroid map 53.2, 32.6
+iiiBBBBBBBBS
+BBBBBBBBBBBS
+BBBBBBBBBBBS
+PBB######BBj
+PPB######BBj
+PPP###X##BBj
+PPP######BBj
+PPB######BBj
+PBBB#####BBj
+PBBBBBBBBBjj
+BBBBBBBBBBjj
+BBBBBBBBBBjj
+('X' = best spot)
+
+== Kargath (area 340, 44 chunks) ==
+best spot: map 5.5, 45.9  world (-6650.0, -2216.67)  centroid map 5.3, 45.5
+llllBBBBBBBBB
+lllBBBBBBBBBB
+llBBBBBBBBBBB
+lEBB######BBB
+lEB#######BBB
+lEB#######BBB
+lEB###X###BBB
+lEB#######BBg
+EEB#####BBBBg
+EEB#####BBBBg
+EEBBBBBBBBOOO
+EEBBBBBBBBOOO
+EEBBBBBBBBOOO
+('X' = best spot)
+
+== Lethlor Ravine (area 339, 372 chunks) ==
+best spot: map 80.6, 49.9  world (-6716.67, -4083.33)  centroid map 80.7, 49.8
+SSSSSBCCCCCCCCCCCmmmmmmmmm
+SSSSSSBBBBBBBBBBBmmmmmmmmm
+SSSSSSBBBBBBBBBBBmmmmmmmmm
+SSSSSSBBB#############mmmm
+jjjjjjjjjj############mmmm
+jjjjjjjjjj############mmmm
+jjjjjjjjjj#############mmm
+jjjjjjjjjj#############mmm
+jjjjjjjjjj#############mmm
+jjjjjjjB###############mmm
+jjjjBBBB###############mmm
+jjjjBBBB###############qqq
+jjjjBBB################qqq
+jjjjBB#################qqq
+BBBBB#################Bqqq
+BBB##########X########Bqqw
+BBB###################Bqqw
+BBB###################Bqww
+BBB###################Bwww
+BBBB##################wwww
+BBBB##################wwww
+TTTB#################wwwww
+TTTB################wwwwww
+TTTB###############wwwwwww
+TTTBB#############wwwwwwww
+TTTBB############wwwwwwwww
+TTTBB##########wwwwwwwwwww
+TTTBB######wwwwwwwwwwwwwww
+TTTBBBBqwwwwwwwwwwwwwwwwww
+BBBBBqqwwwwwwwwwwwwwwwwwww
+BBBBqwwwwwwwwwwwwwwwwwwwww
+('X' = best spot)
+
+== Mirage Flats (area 1879, 165 chunks) ==
+best spot: map 33.7, 72.0  world (-7083.33, -2916.67)  centroid map 33.9, 72.0
+OggggUUUUUgggggfffffff
+OggggUUUUUgggggfffffff
+OggggUUUUUgggggffffffB
+Oggg##############BBBW
+OBB###############BBWW
+OBB###############BWWW
+BBB################WWW
+BBB################WWW
+BBB#######X########WWW
+BBB################WWW
+BBBB###############WWW
+BBBB###############WWW
+BBBB###########BBBBWWW
+BBBB###########BBBBBBB
+BBBB#####BBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBBBBBBBB
+BBBBpBBBBBBBBBBBBBBBBB
+('X' = best spot)
+
+== The Dustbowl (area 1878, 200 chunks) ==
+best spot: map 27.0, 47.9  world (-6683.33, -2750.0)  centroid map 27.4, 47.0
+BBBBBBBBBBBBBBBBBBBBBBPPPP
+BBBBBBBBBBBBBBBBBBBBBBPPPP
+BBBBBBBBBBBBBBBBBBBBBBPPPP
+BBBBBBBB##############PPPP
+BBBBBBB###############PPPP
+RBBBBB################PPPP
+RBBBB##################PPP
+RBBB###################BBB
+RBBB###################BBf
+RBB##########X#########fff
+BBB####################fff
+BBB##########UUUUU#####fff
+BOOO#########UUUUU#####fff
+BOOOOOOOO####UUUUU#####fff
+BOOOOOOOO####UUUUU#####fff
+BOOOOOOOO####UUUUU#####fff
+BOOOOOOOO###hhhhhhhhhhhhhh
+BOOOOOOOOBBhhhhhhhhhhhhhhh
+BBOOOOOOOBBhhhhhhhhhhhhhhh
+BBBBBBBBBBBhhhhhhhhhhhhhhh
+('X' = best spot)
+
+== The Maker's Terrace (area 1897, 60 chunks) ==
+best spot: map 47.1, 13.7  world (-6116.67, -3250.0)  centroid map 46.7, 13.7
+ccccCCCCCCCCCCC
+accCCCCCCCCCCCC
+aaCCCCCCCCCCCCC
+aaC#########BBB
+aaC#########BBB
+aaC#########BBB
+aaC####X####BBB
+aaC########BBBB
+aaC#######BBBBB
+aaBB#####BBBBBB
+aaBBB####BBBBBB
+BBBBBBBBBBBBBBB
+BPPPPPBBBBBBBBB
+BPPPPPPBBXXXXXX
+('X' = best spot)
+
+== Uldaman (area 1517, 0 chunks) ==
+  (no terrain chunks - needs WMO handling)
+
+== Valley of Fangs (area 1877, 61 chunks) ==
+best spot: map 45.7, 51.9  world (-6750.0, -3216.67)  centroid map 45.2, 52.9
+ggPPPPPPBBBBBBB
+gggPPPPBBBBBBBB
+gggBBBBBBBBBBBB
+gggBB#####BBBBB
+ggg########BBBB
+ggg#########BBB
+ggg####X####BBB
+ggg#########BBB
+ggg########BBBB
+ggg#######BBBBB
+ggg######BBBBBB
+hhhhhhBBBWWWBBB
+hhhhhhBBWWWWWBB
+hhhhhhBWWWWWWWB
+('X' = best spot)

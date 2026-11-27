@@ -1,0 +1,433 @@
+Westfall (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A       2  Longshore
+  B       9  Northshire Valley
+  C      10  Duskwood
+  D      12  Elwynn Forest
+  E      18  Crystal Lake
+  F      20  Moonbrook
+  G      33  Stranglethorn Vale
+  H      40  Westfall
+  I      54  Jasperlode Mine
+  J      57  Fargodeep Mine
+  K      59  Northshire Vineyards
+  L      60  Forest's Edge
+  M      61  Thunder Falls
+  N      63  The Stonefield Farm
+  O      64  The Maclure Vineyards
+  P      87  Goldshire
+  Q      89  Mirror Lake Orchard
+  R      92  Mirror Lake
+  S      93  Vul'Gol Ogre Mound
+  T      94  Raven Hill
+  U      99  Rebel Camp
+  V     100  Nesingwary's Expedition
+  W     102  Ruins of Zul'Kunda
+  X     107  Saldean's Farm
+  Y     108  Sentinel Hill
+  Z     109  Furlbrow's Pumpkin Farm
+  a     111  Jangolode Mine
+  b     113  Gold Coast Quarry
+  c     115  Westfall Lighthouse
+  d     120  Westbrook Garrison
+  e     122  Zuuldaia Ruins
+  f     219  Alexston Farmstead
+  g     243  Forlorn Rowe
+  h     245  The Yorgen Farmstead
+  i     301  The Savage Coast
+  j     492  Raven Hill Cemetery
+  k     536  Addle's Stead
+  l     797  Jerod's Landing
+  m     799  The Darkened Bank
+  n     856  Twilight Grove
+  o     916  The Jansen Stead
+  p     917  The Dead Acre
+  q     918  The Molsen Farm
+  r     919  Stendel's Pond
+  s     920  The Dagger Hills
+  t     921  Demont's Place
+  u     922  The Dust Plains
+  v    1097  The Hushed Bank
+  w    1519  Stormwind City
+  x    1617  Valley of Heroes
+  y    2364  The Great Sea
+  z    3357  Yojamba Isle
+
+== Whole zone (UiMap tile range) ==
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAwwwwwwwwwwwwDxxxxxxDDDDDDDDDDDDDDDDDBBBBKKKKKKKK
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAwwwwwwwwwwwwDDDxxxDDDDDDDDDDDDDDDDDDDBBBKKKKKKKK
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAwwwwwwwwwwwwDDDDDDDDDDDDDDDDDDDDDDDDDDDBKKKKKBBB
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAwwwwwwwwwwDDDDDDDDDDDDDDDDDDDDDDDDDDDDKKKKBBBI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAwwwwwwMMMMDDDDDDDDDDDDDDDDDDDDDDDDDDDEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAwwwwwwMMMMMMDRRRRDDDDDDDDDDDDDDDDDDDEEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAwMMMMMMMMMMMDRRRRRDDDDDDDDDDDDDDDDDEEEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAwMMMMMMMMMMMDRRRRRRRDDDDDDDDDDDDDDDEEEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAyyyyyAAAAAAAAAAAAAAAAAADMMMMMMMMMMMRRRRRRRRDDDDDDDDDDPPPEEEEEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADMMMLLLLLLLLRRRRRRRRDDDDDPPPPPPPPEEEEEEEEEEEEI
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADMMMLLLLLLLLLRRRRRRRDDDDPPPPPPPPEEEEEEEEEEEEEE
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDMMMLLLLLLLLQQQQQRRRDDDDPPPPPPPPEEEEEEEEEEEEEE
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDMMMLLLLLLLLQQQQQQQDDDDDPPPPPPPPEEEEEEEEEEEEEE
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDMMMLLLdddddLDQQQQQDDDDDDPPPPPPPEEEEEEEEEEEEEE
+yyyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDDDDLLLdddddLDDDDDDDDDDDDDPPPPPPDDDEEEEEEEEEEE
+yyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDDDLLLdddddLDDDDDDDDDDDDDDDDDDDDDDDDDEEEEEDDD
+yyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHLLLdddddLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoooHLLLdddddLLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoooooHLLLdddddLLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZZAAAoooooHLLLLdddLLLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAaaaaaaaZZZZZZAAAoooooHLLLLLLLLLLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAaaaaaaaZZZZZZZZAoooooHLLLLLLLLLLNNNNNNNJJJJJJDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAaaaaaaaZZZZZZZZooooooHHLLLLLLLLLNNNNNNNJJJJJJDDDDDDDDDDDDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAHaaaaaaaZZZZZZZZooooooHHHLLLLLLLLNNNNNNNJJJJJJOOOOlllllllDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAHHaaaaaaaZZZZZZZZooooooHHHHLLLLLLLNNNNNNNJJJJJOOOOOlllllllDDDDDDDD
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAHHHaaaaaaaZZZZZZZZoooooHHHHHHLLLLLLNNNNNNNJJJJOOOOOOlllllllDDDDDDmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAHHHaaaaaaaaZZZZZZZHoHHHHHHHHHLLLLLLLNNNNNNJJJJOOOOOOlllllllDDDDDmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAHHHHHaaaaaaaZZZZZZZHHHHHHHHHHHLLLLLLLNNNNNNJJJJOOOOOOlllllllDDDDmmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAHHHHHHaaaaaaaZZZZHHHHHHHHHHHHHHLLLLLLLNNNNNNJJJJOOOOOOlllmmmmmmmmmmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHZZZHHHHHXXHHHHHHHHLLLLLLLLNNNNNNJJJJOOOOOOllmmmmmmmmmmmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHXXXXXXHHHHHHHHLLLLLLLLNNNmmNJJJJOOOOOOmmmmmmmmmmmmmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAHHHHHHHHHHHqqqqqqqXXXXXXXXHHHHHHHLLLLLLLLmmmmmmmmJJOOOOOmmmmmmmmmmmmmmmm
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAHHHHHHHHHHqqqqqqqqXXXXXXXXHHHHHHHLLLLLLLLmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAHHHHHHHHHHHqqqqqqqqqXXXXXXXXHHHHHHHmmLLLLLmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAHHHHHHHHHHHqqqqqqqqqXXXXXXXXHHHHHHHmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHHHHHHHHqqqqqqqqqqXXXXXXXXHHHHHHHmmmmmmmmmmmggggjjjjjjjmCCCCCCCCnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHHHHHHHHqqqqqqqqqHXXXXXXXXHHHHHHHvvvvvmmmmmgggggjjjjjjjCCCCCCCCCnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAbbbbbbHHHHHHHqqqqqqqqHHHXXXXXHHHHHHHHvvvvvvmmmggggggjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAbbbbbbbbHHHHHHqqqqqqHHHHHHHHHHHHHHHHHvvvvvvvvgggggggjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAbbbbbbbbHHHHHHHqqqqHHHHHHHHHHHHHHHHHHvvvvvvvvggggggjjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAbbbbbbbbHHHHHHHHHHHHHHHHHHHHHHHHHHHHHvvvvvvvvjjjjjjjjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAbbbbbbbbHHHHHHHHHHHHHHHHHHYYYYYYHHHHHHvvvvvvvjjjjjjjjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAbbbbbfffffHHHHHHHHHHHHHHYYYYYYYYHHHHHHHvvvvvvjjjjjjjjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAfffffffffffHHHHHHHHHHHYYYYYYYYYYHHHHHHHvvvvvvjjjjjjjjjjjjjjCCCCCCCCnnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAffffffffffffHHHHHHHHHHYYYYYYYYYYHHHHHHHHvvvvvjjjjjjjjjjjjjCCCCCCCCCCnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAfffffffffffffHHHHHHHHHYYYYYYYYYYHHHHHHHHHvvvvvjjjjjjjjjjCCCCCCCCCCCCnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAfffffffffffffHHHHHHHHHYYYYYYYYYYHHHHHHHHHvvvvvTTTTTTTTTCCCCCCCCCCCCCnnnnnnnn
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAffffffffffffHHHrrrrrrYYYYYYYYYYHHHHHHHHHvvvvvTTTTTTTTTCCCCCCCCCCCCCCCnnnnnC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAffffffffffffHHrrrrrrrrYYYYYYYYppppppppppvvvvvTTTTTTTTTCCCCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAffffffffffffHHrrrrrrrrrYYYYYYpppppppppppvvvvvTTTTTTTTTCCCCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAffffffffffffHHHrrrrrrrrrrHHHHpppppppppppvvvvvTTTTTTTTTCCCCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHfffffffffHHHHrrrrrrrrrrHHHHpppppppppppvvvvvTTTTTCCCCCCCCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHfffffffHHHHHrrrrrrrrrHHHHHpppppppppppvvvvCCCCCCCCCCkkkCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHHHfffffHHHHHHHrrrrrrrHHHHHHpppppppppHHCCCCCCCCCkkkkkkkkkkCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHHHHfffHHHFFFHHrrHHHHHHHHHHHHpppppHHHHHCCCCkkkkkkkkkkkkkkkCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAHHHHHHHHHHHHFFFFFHHHHHHHHHHHHHHHHHHHHHuuuuCCCCkkkkkkkkkkkkkkSSSSSCCCCCCCCCCCC
+yyyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAHHHHHHHHHHFFFFFFFFFFFFFFFHHHHHHHHuuuuuuuuuCCCkkkkkkkkkkkkkkSSSSSSSSSSCCChhhh
+yyyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAHHHHHHHHHFFFFFFFFFFFFFFFuuuuuuuuuuuuuuuuuCCCCkkkkkkkkkkkkkSSSSSSSSSSCCChhhh
+yyyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAHttttttHFFFFFFFFFFFFFFssuuuuuuuuuuuuuuuuHCCCCkkkkkkkkkkkkkSSSSSSSSSCCChhhh
+yyyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAttttttttFFFFFFFFFFFFFsssuuuuuuuuuuuuuuuuHHCCCCCkkkkkkkkkkkSSSSSSSSSSCChhhh
+yyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAttttttttFFFFFFFFFFFFsssssuuuuuuuuuuuuuuuHHHCCCCCkkkkkkkkkkSSSSSSSSSSCChhhh
+yyyyyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAttttttttFFFFFFFFFFFssssssuuuuuuuuuuuuuuuHHHHHCCCCkkkkkkkkkSSSSSSSSSSCChhhh
+yyyyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAttttttttFFFFFFFFFssssssssuuuuuuuuuuuuuuuHHHHHHCCCCkkkkkkkkSSSSSSSSSSCChhhh
+yyyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAttttttttFFFFFssssssssssssuuuuuuuuuuuuuuuHHHHHHHCCCCkkkkkkkCCCCCCCCCCCCChhh
+yyyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAtttttssssssssssssssssssssuuuuuuuuuuuuuuHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCC
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAtttsssssssssssssssssssssuuuuuuuuuuuuuuHHHHHHHHHCCCCCCGGGGGGGCCCCCCCCCCCCC
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAssssssssssssssssssssuuuuuuuuuuuuuHHHGGGGGGGGGGGGGGGGGGGGGUUUUCCCCCGGC
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsssssssssssssssssssuuuuuuuuuuuuHHHGGGGGGGGGGGGGGGGGGGGGGUUUUGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAccccccAAAAAAssssssssssHHHHHHHHHHHHHHHHHHHHHHGGGGGGGGGGGGGGGGGGGGGGGUUUUGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAcccccccAAAAAsssssssssHHHHHHHHHHHHHHHHHHHHHHGGGGGGGGGGGGGGGGGGGGGGGGGUUUGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAccccccccAAAAsssssssssHHHHHHHHHHHHHHHHHHHHHGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAcccccccAAAAAAsssssssiiiiiiiiiiGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAccccccAAAAAAsssssssiiiiiiiiiiGGGGGGGGGWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAcccccAAAAAAAAAAAssiiiiiiiiiiGGGGGGGGWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiiiiiiiiiGGGGGGGGWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiiiiiiiiiiiGGGGeeWWWWWWWWWGGGGGGGGGGGGGVVVVVVGGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiiiiiiiiiieeeeeeeWWWWWWWWWWGGGGGGGGGGGVVVVVVVVGGGGGGGGGGG
+yyyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiiiiiiiiiieeeeeeeWWWWWWWWWWWGGGGGGGGGGVVVVVVVVVGGGGGGGGGG
+yyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiiiiiiiiiieeeeeeeWWWWWWWWWWGGGGGGGGGGGVVVVVVVVGGGGGGGGGGG
+yyyyyyyyyyyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiizzzziiiiiieeeeeeWWWWWWWWWWGGGGGGGGGGGGVVVVVVGGGGGGGGGGGGG
+
+== Alexston Farmstead (area 219, 126 chunks) ==
+best spot: map 35.2, 53.6  world (-10650.0, 1783.33)  centroid map 35.5, 54.1
+AAAbbbbbbbbHHHHHHHq
+AAAbbbbbbbbHHHHHHHH
+AAAbbbbbbbbHHHHHHHH
+AAAbbbbb#####HHHHHH
+AAA###########HHHHH
+AAA############HHHH
+AAA#############HHH
+AAA#############HHH
+AAAA#####X######HHH
+AAAA############HHr
+AAAA############HHr
+AAAA############HHH
+AAAHHH#########HHHH
+AAAHHHH#######HHHHH
+AAHHHHHH#####HHHHHH
+AAHHHHHHH###HHHFFFH
+AAHHHHHHHHHHHHFFFFF
+AAAHHHHHHHHHHFFFFFF
+AAAAHHHHHHHHHFFFFFF
+('X' = best spot)
+
+== Demont's Place (area 921, 54 chunks) ==
+best spot: map 34.3, 73.6  world (-11116.67, 1816.67)  centroid map 34.5, 73.8
+HHHHHHHHHHHHFF
+AHHHHHHHHHHFFF
+AAHHHHHHHHHFFF
+AAAH######HFFF
+AAA########FFF
+AAA########FFF
+AAA###X####FFF
+AAA########FFF
+AAA########FFF
+AAA#####ssssss
+AAAA###sssssss
+AAAAAAAAssssss
+AAAAAAAAAsssss
+ccccAAAAAAssss
+('X' = best spot)
+
+== Furlbrow's Pumpkin Farm (area 109, 69 chunks) ==
+best spot: map 50.5, 20.7  world (-9883.33, 1250.0)  centroid map 50.8, 20.6
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAoo
+AAAAAAA##AAAoo
+aaa######AAAoo
+aaa########Aoo
+aaa########ooo
+aaa########ooo
+aaa###X####ooo
+aaa########ooo
+aaaa#######HoH
+aaaa#######HHH
+aaaa####HHHHHH
+HHH###HHHHHXXH
+HHHHHHHXXXXXXH
+qqqqqqXXXXXXXX
+qqqqqqXXXXXXXX
+('X' = best spot)
+
+== Gold Coast Quarry (area 113, 43 chunks) ==
+best spot: map 32.4, 42.1  world (-10383.33, 1883.33)  centroid map 32.6, 42.8
+AAAAAHHHHHHHHH
+AAAAHHHHHHHHHH
+AAAAHHHHHHHHHH
+AAA######HHHHH
+AAA########HHH
+AAA###X####HHH
+AAA########HHH
+AAA########HHH
+AAA#####fffffH
+AAAfffffffffff
+AAAfffffffffff
+AAAfffffffffff
+('X' = best spot)
+
+== Jangolode Mine (area 111, 64 chunks) ==
+best spot: map 43.8, 20.7  world (-9883.33, 1483.33)  centroid map 44.1, 20.8
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAA#######ZZZZ
+AAA#######ZZZZ
+AAA#######ZZZZ
+AAH#######ZZZZ
+AHH###X###ZZZZ
+HHH#######ZZZZ
+HHH########ZZZ
+HHHH#######ZZZ
+HHHH#######ZZZ
+HHHHHHHHHHZZZH
+HHHHHHHHHHHHHH
+HHHHHHqqqqqqqX
+('X' = best spot)
+
+== Moonbrook (area 20, 102 chunks) ==
+best spot: map 44.8, 70.7  world (-11050.0, 1450.0)  centroid map 44.4, 70.1
+fffffHHHHrrrrrrrrrrHH
+ffffHHHHHrrrrrrrrrHHH
+fffHHHHHHHrrrrrrrHHHH
+ffHHH###HHrrHHHHHHHHH
+HHHH#####HHHHHHHHHHHH
+HHH###############HHH
+HHH###############uuu
+ttH##############ssuu
+ttt######X######sssuu
+ttt############sssssu
+ttt###########ssssssu
+ttt#########ssssssssu
+ttt#####ssssssssssssu
+ssssssssssssssssssssu
+ssssssssssssssssssssu
+ssssssssssssssssssssu
+('X' = best spot)
+
+== Saldean's Farm (area 107, 61 chunks) ==
+best spot: map 54.3, 33.6  world (-10183.33, 1116.67)  centroid map 53.9, 34.0
+aZZZZZZZHoHHHH
+aZZZZZZZHHHHHH
+aZZZZHHHHHHHHH
+ZZZHHHHH##HHHH
+HHHH######HHHH
+qqq########HHH
+qqq########HHH
+qqq####X###HHH
+qqq########HHH
+qqq########HHH
+qqH########HHH
+qqHHH#####HHHH
+qHHHHHHHHHHHHH
+HHHHHHHHHHHHHH
+HHHHHHHHHHHHHH
+('X' = best spot)
+
+== Sentinel Hill (area 108, 78 chunks) ==
+best spot: map 55.2, 50.7  world (-10583.33, 1083.33)  centroid map 55.0, 50.7
+qHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHH
+HHHHHHH######HHH
+HHHHH########HHH
+HHH##########HHH
+HHH##########HHH
+HHH#####X####HHH
+HHH##########HHH
+rrr##########HHH
+rrrr########pppp
+rrrrr######ppppp
+rrrrrrrHHHHppppp
+rrrrrrrHHHHppppp
+rrrrrrHHHHHppppp
+('X' = best spot)
+
+== Stendel's Pond (area 919, 61 chunks) ==
+best spot: map 48.6, 57.9  world (-10750.0, 1316.67)  centroid map 48.2, 58.2
+HHHHHHHHHHYYYYYYY
+fHHHHHHHHHYYYYYYY
+fHHHHHHHHHYYYYYYY
+fHHH######YYYYYYY
+fHH########YYYYYY
+fHH#########YYYYY
+fHHH####X#####HHH
+HHHH##########HHH
+HHHH#########HHHH
+HHHHH#######HHHHH
+FFFHH##HHHHHHHHHH
+FFFFHHHHHHHHHHHHH
+FFFFFFFFFFFFFHHHH
+FFFFFFFFFFFFFuuuu
+('X' = best spot)
+
+== The Dagger Hills (area 920, 160 chunks) ==
+best spot: map 45.7, 80.7  world (-11283.33, 1416.67)  centroid map 45.7, 80.4
+HHHHHHHHFFFFFHHHHHHHHHHHHHH
+HHHHHHHFFFFFFFFFFFFFFFHHHHH
+HHHHHHHFFFFFFFFFFFFFFFuuuuu
+ttttttHFFFFFFFFFFFFFF##uuuu
+tttttttFFFFFFFFFFFFF###uuuu
+tttttttFFFFFFFFFFFF#####uuu
+tttttttFFFFFFFFFFF######uuu
+tttttttFFFFFFFFF########uuu
+tttttttFFFFF############uuu
+tttt####################uuu
+ttt#####################uuu
+AAAA##########X#########uuu
+AAAAA###################uuu
+AAAAAA##########HHHHHHHHHHH
+cAAAAA#########HHHHHHHHHHHH
+ccAAAA#########HHHHHHHHHHHH
+ccAAAAAA#######iiiiiiiiiiGG
+ccAAAAAA#######iiiiiiiiiiGG
+ccAAAAAAAAAAA##iiiiiiiiiiGG
+AAAAAAAAAAAAAAAiiiiiiiiiiGG
+AAAAAAAAAAAAAAAiiiiiiiiiiii
+AAAAAAAAAAAAAAAiiiiiiiiiiie
+('X' = best spot)
+
+== The Dead Acre (area 917, 68 chunks) ==
+best spot: map 62.9, 59.3  world (-10783.33, 816.67)  centroid map 62.7, 58.9
+YYYYYHHHHHHHHHvvv
+YYYYYHHHHHHHHHvvv
+YYYYYHHHHHHHHHvvv
+YYYY##########vvv
+YYY###########vvv
+HHH###########vvv
+HHH#####X#####vvv
+HHH###########vvv
+HHH#########HHCCC
+HHHH#####HHHHHCCC
+HHHHHHHHHHuuuuCCC
+HHHHHHuuuuuuuuuCC
+uuuuuuuuuuuuuuuCC
+('X' = best spot)
+
+== The Dust Plains (area 922, 175 chunks) ==
+best spot: map 61.9, 73.6  world (-11116.67, 850.0)  centroid map 61.7, 74.0
+rrrHHHHHpppppppppppvvvv
+rrHHHHHHpppppppppHHCCCC
+HHHHHHHHHpppppHHHHHCCCC
+HHHHHHHHHHHHHHH####CCCC
+FFFHHHHHHHH#########CCC
+FFF#################CCC
+FFss################HCC
+Fsss################HHC
+sssss###############HHH
+sssss#######X#######HHH
+sssss###############HHH
+sssss###############HHH
+sssss##############HHHH
+sssss##############HHHH
+sssss#############HHHGG
+sssss############HHHGGG
+HHHHHHHHHHHHHHHHHHHGGGG
+HHHHHHHHHHHHHHHHHHGGGGG
+HHHHHHHHHHHHHHHHHGGGGGG
+('X' = best spot)
+
+== The Jansen Stead (area 916, 47 chunks) ==
+best spot: map 58.1, 16.4  world (-9783.33, 983.33)  centroid map 57.8, 17.0
+AAAAADDDDDLL
+AAAAAADDDDLL
+AAAAAAAHHHLL
+AAAAAA###HLL
+AAAA#####HLL
+ZAAA#####HLL
+ZAAA#####HLL
+ZZZA##X##HLL
+ZZZ######HHL
+ZZZ######HHH
+ZZZ######HHH
+ZZZ#####HHHH
+ZZZH#HHHHHHH
+ZZZHHHHHHHHH
+HHHHHHHHHHHH
+HHHXXHHHHHHH
+('X' = best spot)
+
+== The Molsen Farm (area 918, 70 chunks) ==
+best spot: map 45.7, 36.4  world (-10250.0, 1416.67)  centroid map 45.5, 36.0
+HHHHaaaaaaaZZZZH
+HHHHHHHHHHZZZHHH
+HHHHHHHHHHHHHHXX
+HHHHHH#######XXX
+HHHHH########XXX
+HHHH#########XXX
+HHHH#########XXX
+HHH#####X####XXX
+HHH#########HXXX
+HHHH########HHHX
+HHHHH######HHHHH
+HHHHHH####HHHHHH
+HHHHHHHHHHHHHHHH
+HHHHHHHHHHHHHHHH
+fHHHHHHHHHHHHHHY
+('X' = best spot)
+
+== Westfall Lighthouse (area 115, 39 chunks) ==
+best spot: map 30.5, 86.4  world (-11416.67, 1950.0)  centroid map 30.2, 87.0
+AAAAAAAAAtttss
+AAAAAAAAAAAAAs
+AAAAAAAAAAAAAA
+AAA######AAAAA
+AAA#######AAAA
+AAA####X###AAA
+AAAA#######AAA
+AAAAA######AAA
+AAAAAA#####AAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+('X' = best spot)

@@ -1,0 +1,836 @@
+Tanaris (Kalimdor), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A     400  Thousand Needles
+  B     439  The Shimmering Flats
+  C     440  Tanaris
+  D     479  The Rustmaul Dig Site
+  E     490  Un'Goro Crater
+  F     537  Fire Plume Ridge
+  G     538  Lakkari Tar Pits
+  H     539  Terror Run
+  I     540  The Slithering Scar
+  J     541  Marshal's Refuge
+  K     542  Fungal Rock
+  L     543  Golakka Hot Springs
+  M     976  Gadgetzan
+  N     977  Steamwheedle Port
+  O     978  Zul'Farrak
+  P     979  Sandsorrow Watch
+  Q     980  Thistleshrub Valley
+  R     981  The Gaping Chasm
+  S     982  The Noxious Lair
+  T     983  Dunemaul Compound
+  U     984  Eastmoon Ruins
+  V     985  Waterspring Field
+  W     986  Zalashji's Den
+  X     987  Land's End Beach
+  Y     988  Wavestrider Beach
+  Z     989  Uldum
+  a     990  Valley of the Watchers
+  b     992  Southmoon Ruins
+  c    1336  Lost Rigger Cove
+  d    1377  Silithus
+  e    1937  Noonshade Ruins
+  f    1938  Broken Pillar
+  g    1939  Abyssal Sands
+  h    1940  Southbreak Shore
+  i    1942  The Marshlands
+  j    1943  Ironstone Plateau
+  k    2240  Mirage Raceway
+  l    2300  Caverns of Time
+  m    2317  South Seas
+  n    2477  The Veiled Sea
+  o    3037  Ironstone Camp
+  p    3038  Weazel's Crater
+  q    3039  Tahonda Ruins
+  r    3077  Valor's Rest
+  s   16985  The Shaper's Terrace
+  t   16986  Pillar of Assimilation
+
+== Whole zone (UiMap tile range) ==
+dddddddddddddddd.sssssssssssssssssssssssssssssttttsssssssAAAAAAAAAAACCCCCCCCCCCCCCCCCCCCCCCCCCCCCAAAAooBBBBBBBBkkkkppppkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd.sssssssssssssssssssssssssssssttttsssssssEEEEEEEEEECCCCCCCCCCCCCCCCCCCCCCCCCCCCCCAAAAABBBBBBBBBkkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd...ssssssssssssssssssssssssssssssssssssssEEEEEEEEEECCCCCCCCCCCCCCCCCCCCCCCCCCCCCCAAAAAABBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd.....ssssssssssssssssssssssssssssssssssssEEEEEEEEEECOOOOOOOOOOOOOOCCCCCCCCCCCCCCCAAAAAABBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd........sssssssssssssssssssssssssssssssssEEEEEEEEEECOOOOOOOOOOOOOOOOCCCCCCCCCCCCCAAAAABBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd.............EJJJJJJJJJGGGGGGGGGGGGEEssssEEEEEEEEEECOOOOOOOOOOOOOOOOOOOOOCCCCCCCCAAAAABBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd..........EEEEJJJJJJJJJGGGGGGGGGGGGEEssssEEEEEEEEEECOOOOOOOOOOOOOOOOOOOOOOOCCCCCCAAAAABBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd.EEEEEEEEEEEEEJJJJJJJJJGGGGGGGGGGGGEEEEEEEEEEEEEEEEEOOOOOOOOOOOOOOOOOOOOOOOOOCCCCAAAAABBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddddddddddddd.EEEEEEEEEEEEEJJJJJJJJJGGGGGGGGGGGGEEEEEEEEEEEEEEEEECOOOOOOOOOOOOOOOOOOOOOOOOCCCCAAAAABBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+ddddddddddddddddEEEEEEEEEEEEEEJJJJJJJJGGGGGGGGGGGGGEEEEEEEEEEEEEEEEECOOOOOOOOOOOOOOOOOOOOOOOOCCCCAAAABBBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+ddddddddddddddEEEEEEEEEEEEEEEEJJJJJJGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCAAABBBBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+ddddddddrrrdddEEEEEEEEEEEEEEEEJJJJJJGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCAABBBBBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddrrrrrrdddEEEEEEEEEEEEEEEEJJJJJGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCABBBBBBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddrrrrrrrdEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGKKKKKKEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCBDDDDBBBBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddrrrrrrrdEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGKKKKKKEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDBBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddrrrrrrrdEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGKKKKKKEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDDBBBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+dddddrrrrrrrdEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGKKKKKKEEEEEEEEEEEEEEOOOOOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDDDDBBBBkkkkkkkkkkkkkkkkBBBBBBBBmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddrrrrrrdEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGKKKKKGGEEEEEEEEEEEECOOOOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDDDDBBBBBBkkkkkkkkkkkkkkBBBBBBBBmmmmmmmYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddrrrrrrdEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDDDDBBBBBBBqqBkkkkkkkkkkBBBBBCCCCCCCCCCYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEECCOOOOOOOOOOOOOOOOOOCCCCBDDDDDDDDDBBBBBBqqqqqBBkkkkkkkBBBBBBCCCCCCCCCCYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEECCOOOOOOOOOOOOOOOOCCCCCBDDDDDDDDDBBBBBBqqqqqqBBBBBBBBBBBBBBCCCCCCCCCCNYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEECCCCOOOOOOOOOOOOOOCCCCCBDDDDDDDDBBBBBBBqqqqqqBBBBBBBBBBBBBBCCCCCCCNNNNNNYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEEECCOOOOOOOOOOOOOOCCCCCBBBBBBBBBBBBBBBBBBqqqBBBBBBBBBBBBBBBCCCCCCCNNNNNNNYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEEECCCOOOOOOOOOOOOCCCCCCBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCCCCeeNNNNNNNYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEEEECCCCCOOOOOOOOOOCCCCCCBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCCeeeeNNNNNNNNYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEjjjjjjjECCCCCCCOOOOOOOOCCCCCCBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCeeeeeNNNNNNNNYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEjjjjjjjjPPPPPPPCOOOOOOOCCCCCCBBBBBBBBBBBBBBBBBBBBBBBBBBBCCCCCCeeeeeeeeeeNNNNNNNNYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEjjjjjjjjPPPPPPPPOOOOOOOCPPPPPBBBBBBBBBBBBBBBBBBBBBBBBBBCeeeeeeeeeeeeeeeeeNNNNNNNYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEjjjjjjjjjPPPPPPPOOOOOOOPPPPPPPPPPBBBBBBBBBBBBBBBBBBBBBCeeeeeeeeeeeeeeeeeeNNNNNNNNYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEjjjjjjjjjPPPPPPPPOOOOOPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCCCeeeeeeeeeeeeeeeeeeNNNNNNNNNNYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGGGGGGGGGEEEEEEEEEEEEEEEEEEEEjjjjjjjjPPPPPPPPPOOOPPPPPPPPPPPPCCCCCCCCCCCCCCMMMMCCCCeeeeeeeeeeeeeeeeeeNNNNNNNNNNYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddEEEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGGGGGFFFGGGGEEEEEEEEEEEEEEEEEEEEEjjjjjjjjPPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCCCMMMMCCCCeeeeeeeeeeeeeeeeCNNNNNNNNNNNYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddEEEEEEEEEEEEEEEEEEEEEEEEEEEEGGGGGFFFFFFFFGGEEEEEEEEEEEEEEEEEEEEEEjjjjjjjjPPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCCMMMMMCCCCeeeeeeeeeeeeeeeCCNNNNNNNNNNNYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddEEEEEEEEEEEEEEEEEEEEEEEEEEEEFFFFFFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEEjjjjjjjPPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCMMMMMMCCCCeeeeeeeeeeeeeeeCCNNNNNNNNNNNYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddEEEEEEEEEEEEEEEEEEEEEEEEEEEFFFFFFFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEEjjjjjjjPPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCMMMMMMMMCCCCeeeeeeeeeeeeeeCCNNNNNNNNNNNYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLEEEEEEEEEEEEEFFFFFFFFFFFFFFFFFEEEEEEEEEEEEEEEEEEEEEEjjjjjjjPPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCMMMMMMMMMMMMCCCCeeeeeeeeeeeCCCCCNNNNNNNNYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLEEEEEEEEEEFFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCMMMMMMMMMMMMCCCCeeeeeCCCCCCCVVVVYNNNNNNYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLEEEEEEEFFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCMMMMMMMMMMMMMCCCCCeeeCCCVVVVVVVVVYYNNNNNYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLEEEEEEFFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCMMMMMMMMMMMMMCCCCCCeeCCVVVVVVVVVVYYYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLEEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCMMMMMMMMMMMMMCCCCCCCCCCVVVVVVVVVVYYYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLEEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCMMMMMMMMMMMMMCCCCCCCCVVVVVVVVVVVVYYYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCMMMMMMMMMMCCCCCCCCVVVVVVVVVVVVVVYYYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCCCMMMMMMMCCCCCCCCCVVVVVVVVVVVVVVYYYYWWWWWWYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYWWWWWWYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEEFFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiPPPPPPPPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYWWWWWWYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEEEFFFFFFFFFFFFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYWWWWWWYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEEEEEEFFFFEEEEFFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYYWWWWWYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLLEEEEEEEEEEEEEEEEEEFFFiiiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSgggggggggggggggggggggggCCCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYYYWWWYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLLLLLLLEEEEEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSgggggggggggggggggggggggggCCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVYYYYYYYYYYYYYYYYmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddLLLLLLLLLLLLLLLLLLHHHHHHEEEEEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSgggggggggggggggggggggggggCCCCCCCCCCCCCCCCVVVVVVVVVVVVVVVYYYYYYYYYYYYYYcccmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSggggggggggggggggggggggggggCCCCCCCCCCCCCCVVVVVVVVVVVVVVVVYYYYYYYYYYYYYcccccccccmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSggggggggggggggggggggggggggCCCCCCCCCCCCCCVVVVVVVVVVVVVVVVYYYYYYYYYYYYcccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSgggggggggggggggggggggggggggCCCCCCCCCCCCCVVVVVVVVVVVVVVVVYYYYYYYYYYYccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddEEEEEEHHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSggggggggggggggggggggggggggggCCCCCCCCCCCVVVVVVVVVVVVVVVVVYYYYYYYYYYcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEHHHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSgggggggggggggggggggggggggggggCCCCCCCCCVVVVVVVVVVVVVVVVVVVYYYYYYYYYcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEHHHHHHHHHHHHHHHHHHHEEEEEEEEEEEEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSggggggggggggggggggggggggggggggCCCCCCCCVVVVVVVVVVVVVVVVVVVYYYYYYYYYcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddEEEEEEEEHHHHHHHHHHHHHHHHHEEEEEEEIIIEEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSggggggggggggggggggggggggggggggCCCCCCCCVVVVVVVVVVVVVVVVVVVYYYYYYYYYcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddEEEEEEEHHHHHHHHHHHHHHHHHHEEEEEIIIIIIEEEEEEiiiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSgggggggggggggggggggggggggggggfffffffffVVVVVVVVVVVVVVVVVVVVYYYYYYYYcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddEEEEEEEHHHHHHHHHHHHHHHHHHHEEEIIIIIIIEEEEEEEiiiiiiiiiiiiiiiiiiiiiiSSSSSSSSSSSSggggggggggggggggggggggggggggfffffffffffVVVVVVVVVVVVVVVVVVVYYYYYYYccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddEEEHHHHHHHHHHHHHHHHHHHHEIIIIIIIIIEEEEEEiiiiiiiiiiiEEEiiiiiiiSSSSSSSSSSSSSggggggggggggggggggggggggggggfffffffffffVVVVVVVVVVVVVVVVVVVVYYYYYYccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEHHHHHHHHHHHHHHHHHHHHIIIIIIIIIIEEEEEEEiiiiiiiiiiEEEEEESSSSSSSSSSSSSSSSSgggggggggggggggggggggggggggffffffffffffVVVVVVVVVVVVVVVVVVVVVCYYYcccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEHHHHHHHHHHHHHHHHHHHHIIIIIIIIIIIEEEEEEEiiiiiiiiiEEEEEESSSSSSSSSSSSSSSSSggggggggggggggggggggggggggffffffffffffffVVVVVVVVVVVVVVVVVVVVCCCYcccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEHHHHHHHHHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEiiiiiiiiiEEEEEESSSSSSSSSSSSSSSSSggggggggggggggggggggggggggffffffffffffffVVVVVVVVVVVVVVVVVVCCCCCYcccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEEEHHHHHHHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEiiiiiiiiEEEEEESSSSSSSSSSSSSSSSSSgggggggggggggggggggggggggffffffffffffffVVVVVVVVVVVVVVVllllCCCCYcccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddEEEEEEEEHHHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEiiiiiiiiEEEEEESSSSSSSSSSSSSSSSSSgggggggggggggggggggggggggfffffffffffffCCVVVVVVVVVVVVVllllllCCCccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddEEEEEEEEHHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEiiiiiiiiEEEEESSSSSSSSSSSSSSSSSSSgggggggggggggggggggggggggffffffffffffCCCCVVVVVVVVVVllllllllCCCccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddEEEEEEEEEHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEiiiiiiiiEEEEESSSSSSSSSSSSSSSSSSSgggggggggggggggggggggggggffffffffffffCCCCCVVVVVVVVlllllllllCCCccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEiiiiiiiEEEEEESSSSSSSSSSSSSSSSSSSgggggggggggggggggggggggggfffffffffffCCCCCCCCCCVllllllllllllCCCccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEHHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEEiiiiiiEEEEESSSSSSSSSSSSSSSSSSSSTTTTTTTgggggggggggggggggCCfffffffffCCCCCCCCCCCCllllllllllllCCCccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEEiiiiiiEEEECSSSSSSSSSSSSSSSSSSSTTTTTTTTTggggggggggggggggCCCfffffffCCCCCCCCCCCCCllllllllllllCChccccccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEHHHHHHHHHHIIIIIIIIIIIIIEEEEEEEEiiiEEEEEECCSSSSSSSSSSSSSSSSSSTTTTTTTTTTTggggggggggggggCCCCCCCCCCCCCCCCCCCCCCCCllllllllllllCChhhhcccccccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEEHHHHHHHHHIIIIIIIIIIIIIEEEEEEEEEEEEEEECCCCSSSSSSSSSSSSSSSSSSTTTTTTTTTTTTggggggggggggCCCCCCCCCCCCCCCCCCCCCCCCCllllllllllllCChhhhhhhhcccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEEEEEEHHHHHIIIIIIIIIIIIIEEEEEEEEEEEEEECCCCCSSSSSSSSSSSSSSSSSTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCllllllllllChhhhhhhhhhccccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEEEEEEEEEEEIIIIIIIIIIIIIEEEEEEEEEEEECCCCCCCCCCCSSSSSSSSSSSSSTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCllllllllhhhhhhhhhhhhhcccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddEEEEEEEEEEEEEEEEEEIIIIIIIIIIIIIEEEEEEEEEEECCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCllllllhhhhhhhhhhhhhhhccccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhcccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhccccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhcccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhccccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTTTUUUUUUCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhcccccccmmmmmmmmmmmmmmmmmmmmmm                                
+dddddddddddddddd................................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTTUUUUUUUUCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhccccccmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTUUUUUUUUCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTTUUUUUUUUUCCCCCCCCCCRRRRRRRCCCCCCCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTTUUUUUUUUUUUCCCCCCCCRRRRRRRRRRRRRRCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCTTTTTTTTTTUUUUUUUUUUUUUCCCCCCCRRRRRRRRRRRRRRCCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQCCCCCCCCCCCCCCCCTTTTTTTTTTUUUUUUUUUUUUUCCCCCCCRRRRRRRRRRRRRRCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQCCCCCCCCCCCCCCCTTTTTTTTTUUUUUUUUUUUUUUUCCCCCRRRRRRRRRRRRRRRCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQCCCCCCCCCCCCCCCbbbbbbbUUUUUUUUUUUUUUUUCCCCRRRRRRRRRRRRRRRRCCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQQCCCCCCCCCCCCCCbbbbbbbbUUUUUUUUUUUUUUUCCCRRRRRRRRRRRRRRRRRCCCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQQCCCCCCCCCCCCCCbbbbbbbbbUUUUUUUUUUUUUUCRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQQCCCCCCCCCCCCCCbbbbbbbbbbUUUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQQCCCCCCCCCCCCCCbbbbbbbbbbUUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQCCCCCCCCCCCCCCCbbbbbbbbbbUUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQQQQCCCCCCCCCCCCCCCbbbbbbbbbbbUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQQCCCCCCCCCCCCCCCCCCbbbbbbbbbbbUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQCCCCCCCCCCCCCCCCCCCbbbbbbbbbbbUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQCCCCCCCCCCCCCCCCCCCbbbbbbbbbbbUUUUUUUUUUURRRRRRRRRRRRRRRRRRRRRRRCCChhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQQQCCCCCCCCCCCCCCCCCCCbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQQQQCCCCCCCCCCCCCCaaaaaCbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCQQQCCCCCCCCCCCCCCCaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRCCCCXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRCCCXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRCCXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRCCXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmCCXXXCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRCXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmCXXXXXXCCCCCCCCCCCCCCCCCCaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRCCXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmXXXXXXXXCCCCCCCCCCCCCCCCaaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCCCRRRRRRRRRRRRRRRRCCXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmXXXXXXXXXXCCCCCCCCCCCCCCaaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCCCCRRRRRRRRRRRRRRCCXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+ddddddddddddddddnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmXXXXXXXXXXCCCCCCCCCCCCaaaaaaaaaaaaaaabbbbbbbbbbbCCCCCCCCCCCCCCRRRRRRRRRRRRCCCXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXCCCCCCCCCCaaaaaaaaaaaaaaaaaaaaaaCCCCCCCCCCCCCCCCCCRRRRRRRRRRRCCCXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXCCCCCCCCaaaaaaaaaaaaaaaaaaaaaaCCCCCCCCCCCCCCCCCCRRRRRRRRRCCCCCXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXCCCCCCCCCCCCCCCCCZZZZZZaaCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXCCCCCCCCCCCCCCCZZZZZZZZCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXCCCCCCCCCCCCZZZZZZZCCCCCCCXXXXXXXXXXXXXXXXXXXXXCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXCCCCCCCCCCCCCCCCCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCCCCXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXmmmmXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXmmmmmmXXXXXXmmXXXXXXXXXXXXXXXmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmXXXXXmmmmmmmmXXXmmmmmmmmmXXXmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXXXmmmXXXXXXXXXXXXXXXmXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmXXmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm                                                
+
+== Abyssal Sands (area 1939, 617 chunks) ==
+best spot: map 44.4, 42.2  world (-7816.67, -3283.33)  centroid map 44.6, 42.3
+PPPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCC
+SSPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCC
+SSPPPPPPPPPPPPPCCCCCCCCCCCCCCCCCCCCC
+SSS#######################CCCCCCCCCC
+SSS#########################CCCCCCCC
+SSS#########################CCCCCCCC
+SSS##########################CCCCCCC
+SSS##########################CCCCCCC
+SSS###########################CCCCCC
+SSS############################CCCCC
+SSS#############################CCCC
+SSS##############################CCC
+SSS##############################CCC
+SSS#############################ffff
+SSS#############X##############fffff
+SSS############################fffff
+SSS###########################ffffff
+SSS##########################fffffff
+SSS##########################fffffff
+SSSS#########################fffffff
+SSSS#########################fffffff
+SSSS#########################fffffff
+SSSS#########################fffffff
+SSSS#########################fffffff
+SSSSTTTTTTT#################CCffffff
+SSSTTTTTTTTT################CCCfffff
+SSTTTTTTTTTTT##############CCCCCCCCC
+SSTTTTTTTTTTTT############CCCCCCCCCC
+STTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCC
+STTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCC
+CTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCCCCC
+('X' = best spot)
+
+== Broken Pillar (area 1938, 149 chunks) ==
+best spot: map 53.6, 45.8  world (-7983.33, -3916.67)  centroid map 53.6, 45.7
+ggggggCCCCCCCCCVVVVV
+gggggggCCCCCCCCVVVVV
+gggggggCCCCCCCCVVVVV
+gggggg#########VVVVV
+ggggg###########VVVV
+ggggg###########VVVV
+gggg############VVVV
+ggg##############VVV
+ggg##############VVV
+ggg######X#######VVV
+ggg#############CCVV
+ggg############CCCCV
+ggg############CCCCC
+ggg###########CCCCCC
+ggCC#########CCCCCCC
+ggCCC#######CCCCCCCC
+gCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC
+('X' = best spot)
+
+== Caverns of Time (area 2300, 111 chunks) ==
+best spot: map 64.2, 50.2  world (-8183.33, -4650.0)  centroid map 64.3, 50.0
+VVVVVVVVVVVVVVVCYY
+VVVVVVVVVVVVVVVCCC
+VVVVVVVVVVVVVCCCCC
+VVVVVVVVVV####CCCC
+VVVVVVVVV######CCC
+VVVVVVV########CCC
+VVVVVV#########CCC
+CCV############CCC
+CCC############CCC
+CCC######X#####CCh
+CCC############CCh
+CCC############CCh
+CCCCC##########Chh
+CCCCCC########hhhh
+CCCCCCC######hhhhh
+CCCCCCCChhhhhhhhhh
+CCCCCCChhhhhhhhhhh
+CCCCCCChhhhhhhhhhh
+('X' = best spot)
+
+== Dunemaul Compound (area 983, 236 chunks) ==
+best spot: map 40.5, 56.0  world (-8450.0, -3016.67)  centroid map 40.5, 55.9
+SSSSSSggggggggggggggg
+SSSSSSggggggggggggggg
+SSSSSSggggggggggggggg
+SSSSSS#######gggggggg
+SSSSS#########ggggggg
+SSSS###########gggggg
+SSSS############ggggg
+SSS###############CCC
+SSS###############CCC
+CCC###############CCC
+CCC###############CCC
+CCC###############CCC
+CCC#######X#######CCC
+CCC###############CCC
+CCC###############UUU
+CCCC#############UUUU
+CCCCC############UUUU
+CCCCC############UUUU
+CCCCC###########UUUUU
+CCCCC##########UUUUUU
+CCCCC##########UUUUUU
+CCCCC#########UUUUUUU
+CCCCCCbbbbbbbUUUUUUUU
+CCCCCCbbbbbbbbUUUUUUU
+CCCCCCbbbbbbbbbUUUUUU
+('X' = best spot)
+
+== Eastmoon Ruins (area 984, 209 chunks) ==
+best spot: map 45.9, 64.0  world (-8816.67, -3383.33)  centroid map 46.0, 63.9
+TTTTTTTTCCCCCCCCCCCCCC
+TTTTTTTTCCCCCCCCCCCCCC
+TTTTTTTTCCCCCCCCCCCCCC
+TTTTTTTT######CCCCCCCC
+TTTTTTT########CCCCCCC
+TTTTTTT########CCCCCCC
+TTTTTTT#########CCCCCC
+TTTTTT###########CCCCC
+TTTTT#############CCCC
+TTTTT#############CCCC
+TTTT###############CCC
+bbb################CCC
+bbbb#######X#######CCC
+bbbbb##############CRR
+bbbbbb#############RRR
+bbbbbb############RRRR
+bbbbbb############RRRR
+bbbbbbb###########RRRR
+bbbbbbb###########RRRR
+bbbbbbb###########RRRR
+bbbbbbb###########RRRR
+bbbbbbbCCCCCCCCCRRRRRR
+bbbbbbbCCCCCCCCCRRRRRR
+bbbbbbbCCCCCCCCCRRRRRR
+('X' = best spot)
+
+== Gadgetzan (area 976, 120 chunks) ==
+best spot: map 52.1, 27.0  world (-7116.67, -3816.67)  centroid map 52.4, 26.9
+BBBBBBBBBBBBBBBBBBC
+BBBBBBBBBBBBBBBBBCe
+CCCCCCCCCCCCCCCCCCe
+CCCCCCCCCC####CCCCe
+CCCCCCCCCC####CCCCe
+CCCCCCCCC#####CCCCe
+CCCCCCCC######CCCCe
+CCCCCCC########CCCC
+CCCC############CCC
+CCCC############CCC
+CCC######X######CCC
+CCC#############CCC
+CCC#############CCC
+CCC#############CCC
+CCCC##########CCCCC
+CCCCCC#######CCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+('X' = best spot)
+
+== Land's End Beach (area 987, 2030 chunks) ==
+best spot: map 50.2, 88.6  world (-9950.0, -3683.33)  centroid map 50.0, 88.7
+CCCCCCCCCCCCCCQQQQQQQQCCCCCCCCCCCCCCCCCCCbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmm
+CCCCCCCCCCCCCCCQQQQQQCCCCCCCCCCCCCCaaaaaCbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmm
+CCCCCCCCCCCCCCCCQQQCCCCCCCCCCCCCCCaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCCChhhhhhhhhhhhhhmmmm
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRCCC###############mmmm
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaabbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRCCCC###############mmmm
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRCCC################mmmm
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRRCC#################mmmm
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRCC##################mmm
+mmmCC###CCCCCCCCCCCCCCCCCCCCCaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRRC###################mmm
+mmmC######CCCCCCCCCCCCCCCCCCaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCRRRRRRRRRRRRRRRRRRRCC###################mmm
+mmm########CCCCCCCCCCCCCCCCaaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCCCRRRRRRRRRRRRRRRRCC####################mmm
+mmm##########CCCCCCCCCCCCCCaaaaaaaaaaaaaabbbbbbbbbbbbCCCCCCCCCCCCCCRRRRRRRRRRRRRRCC#####################mmm
+mmmmm##########CCCCCCCCCCCCaaaaaaaaaaaaaaabbbbbbbbbbbCCCCCCCCCCCCCCRRRRRRRRRRRRCCC######################mmm
+mmmmm############CCCCCCCCCCaaaaaaaaaaaaaaaaaaaaaaCCCCCCCCCCCCCCCCCCRRRRRRRRRRRCCC#######################mmm
+mmmmmmm############CCCCCCCCaaaaaaaaaaaaaaaaaaaaaaCCCCCCCCCCCCCCCCCCRRRRRRRRRCCCCC#######################mmm
+mmmmmmmm###########CCCCCCCCCCCCCCCCCZZZZZZaaCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC########################mmm
+mmmmmmmmm###########CCCCCCCCCCCCCCCZZZZZZZZCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC########################mmm
+mmmmmmmmmmm############CCCCCCCCCCCCZZZZZZZCCCCCCC#####################CCCCCCCCC#########################mmm
+mmmmmmmmmmmm############CCCCCCCCCCCCCCCCCCCCCCCC#######################CCCCCCCC#########################mmm
+mmmmmmmmmmmmmmm############################CCCC########################CCCCCCC##########################mmm
+mmmmmmmmmmmmmmm########################################################CCCCCCC##########################mmm
+mmmmmmmmmmmmmmm########################################################CCCCCC###########################mmm
+mmmmmmmmmmmmmmm#########################################################CCCC############################mmm
+mmmmmmmmmmmmmm##########################################################################################mmm
+mmmmmmmmmmmmmm#######################################################################################mmmmmm
+mmmmmmmmmmmmmm###################################################X###############################mmmmmmmmmm
+mmmmmmmmmmmmmm###################################################################################mmmmmmmmmm
+mmmmmmmmmmmmm###################################################################################mmmmmmmmmmm
+mmmmmmmmmmmmm###################################mmmm############################################mmmmmmmmmmm
+mmmmmmmmmmmm###################################mmmmmm###########################################mmmmmmmmmmm
+mmmmmmmmmmm#######mmmm########################mmmmmmmmm#########################################mmmmmmmmmmm
+mmmmmmmmmm#######mmmmmm######mm###############mmmmmmmmm#########################################mmmmmmmmmmm
+mmmmmmmmmmm#####mmmmmmmm###mmmmmmmmm###mmmmmmmmmmmmmmmmm########################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm######################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#####################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#####################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#####################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#####################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#####################################mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm####mmm###############m###############mmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm##mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+                                                                                                           
+                                                                                                           
+('X' = best spot)
+
+== Lost Rigger Cove (area 1336, 522 chunks) ==
+best spot: map 74.4, 45.8  world (-7983.33, -5350.0)  centroid map 74.5, 46.1
+YWWWWWYYYYYmmmmmmmmmmmmmmmmm
+YYWWWYYYYYYYmmmmmmmmmmmmmmmm
+YYYYYYYYYYYYmmmmmmmmmmmmmmmm
+YYYYYYYYYY###mmmmmmmmmmmmmmm
+YYYYYYYYY#########mmmmmmmmmm
+YYYYYYYY#################mmm
+YYYYYYY##################mmm
+YYYYYY###################mmm
+YYYYYY###################mmm
+YYYYYY###################mmm
+YYYYYY###################mmm
+YYYYYY###################mmm
+YYYYY####################mmm
+YYYYY####################mmm
+CYYY#####################mmm
+CCCY#####################mmm
+CCCY#####################mmm
+CCCY###########X#########mmm
+CCC######################mmm
+CCC######################mmm
+CCC######################mmm
+CCC######################mmm
+CCC######################mmm
+CCh######################mmm
+CChhhh###################mmm
+CChhhhhhhh###############mmm
+Chhhhhhhhhh##############mmm
+hhhhhhhhhhhh#############mmm
+hhhhhhhhhhhhh############mmm
+hhhhhhhhhhhhhh###########mmm
+hhhhhhhhhhhhhhh##########mmm
+hhhhhhhhhhhhhhhh#########mmm
+hhhhhhhhhhhhhhhhh########mmm
+hhhhhhhhhhhhhhhhhh#######mmm
+hhhhhhhhhhhhhhhhhhh######mmm
+hhhhhhhhhhhhhhhhhhhhhhhhhmmm
+hhhhhhhhhhhhhhhhhhhhhhhhhmmm
+hhhhhhhhhhhhhhhhhhhhhhhhmmmm
+('X' = best spot)
+
+== Noonshade Ruins (area 1937, 173 chunks) ==
+best spot: map 60.4, 21.9  world (-6883.33, -4383.33)  centroid map 60.5, 22.2
+BBBBBBBBBBBBBCCCCCCCCCCN
+BBBBBBBBBBBBBCCCCCCCNNNN
+BBBBBBBBBBBBBCCCCCCCNNNN
+BBBBBBBBBBBBBCCCCC##NNNN
+BBBBBBBBBBBBBCCC####NNNN
+BBBBBBBBBBBBBCC#####NNNN
+BBBBCCCCCC##########NNNN
+BBBC#################NNN
+BBC##################NNN
+CCC##################NNN
+CCC########X#########NNN
+CCC################CNNNN
+CCC###############CCNNNN
+CCC###############CCNNNN
+CCCC##############CCNNNN
+MCCCC###########CCCCCNNN
+MCCCC#####CCCCCCCVVVVYNN
+MCCCCC###CCCVVVVVVVVVYYN
+MCCCCCC##CCVVVVVVVVVVYYY
+MCCCCCCCCCCVVVVVVVVVVYYY
+MCCCCCCCCVVVVVVVVVVVVYYY
+CCCCCCCVVVVVVVVVVVVVVYYY
+('X' = best spot)
+
+== Sandsorrow Watch (area 979, 409 chunks) ==
+best spot: map 39.6, 26.3  world (-7083.33, -2950.0)  centroid map 39.4, 26.3
+EEECCCOOOOOOOOOOOOCCCCCCBBBBBBB
+EEECCCCCOOOOOOOOOOCCCCCCBBBBBBB
+jjECCCCCCCOOOOOOOOCCCCCCBBBBBBB
+jjj#######COOOOOOOCCCCCCBBBBBBB
+jjj########OOOOOOOC#####BBBBBBB
+jjjj#######OOOOOOO##########BBB
+jjjj########OOOOO###########CCC
+jjjj#########OOO############CCC
+jjjj########################CCC
+jjjj########################CCC
+jjjj########################CCC
+jjjj########################CCC
+jjjj########################CCC
+iiii###########X###########CCCC
+iiii######################CCCCC
+iiii#####################CCCCCC
+iiii####################CCCCCCC
+iiii####################CCCCCCC
+iiii####################CCCCCCC
+iiii####################CCCCCCC
+iiii####################CCCCCCC
+iiii####################CCCCCCC
+iiiiSSSSSSS#############CCCCCCC
+iiiiSSSSSSS#############CCCCCCC
+iiiiSSSSSSSSggggggggggggggggggg
+iiiiSSSSSSSSggggggggggggggggggg
+iiiSSSSSSSSSggggggggggggggggggg
+('X' = best spot)
+
+== Southbreak Shore (area 1940, 651 chunks) ==
+best spot: map 68.6, 61.0  world (-8683.33, -4950.0)  centroid map 68.8, 61.4
+VVVVVlllllllllCCCccccccccccccccccccccccmmm
+CVllllllllllllCCCccccccccccccccccccccccmmm
+CCllllllllllllCCCccccccccccccccccccccccmmm
+CCllllllllllllCC#ccccccccccccccccccccccmmm
+CCllllllllllllCC####cccccccccccccccccccmmm
+CCllllllllllllCC########cccccccccccccccmmm
+CCCCllllllllllC##########ccccccccccccccmmm
+CCCCCllllllll#############cccccccccccccmmm
+CCCCCCllllll###############ccccccccccccmmm
+CCCCCCC#####################cccccccccccmmm
+CCCCCC#######################ccccccccccmmm
+CCCCCC########################cccccccccmmm
+CCCCC##########################ccccccccmmm
+CCCCC###########################cccccccmmm
+CCCCC############################ccccccmmm
+CCCCC##################################mmm
+CCCCC##################################mmm
+CCCCC#################################mmmm
+CCCCC############X####################mmmm
+CCCC##################################mmmm
+CCCC##################################mmmm
+CCCC##################################mmmm
+CCC###################################mmmm
+CCC###################################mmmm
+CCC###############mmmmmmmmmmmmmmmmmmmmmmmm
+CCC###############mmmmmmmmmmmmmmmmmmmmmmmm
+CCC###############mmmmmmmmmmmmmmmmmmmmmmmm
+CCC###############mmmmmmmmmmmmmmmmmmmmmmmm
+CCC###############mmmmmmmmmmmmmmmmmmmmmmmm
+CCC##############mmmmmmmmmmmmmmmmmmmmmmmmm
+CCC##############mmmmmmmmmmmmmmmmmmmmmmmmm
+CCC##############mmmmmmmmmmmmmmmmmmmmmmmmm
+CCC##############mmmmmmmmmmmmmmmmmmmmmmmmm
+CCC##############mmmmmmmmmmmmmmmmmmmmmmmmm
+CCXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmm
+CCXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmm
+CXXXXXXXXXXXXXXXXmmmmmmmmmmmmmmmmmmmmmmmmm
+('X' = best spot)
+
+== Southmoon Ruins (area 992, 248 chunks) ==
+best spot: map 41.0, 71.9  world (-9183.33, -3050.0)  centroid map 41.0, 71.7
+CCTTTTTTTTTTUUUUUU
+CCTTTTTTTTTTUUUUUU
+CCTTTTTTTTTUUUUUUU
+CCC#######UUUUUUUU
+CCC########UUUUUUU
+CCC#########UUUUUU
+CCC##########UUUUU
+CCC##########UUUUU
+CCC##########UUUUU
+CCC###########UUUU
+CCC###########UUUU
+CCC###########UUUU
+CCC###########UUUU
+CCC###########CCCC
+aaC###########CCCC
+aaa#####X#####CCCC
+aaa###########CCCC
+aaa###########CCCC
+aaa############CCC
+aaa############CCC
+aaa############CCC
+aaa############CCC
+aaa############CCC
+aaa############CCC
+aaa############CCC
+aaaa###########CCC
+aaaaaaaaaaaCCCCCCC
+aaaaaaaaaaaCCCCCCC
+ZZZZaaCCCCCCCCCCCC
+('X' = best spot)
+
+== Steamwheedle Port (area 977, 143 chunks) ==
+best spot: map 66.6, 21.2  world (-6850.0, -4816.67)  centroid map 66.8, 21.3
+mmmmmmYYYYYYYYmmm
+CCCCCCYYYYYYYYYYm
+CCCCCCYYYYYYYYYYm
+CCCCCC#YYYYYYYYYm
+CCC######YYYYYYYY
+CCC#######YYYYYYY
+Cee#######YYYYYYY
+eee########YYYYYY
+eee########YYYYYY
+eee########YYYYYY
+eeee#######YYYYYY
+eeee########YYYYY
+eeee###X######YYY
+eeee##########YYm
+eeC###########YYm
+eCC###########YYm
+eCC###########YYm
+eCC###########YYm
+CCCC########YYYYm
+VVVVY######YYYYYm
+VVVVYY#####YYYYYm
+VVVVYYYYYYYYYYYYm
+VVVVYYYYYYYYYYYYm
+VVVVYYYYYYYYYYYYm
+('X' = best spot)
+
+== The Gaping Chasm (area 981, 561 chunks) ==
+best spot: map 54.6, 70.5  world (-9116.67, -3983.33)  centroid map 54.4, 70.1
+UCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+UUCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+UUCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+UUUCCCCCCCCCC#######CCCCCCCCCCC
+UUUUCCCCCCCC##############CCCCC
+UUUUUCCCCCCC##############CCCCC
+UUUUUCCCCCCC##############CCCCC
+UUUUUUCCCCC###############CCCCC
+UUUUUUCCCC################CCCCC
+UUUUUUCCC#################CCCCC
+UUUUUUC#####################CCC
+UUUUUU######################CCC
+UUUUU#######################CCC
+UUUUU#######################CCC
+UUUUU#######################CCC
+UUUUU#######################CCC
+UUUUU#######################CCC
+UUUUU#######################CCC
+CCC#############X##########CCCC
+CCC########################CCCC
+CCC########################CCCC
+CCC########################CCCX
+CCC#######################CCCCX
+CCCC######################CCCXX
+CCCCC#####################CCXXX
+CCCCCC####################CCXXX
+CCCCCC####################CXXXX
+CCCCCC###################CCXXXX
+CCCCCCCC################CCXXXXX
+CCCCCCCCC##############CCXXXXXX
+CCCCCCCCC############CCCXXXXXXX
+CCCCCCCCC###########CCCXXXXXXXX
+CCCCCCCCC#########CCCCCXXXXXXXX
+CCCCCCCCCCCCCCCCCCCCCCXXXXXXXXX
+CCCCCCCCCCCCCCCCCCCCCCXXXXXXXXX
+XXXXXXXXXXXXCCCCCCCCCXXXXXXXXXX
+('X' = best spot)
+
+== The Noxious Lair (area 982, 399 chunks) ==
+best spot: map 34.3, 44.4  world (-7916.67, -2583.33)  centroid map 34.3, 44.6
+iiiiiiiiiiiiiiPPPPPPPPPPPP
+iiiiiiiiiiiiiiPPPPPPPPPPPP
+iiiiiiiiiiiiiiPPPPPPPPPPPP
+iiiiiiiiiiiiii#######PPPPP
+iiiiiiiiiiiiii#######PPPPP
+iiiiiiiiiiiiii########gggg
+iiiiiiiiiiiiii########gggg
+iiiiiiiiiiiii#########gggg
+iiiiiiiiiiii##########gggg
+iiiiiiiiiiii##########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiiii###########gggg
+iiiiiiiiii############gggg
+EEiiiiiii#############gggg
+EEEEE#################gggg
+EEEEE#########X#######gggg
+EEEEE#################gggg
+EEEEE##################ggg
+EEEEE##################ggg
+EEEE###################ggg
+EEEE###################ggg
+EEEE###################ggg
+EEE####################TTT
+EEC###################TTTT
+ECC##################TTTTT
+CCC##################TTTTT
+CCC#################TTTTTT
+CCCCCCC#############TTTTTT
+CCCCCCCCCCCCCCCCCCCCTTTTTT
+CCCCCCCCCCCCCCCCCCCCTTTTTT
+CCCCCCCCCCCCCCCCCCCCTTTTTT
+('X' = best spot)
+
+== Thistleshrub Valley (area 980, 148 chunks) ==
+best spot: map 28.0, 66.1  world (-8916.67, -2150.0)  centroid map 28.0, 66.2
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCC#######CCCCCC
+CCC###########CCCCC
+CCC############CCCC
+CCC#############CCC
+CCC#############CCC
+CCC#############CCC
+CCC#####X#######CCC
+CCC############CCCC
+CCC############CCCC
+CCC#########CCCCCCC
+CCC########CCCCCCCC
+CCC########CCCCCCCC
+CCC########CCCCCCCC
+CCCC######CCCCCCCCC
+CCCCC###CCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCC
+('X' = best spot)
+
+== Valley of the Watchers (area 990, 180 chunks) ==
+best spot: map 35.7, 77.0  world (-9416.67, -2683.33)  centroid map 35.9, 76.9
+CCCCCCCCCCCCCCCCCbbbbbbbbbbb
+CCCCCCCCCCCCCCCCCbbbbbbbbbbb
+CCCCCCCCCCCCCCCCCbbbbbbbbbbb
+CCCCCCCCCCC#####Cbbbbbbbbbbb
+CCCCCCCCCC#######bbbbbbbbbbb
+CCCCCCCC#########bbbbbbbbbbb
+CCCCCCC##########bbbbbbbbbbb
+CCCCCC###########bbbbbbbbbbb
+CCCCC############bbbbbbbbbbb
+CCCCC############bbbbbbbbbbb
+CCCCC############bbbbbbbbbbb
+CCCC#######X#####bbbbbbbbbbb
+CCC##############bbbbbbbbbbb
+CCC##############bbbbbbbbbbb
+CCC###############bbbbbbbbbb
+CCC######################CCC
+CCC######################CCC
+CCCCCCCCCCCCZZZZZZ##CCCCCCCC
+CCCCCCCCCCCZZZZZZZZCCCCCCCCC
+CCCCCCCCCCCZZZZZZZCCCCCCCXXX
+CCCCCCCCCCCCCCCCCCCCCCCCXXXX
+('X' = best spot)
+
+== Waterspring Field (area 985, 459 chunks) ==
+best spot: map 61.3, 37.9  world (-7616.67, -4450.0)  centroid map 61.4, 38.0
+CCCeeeeeeeeeeeeeeeCCNNNNNNNN
+CCCCeeeeeeeeeeeeeeCCNNNNNNNN
+MCCCCeeeeeeeeeeeCCCCCNNNNNNN
+MCCCCeeeeeCCCCCCC####YNNNNNN
+MCCCCCeeeCCC#########YYNNNNN
+MCCCCCCeeCC##########YYYYYYY
+MCCCCCCCCCC##########YYYYYYY
+MCCCCCCCC############YYYYYYY
+CCCCCCC##############YYYYYYY
+CCCCCCC##############YYYYWWW
+CCCCCCC##############YYYYWWW
+CCCCCCC##############YYYYWWW
+CCCCCCC##############YYYYWWW
+CCCCCCC##############YYYYYWW
+CCCCCCC##############YYYYYYW
+CCCCCCC##############YYYYYYY
+CCCCCC###############YYYYYYY
+CCCCC################YYYYYYY
+CCCCC################YYYYYYY
+CCCCC########X#######YYYYYYY
+CCCC#################YYYYYYY
+CCC###################YYYYYY
+CCC###################YYYYYY
+CCC###################YYYYYY
+fff####################YYYYY
+ffff###################YYYYY
+ffff####################YYYY
+ffff#####################CYY
+fffff####################CCC
+fffff##################CCCCC
+fffff###############llllCCCC
+ffffCC#############llllllCCC
+fffCCCC##########llllllllCCC
+fffCCCCC########lllllllllCCC
+ffCCCCCCCCCC#llllllllllllCCC
+fCCCCCCCCCCCCllllllllllllCCC
+CCCCCCCCCCCCCllllllllllllCCh
+CCCCCCCCCCCCCllllllllllllCCh
+('X' = best spot)
+
+== Zalashji's Den (area 986, 32 chunks) ==
+best spot: map 68.6, 32.1  world (-7350.0, -4950.0)  centroid map 68.4, 32.2
+YYYYYYYYYYYm
+YYYYYYYYYYYm
+YYYYYYYYYYYm
+YYY######YYm
+YYY######YYm
+YYY###X##YYm
+YYY######YYY
+YYYY#####YYY
+YYYYY###YYYY
+YYYYYYYYYYYY
+YYYYYYYYYYYY
+YYYYYYYYYYYY
+('X' = best spot)
+
+== Zul'Farrak (area 978, 469 chunks) ==
+best spot: map 36.2, 10.3  world (-6350.0, -2716.67)  centroid map 36.4, 10.2
+AAACCCCCCCCCCCCCCCCCCCCCCCCCCCC
+EECCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+EECCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+EEC##############CCCCCCCCCCCCCC
+EEC################CCCCCCCCCCCC
+EEC#####################CCCCCCC
+EEC#######################CCCCC
+EEE#########################CCC
+EEEC########################CCC
+EEEC########################CCC
+EEECC#######################CCC
+EEECC#######################CCC
+EEECC#######################CCC
+EEECC#######################CCC
+EEECC###########X###########CCC
+EEECC#######################CCC
+EEEEEE######################CCC
+EEEEEEC#####################CCC
+EEEEEECC####################CCC
+EEEEEEEECC##################CCC
+EEEEEEEEECC################CCCC
+EEEEEEEEECCCC##############CCCC
+EEEEEEEEEEECC##############CCCC
+EEEEEEEEEEECCC############CCCCC
+EEEEEEEEEEECCCCC##########CCCCC
+EEEjjjjjjjECCCCCCC########CCCCC
+EEEjjjjjjjjPPPPPPPC#######CCCCC
+EEEjjjjjjjjPPPPPPPP#######CPPPP
+EEEjjjjjjjjjPPPPPPP#######PPPPP
+EEEjjjjjjjjjPPPPPPPP#####PPPPPP
+EEEEjjjjjjjjPPPPPPPPP###PPPPPPP
+EEEEjjjjjjjjPPPPPPPPPPPPPPPPPPP
+EEEEjjjjjjjjPPPPPPPPPPPPPPPPPPP
+EEEEEjjjjjjjPPPPPPPPPPPPPPPPPPP
+('X' = best spot)

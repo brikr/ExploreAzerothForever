@@ -1,0 +1,491 @@
+Dustwallow Marsh (Kalimdor), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A      15  Dustwallow Marsh
+  B      17  The Barrens
+  C     215  Mulgore
+  D     220  Red Cloud Mesa
+  E     222  Bloodhoof Village
+  F     223  Stonebull Lake
+  G     224  Ravaged Caravan
+  H     357  Feralas
+  I     358  Brambleblade Ravine
+  J     359  Bael Modan
+  K     360  The Venture Co. Mine
+  L     368  Echo Isles
+  M     378  Camp Taurajo
+  N     385  Northwatch Hold
+  O     390  Field of Giants
+  P     391  The Merchant Coast
+  Q     396  Winterhoof Water Well
+  R     400  Thousand Needles
+  S     403  Shady Rest Inn
+  T     439  The Shimmering Flats
+  U     458  Gold Road
+  V     474  Galak Camp
+  W     480  Camp E'thok
+  X     481  Splithoof Crag
+  Y     482  Highperch
+  Z     483  The Screeching Canyon
+  a     484  Freewind Post
+  b     485  The Great Lift
+  c     489  Thalanaar
+  d     496  Brackenwall Village
+  e     497  Swamplight Manor
+  f     498  Bloodfen Burrow
+  g     499  Darkmist Cavern
+  h     501  Beezil's Wreck
+  i     502  Witch Hill
+  j     503  Sentry Point
+  k     504  North Point Tower
+  l     506  Lost Point
+  m     507  Bluefen
+  n     508  Stonemaul Ruins
+  o     509  The Den of Flame
+  p     510  The Dragonmurk
+  q     511  Wyrmbog
+  r     513  Theramore Isle
+  s     516  Dustwallow Bay
+  t     517  Tidefury Cove
+  u     518  Dreadmurk Shore
+  v     637  Kodo Rock
+  w     720  Fray Island
+  x     820  The Golden Plains
+  y     821  The Rolling Plains
+  z    1137  Lower Wilds
+  0    1156  Southern Barrens
+  1    1157  Southern Gold Road
+  2    1316  Razorfen Downs
+  3    1697  Raptor Grounds
+  4    1698  Bramblescar
+  5    1700  Agama'gor
+  6    1701  Blackthorn Ridge
+  7    1717  Razorfen Kraul
+  8    1718  The Great Lift
+  9    2079  Alcaz Island
+  @    2097  Darkcloud Pinnacle
+  $    2237  Whitereach Post
+  %    2240  Mirage Raceway
+  &    2302  The Quagmire
+  *    2303  Windbreak Canyon
+  +    2317  South Seas
+  =    2318  The Great Sea
+  ?    2319  The Great Sea
+  !    2320  The Great Sea
+  <    3037  Ironstone Camp
+  >    3038  Weazel's Crater
+  ~   16985  The Shaper's Terrace
+  ^   16986  Pillar of Assimilation
+  ?   17052  Scalding Ridge
+
+== Whole zone (UiMap tile range) ==
+xxxxxxxxxxxxCCCCCCC5555555555555555555555555BBBBBBBBBBBBBBBUUBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPPPPPPPwwwwwwwwwwPPP???????????LLLLLLLLLLLLLLLLLLLLLLLLLL!!!!!!!!!!!!!!!!
+xxxxxxxxxxxxCCCCCCC55555555555555555555555555BBBBB000000BBBUUBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPPPPPPPwwwwwwwwwwwPP?????????????LLLLLLLLLLLLLLLLLLLLLLLLLL!!!!!!!!!!!!!!!
+xxxxxxxxxxxxCCCCCCC555555555555555555555555555BBB00000000BB1100BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPPPPPPPPwwwwwwwwwwPPP???????????????LLLLLLLLLLLLLLLLLL!LLLLL!!!!!!!!!!!!!!!
+xxxxxxxxxxxCCCCCCCC5555555555555555555555555555B0000000000001000BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBPPPPPPPPPPPPPPPwwwwwwwwwwPPP????????????????LLLLLLLLLLLLLLLLL!LLLLL!!!!!!!!!!!!!!!
+xxxxxxxxxxCCCCCCCCCC5555555555555555555555555555000000000000100000BBB00000BBBBBBBBBBBBBBBBBBBBPPPPPPPPPPPPPPPwwwwwwwwwwPPP??????????????????LLLLLLLLLLLLLL!!!LLLL!!!!!!!!!!!!!!!
+CCxxxxxCCCCCCCCCCCCCCCC5555555555555555555555555500000000001100000000000000BBBBNNNBBBBBBBBBBBPPPPPPPPPPPPPPPPPwwwwwwwwwPPP???????????????????????LLLLLLLL!!!!!LLL!!!!!!!!!!!!!!!
+CCCCGGGCCCCCCCCCCCCCCCCC555555555555555555555555550000000011444444400000000000NNNNNNNNBBBBBBBPPPPPPPPPPPPPPPPPPwwwwPPPPPPP????????????????????????LLLLLLL!!!!!!!!!!!!!!!!!!!!!!!
+CCCGGGGGCCCCCKKKKKKCCCCC555555555555555555555555555000000111444444440000000000NNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPP??????????????????????????LLLLLL!!!!!!!!!!!!!!!!!!!!!!!
+CCCGGGGGGCCCCKKKKKKCCCCCC555555555555555555555555550000111444444444440000000033NNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPP????????????????????????????LLLL!!!!!!!!!!!!!!!!!!!!!!!
+CCFGGGGGGCCCCKKKKKKCCCCCCC5555555555555555555555555000111444444444444400000003333NNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPP?????????????????????????????LL!!!!!!!!!!!!!!!!!!!!!!!!
+FFFFGGGGGCCCCKKKKKKCCCCCCCC5555555555555555555555550011044444444444444400000033333NNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPP???????????????????????????????????????????????????????
+FFFFFFFGGCCCCKKKKKKCCCCCCCCC05555555555555555555555011104444444444444440000003333333NNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPP????????????????????????????????????????????????????????
+FFFFFFFFCCCCCCKKKKKCCCCCCCCC00555555555555555555555111004444444444444440000033333333NNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPP????????????????????????????????????????????????????????
+FFFFFFFFCCCCCCCKKKCCCCCCCCCC00055555555555555555555100004444444444444440000033333333NNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPP?????????????????????????????????????????????????????????
+FFFFFFFFFCCCCCCCKKVVVCCCCCCC00005555555555555555551100004444444444444444000033333333NNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPP??????????????????????????????????????????????????????????
+FFFFFFFFFCCCCCCCVVVVVVCCCCCC00000555555555555555551000004444444444444444400033333333NNNNNNNNNNNNNNNNNNPPPPPPPPPuuuuuuu??????????????????????????????????????????????????????????
+FFFFFFFFCCCCCCCCVVVVVVVCCCCCC0000055555555555550011000004444444444444444440003333333NNNNNNNNNNNNNNNNNNPPPPPPPPPuuuuuuuu=========================================================
+FFFFFFFFCCCCCCCCVVVVVVVVVVVCC000000555555555500001000000444444444444444444400033333NNNNNNNNNNNNNNNNNNNPPPPPPuuuuuuuuuuuu========================================================
+FFFFFFFCCCCCCCCCCVVVVVVVVVVVC000000055555555000001000000444444444444444444400000BBNNNNNNNNNNNNNNNNNNNNPPPPuuuuuuuuuuuuuu========================================================
+CCCCCCCCCCCCCCCCCCVVVVVVVVVVC00000000555MMMMM00001000000044444444444444444400000BBBNNNNNNNNNNNNNNNNNNNPPuuuuuuuuuuuuuuuuu=========99999999999===================================
+CCCCCCCCCCCCCCCCCCCVVVVVVVVVCC000000000MMMMMMMM0010000000044444444444444444000m0BBBBNNNNNNNNNNNNNNNNNNPuuuuuuuuuuuuuuuuuu=======999999999999999=================================
+ECCCCCCCCCCCCCCCCCCCVVVVVVVCCC00000000MMMMMMMMM0010000000004444444444444444mmmmmmmBBBBBBBBBBBBANNNNNNuuuuuuuuuuuuuuuuuuuuu=====99999999999999999================================
+ECCCCCCCCCCCCCCCCCCCCVVVVVCCCC00000000MMMMMMMMM011000000000044444444444444mmmmmmmmmBBBBBBBBBAAANNNNNNuuuuuuuuuuuuuuuuuuuuu====999999999999999999================================
+CCCCCCCCCCCCCCCCCCCCCCCCCCCVVy00000000MMMMMMMMM010000000000000444444444mmmmmmmmmmmmmBBBBBBBBAAAANNNuuuuuuuuuuuuuuuuuuuuuuu===99999999999999999999===============================
+CCCCCCCCCCCCCCCCCCCCCCCCCyVVVy00000000MMMMMMMMM0100000000000000444444mmmmmmmmmmmmmmmmBBBBBBBAAAAuuuuuuuuuuuuuuuuuuuuuuuuuu===9999999999999999999999=============================
+CCCCQQQCCCCCCyyyCCCCCyyyyyVVVy000000000MMMMMMMM010000000000000004444mmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuuu===99999999999999999999999============================
+CCCQQQQQCCCCCyyyyyyyyyyyyyVVVy000000000MMMMMMMM010000000000000000000mmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuuuu=999999999999999999999999============================
+CCQQQQQQQCCCyyyyyyyyyyyyyyVVVy0000000000000000001100000000000000000mmmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuuuu=9999999999999999999999999===========================
+CCQQQQQQQCCCyyyyyyyyyyyyyyyyyy0000000000000000000100000000000000000mmmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuuuuu9999999999999999999999999===========================
+CCQQQQQQQCCCyyyyyyyyyyyyyyyyyy00000000000000000001000000000000000000mmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuu999999999999999999999999999999=========================
+CCCQQQQQCCCCyyyyyyyyyyyyyyyyyy0000000000000000000100000000000000000ggmmmmmmmmmmmmmmmmAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuuu999999999999999999999999999999=========================
+CCCCQQQCCCCCyyyyyyyyyyyyyyyyyy000000000000000000010000000000000000ggggmmmmmmmmmmmmmmAAAAAAAAAAAAAuuuuuuuuuuuuuuuuuuuuuuuu999999999999999999999999999999=========================
+CCCCCCCCCCCCyyyyyyyyyyyyyyyyyy0000000000000000000100000000000000gggggggmmmmmmmmmmmmAAAAAAAAAAAAAiiiuuuuuuuuuuuuuuuuuuuuuu999999999999999999999999999999=========================
+CCCCCCCCCCCCyyyyyyyyyyyyyyyyyy000000000000000000010000000000000AggggggggmmmmmmmmmmAAAAAAAAAAAAAAiiiiiiiiiiiuuuuuuuuuuuuuu999999999999999999999999999999=========================
+DDDCCCCCCCCCyyyyyyyyyyyyyyyyyy000000000000000000010000000000000AggggggggmmmmmmmmmAAAAAAAAAAAAAAAiiiiiiiiiiiiuuuuuuuuuuuuu999999999999999999999999999999=========================
+DDDCCCCCCCCCyyyyyyyyyyyyyyyyyy000000000000000000010000000000000AggggggggAmmmmmmmAAAAAAAAAAAAAAAAiiiiiiiiiiiiuuuuuuuuuuuuu99999999999999999999999999999==========================
+DDDDCCCCCCCCCIIIIyyyyyCCIIyyyy000000000000000001110000000000000AggggggggAAAmmmAAAAAAAAAAAAAAAAAiiiiiiiiiiiiiiuuuuuuuuuuuuu9999999999999999999999999999==========================
+DDDDDDDDDDCCIIIIIIIIIIIIIIICCC000000000000000001000000000000000AggggggggAAAAAAAAAAAAAkkkAAAAAAiiiiiiiiiiiiiiiuuuuuuuuuuuuu999999999999999999999=================================
+DDDDDDDDDDCIIIIIIIIIIIIIIIIIC0000000000000000011000000000000000AggggggggAAAAAAAAAAAAAkkkAAAAAiiiiiiiiiiiiiiiiuuuuuuuuuuuuuu999999999999999999===================================
+DDDDDDDDDDDIIIIIIIIIIIIIIIIIC0000000000000000111000000000000000AgggggggAAAAAAAAAAAAAAkkkAAAAAiiiiiiieeeiiiiiiuuuuuuuuuuuuuuuu999999999999999====================================
+DDDDDDDDDDDIIIIIIIIIIIIIIIIIC0OOOOOOOOOO000001000000000000000000ggggggAAAAAAAAAAAAAAAAAAAAAAAiiiiiiieeeiiiiiiuuuuuuuuuuuuuuuuu99999999999999====================================
+DDDDvvvDDDDIIIIIIIIIIIIIIIIICOOOOOOOOOOOO0000100000000OOO0000000AAddddddAAAAAAAAAAAAAAAAAAAAiiiiiiiieeiiiiiiuuuuuuuuuuuuuuuuu===99999999999=====================================
+DDDDvvvDDDDIIIIIIIIIIIIIIIIICOOOOOOOOOOOOO0001000000OOOOO00000AAAAdddddddAAAAAAAAAAAAsssAAAiiiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuuu===9999999999======================================
+DDDDvvvDDDDIIIIIIIIIIIIIIIII0OOOOOOOOOOOOOOOO1OOOOOOOOOOOO000AAAAAddddddddAAAAAAAAAAssssssiiiiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuuu======99999========================================
+DDDDDDDDDDDDIIIIIIIIIIIIIII00OOOOOOOOOOOOOOOO1OOOOOOOOOOOO000AAAddddddddddAAAAAAAAAssssssssiiiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuuu===================================================
+DDDDDDDDDDDDIIIIIIIIIIIIIII00OOOOOOOOOOOOOOOO1OOOOOOOOOOOO000AAAAAddddddddAAAAAAAAAsssssssssiiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuuu===================================================
+DDDDDDDDDDDDDIIIIIIIIIIIIII00OOOOOOOOOOOOOOOO1OOOOOOOOOOOO000AAAAAddddddddAAAAAAAAsssssssssssiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuuu===================================================
+DDDDDDDDDDDDDDIIIIIIIIIIIII00OOOOOOOOOOOOOOOO1OOOOOOOOOOOO000AAAAAAddddddAAAAAAAAAsssssssssssiiiiiiiiiiiiiiiiuuuuuuuuuuuuuuuu===================================================
+DDDDDDDDDDDDDDDIIIIIIIIIII000OOOOOOOOOOOOOOOO1OOOOOOOOOOO00000AAAAAAddddAAAAAAAAAAAsssssssssssiiiiiiiiiiiiiiAuuuuuuuuuuuuuuuu===================================================
+DDDDDDDDDDDDDDDDDDDIICCCCC000OOOOOOOOOOOOOOOO1OOOOOOOOOO0000000AAAAAAAAAAAAAAAAAAAAssssssssssssiiiiiiiiiiiiiAAuuuuuuuuuuuuuu====================================================
+DDDDDDDDDDDDDDDDDDDDCCCCC00000OOOOOOOOOOOOOOO1OOOOOOOOO00000000AAAAAAAAAAAAAAAAAAAAAsssssssssssssiiiiiiiiiiAAAAuuuuuuuuuuuu=====================================================
+DDDDDDDDDDDDDDDDDDDDCCC00000000OOOOOOOOOOOOOO1OOOOOOOOO00000000AAAAAAAAAAAAAAAAAAAAAAssssssssssssssiiiiiiiAAAAAuuuuuuuuuu=======================================================
+DDDDDDDDDDDDDDDDDDDDCC0000000000OOOOOOOOOOOOO1OOOOOOOOO000000AAAAAAAAAAAAAAAAAAAAAAAAsssssssssssssssiiiiiAAAAAAuuuuuuuuu========================================================
+DDDDDDDDDDDDDDDDDDCCC000000000000OOOOOOOOOOOO1OOOOOOOOO000000AAAAAAAAAAAAAAAAAAAAAAAAssssssssssssssssiiiAAAAAAAAuuuuuuu=========================================================
+DDDDDDDDDDDDDDDDDDC00000000000000000000000000100000000000000AAAAAAAAAAAAAAAAAAAAAAAAAAssssssssssssssssssAAAAAAAAAuuuuuu=========================================================
+DDDDDDDDDDDDDDDDDCC00000000000000000000000000100000000000000AAAAAAAAAAAAAAAAAAAAAA&&&&ssssssssssssssssssssjjjAAAAAuuu===========================================================
+DDDDDDDDDDDDDDDDCC000000000000000000000000000100000000000000AAAAAAAAAAAAAAAAAAAAA&&&&&&ssssssssssssssssssjjjjAAAAAuu============================================================
+DDDDDDDDDDDDDDDCC0000000000000666600000000000100000000000000AAAAAAAAAAAAAAAAAAA&&&&&&&&sssssssssssssssssssjjjAAAAAuu============================================================
+DDDDDDDDDDDDDDCCC000000000066666666000000000010000000000000AAAAAAAAAAAAAAAAAAA&&&&&&&&&&ssssssssssssssssssssssAAAAuurrrrr=======================================================
+DDDDDDDDDDDDDCCC0000000000666666666666660000110000000000000AAAAAAAAAAAAAAAAAA&&&&&&&&&&&&ssssssssssssssssssssssAAArrrrrrrr======================================================
+CCCCCCCCCCCCCCC.0000000006666666666666666000100000000000000AAAAAAAAAAAAAAAA&&&&&&&&&&&&&&&&ssssssssssssssssssssssrrrrrrrrrr==rrrr===============================================
+................000000006666666666666666660010000000000000AAAAAAAAAAAAAAA&&&&&&&&&&&&&&&&&&&ssssssssssssssssssssrrrrrrrrrrrrrrrrr===============================================
+................000000006666666666666666666010000000000000AAAAAAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&sssssssssssssssssrrrrrrrrrrrrrrrrrr===============================================
+................0000000066666666666666666666110000000000000SSAAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&&&ssssssssssssssssrrrrrrrrrrrrrrrrrr===============================================
+................0000000066666666666666666666110000000000000SSAAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&&hhhssssssssssssssrrrrrrrrrrrrrrrrrr===============================================
+................000000006666666666666666666661000000000000000AAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&&hhhhsssssssssssssrrrrrrrrrrrrrrrrrr===============================================
+................000000006666666666666666666661000000000000000AAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&&hhhhhssssssssssssrrrrrrrrrrrrrrrrrr===============================================
+................000000006666666666666666666661000000000000000AAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&&hhhhhhhsssssssssssssrrrrrrrrrrrrrrrrr==============================================
+................000000006666666666666666666661000000000000000AAAAAAAlll&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhsssssssssssssrrrrrrrrrrrrrrrr==============================================
+................000000000666666666666666666661000000000000000AAAAAAAlll&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhsssssssssss=rrrrrrrrrrrrrrrr==============================================
+................00000000066666666666666666666100000000000000AAAAAAAAlll&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhhsssssssss====rrrrrrrrrrrrr===============================================
+zzzzzzz.........0000000000666666666666666666610000JJJJJJJ0000AAAAAAAAA&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhhssssssss======rrrrrrrrrrr================================================
+zzzzzzzz........0000000000066666666666666666610JJJJJJJJJJJJ000AAAAAAAA&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhhhsssss========rrrrrrrrrrr================================================
+zzzzzzzzzzRRR...000000000000666666666666666661JJJJJJJJJJJJJJ00AAAAAAAA&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhhhttt==========rrrrrrrrrr=================================================
+zzzzzzzzzzRRRR..000000000000000000666666666611JJJJJJJJJJJJJJ00AAAAAAAA&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhhhttttt==========rrrrrrrrr==================================================
+zzzzzzzzzzRRRRRR000000000000000000066666666111JJJJJJJJJJJJJJ00AAAAAAAA&&&&&&&&&&&&&&&&&&&&&&hhhhhhhhttttttt===========rrrrrrr===================================================
+zzzzzzzzzzRRRRRR00000000000000000000006666111JJJJJJJJJJJJJJJ00ppppppAA&&poooo&&&&&&&ppppp&&&&hhhhhhttttttttt===========rrrrr====================================================
+zzzzzzzzzRRRRRRRR000000000000000000000666111JJJJJJJJJJJJJJJ00pppppppppppooooooppppppppppppp&&hhhhhtttttttttt====================================================================
+zzzzzzzzRRRRRRRRR0000000000000000000006611JJJJJJJJJJJJJJJJ00ppppppppppppooooooopppppppppppppphhhhttttttttttt====================================================================
+zzzzzzzzRRRRRRRRR000000000000000000000661JJJJJJJJJJJJJJJJ000ppfffffpppppooooooopppnnnppppppppppttttttttttttt====================================================================
+zzzzzzzRRRRRRRRRR000000000000000000000661222222222JJJJJJJpppppffffffppppoooooooppnnnnnpppppppppttttttttttttt===========AAAAAAA==================================================
+zzzzzzzRRRRRRRRRRR0000000000000000000066122222222222JJJJJpppppfffffffpppooooooopnnnnnnpppppppppptttttttttttt===========AAAAAAA==================================================
+zzzzzzzRRRRRRRRRRRR000000000000000000066122222222222JJJJJpppppfffffffpppoooooonnnnnnnnppppppppppttttttttttttt=======AAAAAAAA====================================================
+zzzzzzzzRRRRRRRRRRRR0000000000000000006612222222222222ppppppppfffffffppppoooopnnnnnnnnpppppppppppppqqqqqttttt======AAAAAAAAA====================================================
+zzzzzzzzRRRRRRRRRWWRR0000000000007777766122222222222222pppppppfffffffpppppppppnnnnnnnpppppppppppppqqqqqqqtttt===AAAAAAAAAAA=====================================================
+zzzzzzccRRRRRRRRWWWWRR0000000007777777771222222222222222222pppppppppppppppppppppppppppppppppppppqqqqqqqqqqttttt=AAAAAAAAAAAA====================================================
+zzzzzzccRRRRRRRRWWWWWWRR000000007777777112222222222222222222pppppppppppppppppppppppppppppppppppqqqqqqqqqqqttttttAAAAAAAAAAAAA===================================================
+zzzzzzccRRRRRRRRWWWWWWWRR000000007777781888222222222222222222ppppppppppppppppppppppppppppppppppqqqqqqqqqqqttttttAAAAAAAAAAAAA===================================================
+zzzzzzccRRRRRRRRRWWWWWWWRRRRR000000008818882222222222222222222ppppppppppppppppppppppppppppppppqqqqqqqqqqqqqAAAAAAAAAAAA??AAAA===================================================
+zzzzzzccRRRRRRRRRRWWWWWWWRRRRRRRRRRRR88b8882222222222222222222ppppppppppppppppppppppppppppppqqqqqqqqqqqqqqqAAAAAAAAAAAA???AAAA==================================================
+zzzzzzzRRRRRRRRRRRWWWWWWWRRRRRRRRRRRRb8b88802222222222222222222pppppppppppppppppppppppppppqqqqqqqqqqqqqqqqqAAAAAAAAA???????AAAA=================================================
+zHHHHHHRRRRRRRRRRRWWWWWWWRRRRRRRRRRRRbbbbbRR02222222222222222222ppppppppppppppppppppppppqqqqqqqqqqqqqqqqqqqAAAAAAAA???????????A=================================================
+zHHHHHHRRRRRRRRRRRRWWWWWWRRRRRRRRRRRRbbbb@@@R02222222222222222222ppppppppppppppppppppppqqqqqqqqqqqqqqqqqqqqAAAAAAAA????????????=================================================
+z.....RRRRRRRRRRRRRRWWWWWRRRRRRRRRRRRbbbb@@@@@@@@@2222222222222222ppppppppppppppppppppqqqqqqqqqqqqqqqqqqqqqAAAAAAAA?????????????================================================
+z.....RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@@@22222222222222222222pppppqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAA??????????????================================================
+......RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@@@2222222222222222222222pppqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAA??????????????================================================
+......RRRRYYRRRRRRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@@@22222222222222222222222ppqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAA?????????????=================================                
+......RRRYYYYRRRRRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@@@R2222222222222222222222ppqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAA?????????????=================================                
+......RRYYYYYYRRRRRRRRR$$$RRRRRRRRRRR@@@@@@@@@@@@XXR2222222222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAA????????????==================================                
+......RRYYYYYYYYRRRRRRR$$$$RRRRRRRRRR@@@@@@@@@@@XXXXRR22222222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAAA???????????===================================                
+......RYYYYYYYYYRRRRRRR$$$$RRRRRRRRRR@@@@@@@@@@@XXXXXRR2222222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAAAA???????????===================================                
+......RYYYYYYYYYRRRRRRR$$$$RRRRRRRRRR@@@@@@@@@@@@XXXXXRR2222222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAAAA??????????====================================                
+......RYYYYYYYYYRRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@@XXXXXXXR222222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAAAAAA??????????====================================                
+......RYYYYYYYYYYRRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@XXXXXXXXXRR2222222222222222pqqqqqqqqqqqqqqqqqqqqqqqqqqAAAAAAAAAAAA??????????====================================                
+......RRYYYYYYYYYYRRRRRRRRRRRRRRRRRRR@@@@@@@@@@@XXXXXXXXXXRRRRR222222222222AqqqAAAAAAAAAqqAAqqqqqqqqAAAAAAAAAAAA????????????====================================                
+.......RYYYYYYYYYYYYRRRRRRRRRRRRRRRRR@@@@@@@@@@@XXXXXXXXXRRRRRRRR2222222222AAAqqqqqqAAAqqqqqqqqqqqqAAAAAAAAAAAAA?????????????===================================                
+........YYYYYYYYYYYYYYRRRRRRRRRRRRRRR@@@@@@@@@@@@@XXXXXXXRRRRRRRRRRRRRRRRRRRRRRRAAAqqqqqqqqqqqqqqqAAAAAAAAAA??????????????????==================================                
+........RYYYYYYYYYYYYYRRRRRRRRRRRRRRRR@@@@@@@@@@@@XXXXXXXRRRRRRRRR*****RRRRRRRRRAAAAAAAAAAAAAAAAAAAAAAAAAAAAA??????????????????=================================                
+.........RYYYRRRYYYYYYRRRRRRRRRRRRRRRRRRRRRRR@@@@@RRRRRRRRRRRRRRRR******RRRRRRRRAAAAAAAAAAAAAAAAAAAAAAAAAAAAA??????????????????=================================                
+..........RRRRRRRRYYYYRRRRRRRRZZZZZRRRRRRRRRRR@@@@RRRRRRRRRRRRRRR************RRRRRRRAAAAAAAAAAAAAAAAAAAAAAA????????????????????=================================                
+............RRRRRRRRRRRRRRRRRZZZZZZZZZZZZRRRRRRRRRRRRRRRRRRRRRRRR************RRRRRRRRAAAAAAAAAAAAAAAAAAAAAA???????????????????==================================                
+................RRRRRRRRRRRRZZZZZZZZZZZZZRRRRRRRRRRRRRRaaaaRRRRRRR***********RRRRRRRRRAAAAAAAAAAAAAAAAAAAAA???????????????????==================================                
+................RRRRRRRRRRRZZZZZZZZZZZZZZRRRRRRRRRRRRRRaaaaaRRRRRR***********RRRRRRRRRRAAAAAAAAAAAAAAAAAAAA???????????????????==================================                
+..............~~~RRRRRRRRRRRZZZZZZZZZZZZZRRRRRRRRRRRaaaaaaaaaRRRRR***********RRRRRRRRRRRAAAATTTTTTTTTTTTTTT???????????????????++++++++++++++++++++++++++++++++++                
+..........~~~~~~~~RRRRRRRRRRRZZZZZZZZZZZZZRRRRRRRRRRaaaaaaaaaRRRRRR*********RRRRRRRRRRRRRAATTTTTTTTTTTTTTTT??????????????????+++++++++++++++++++++++++++++++++++                
+.......~~~~~~~~~~~~RRRRRRRRRRRRZZZZZZZZZZZRRRRRRRRRRaaaaaaaaaRRRRRRR********RRRRRRRRRRRRRAATTTTTTTTTTTTTTTTT???????????????+++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~RRRRRRRRRRRZZZZZZZZZZZRRRRRRRRRRaaaaaaaaaRRRRRRRR******RRRRRRRRRRRRRRTTTTTTTTTTTTTTTTTTTT??????????????+++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~RRRRRRRRRRRRZZZZZZZZZRRRRRRRRRRaaaaaaaaaRRRRRRRRR**RRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTTTTTTTTT????????????+++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RZZZZZRRRRRRRRRRRaaaaaaaRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTTTTTTTTTT??????????T+++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RRRZZRRRRRRRRRRRRRaaaaaaRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTTTTT%%%%%%%%%%TTTTTTTTTTTTT+++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RRRRRRRRRRRRRRRRRaaaaaRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTTTT%%%%%%%%%%%%TTTTTTTTTTTT+++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RRRRRRRRRRRRRRRRRaaaaaRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTTTT%%%%%%%%%%%%%%TTTTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTTT%%%%%%%%%%%%%%%%TTTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTT%%%%%>>>>%%%%%%%%%TTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~~^^~~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTT%%%%>>>>>>%%%%%%%%TTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+.....~~~~~~~~~~~~~~~~~~~~~~~~~^^^^~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRTTTTTT%%%%>>>>>>%%%%%%%%TTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+...~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR<<<TTTTTT%%%%>>>>>>%%%%%%%%TTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^~~~~~~~RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR<<<TTTTTT%%%%>>>>>>%%%%%%%%TTTTTTTT++++++++++++++++++++++++++++++++++++++++                
+
+== Alcaz Island (area 2079, 531 chunks) ==
+best spot: map 77.6, 17.6  world (-2650.0, -5050.0)  centroid map 77.5, 17.2
+u===================================
+uu==================================
+uu==================================
+uuu=========###########=============
+uuu=======###############===========
+uuuu=====#################==========
+uuuu====##################==========
+uuuu===####################=========
+uuuu===######################=======
+uuuu===#######################======
+uuuuu=########################======
+uuuuu=#########################=====
+uuuuuu#########################=====
+uuu##############################===
+uuu##############################===
+uuu##############X###############===
+uuu##############################===
+uuu##############################===
+uuu##############################===
+uuu#############################====
+uuuu############################====
+uuuu#####################===========
+uuuuu##################=============
+uuuuuuu###############==============
+uuuuuuuu##############==============
+uuuuuuu===###########===============
+uuuuuuu===##########================
+uuuuuuu======#####==================
+uuuuuuu=============================
+uuuuuuu=============================
+uuuuuuu=============================
+('X' = best spot)
+
+== Bluefen (area 507, 204 chunks) ==
+best spot: map 40.2, 14.8  world (-2550.0, -3083.33)  centroid map 40.4, 14.6
+4444444444400033333NNNNN
+4444444444400000BBNNNNNN
+4444444444400000BBBNNNNN
+44444444444000#0BBBBNNNN
+44444444444#######BBBBBB
+4444444444#########BBBBB
+4444444#############BBBB
+44444################BBB
+4444#################AAA
+0000#################AAA
+000##################AAA
+000#########X########AAA
+0000#################AAA
+000gg################AAA
+00gggg##############AAAA
+ggggggg############AAAAA
+gggggggg##########AAAAAA
+gggggggg#########AAAAAAA
+ggggggggA#######AAAAAAAA
+ggggggggAAA###AAAAAAAAAA
+ggggggggAAAAAAAAAAAAAkkk
+ggggggggAAAAAAAAAAAAAkkk
+gggggggAAAAAAAAAAAAAAkkk
+('X' = best spot)
+
+== Brackenwall Village (area 496, 57 chunks) ==
+best spot: map 35.7, 30.0  world (-3083.33, -2850.0)  centroid map 35.8, 30.3
+00AggggggggAAAAA
+00AgggggggAAAAAA
+000ggggggAAAAAAA
+000AA######AAAAA
+0AAAA#######AAAA
+AAAAA########AAA
+AAA#####X####AAA
+AAAAA########AAA
+AAAAA########AAA
+AAAAAA######AAAA
+0AAAAAA####AAAAA
+00AAAAAAAAAAAAAA
+00AAAAAAAAAAAAAA
+00AAAAAAAAAAAAAA
+('X' = best spot)
+
+== Dreadmurk Shore (area 518, 685 chunks) ==
+best spot: map 63.6, 19.5  world (-2716.67, -4316.67)  centroid map 63.4, 19.8
+NNNNNNNPPPPPPPPPPPPPPPPPPPP?????????
+NNNNNNNPPPPPPPPPPPPPPPPPPP??????????
+NNNNNNNNPPPPPPPPPPPPPPPPP???????????
+NNNNNNNNNPPPPPPPPP#######???????????
+NNNNNNNNNPPPPPPPPP########==========
+NNNNNNNNNPPPPPP############=========
+NNNNNNNNNPPPP##############=========
+NNNNNNNNNPP#################========
+NNNNNNNNNP##################=======9
+BANNNNNN#####################=====99
+AANNNNNN#####################====999
+AAANNN#######################===9999
+AAA##########################===9999
+AAA##########################===9999
+AAA###########################=99999
+AAA###########################=99999
+AAA############################99999
+AAA#########################99999999
+AAA#########################99999999
+AAAA########################99999999
+AAAiii######################99999999
+AAAiiiiiiiiiii######X#######99999999
+AAAiiiiiiiiiiii#############99999999
+AAAiiiiiiiiiiii#############99999999
+AAiiiiiiiiiiiiii#############9999999
+Aiiiiiiiiiiiiiii#############9999999
+iiiiiiiiiiiiiiii##############999999
+iiiiiiieeeiiiiii################9999
+iiiiiiieeeiiiiii#################999
+iiiiiiieeiiiiii#################===9
+iiiiiiiiiiiiiii#################===9
+iiiiiiiiiiiiiii#################====
+iiiiiiiiiiiiiii#################====
+iiiiiiiiiiiiiii#################====
+iiiiiiiiiiiiiii#################====
+iiiiiiiiiiiiiiii################====
+siiiiiiiiiiiiiiA################====
+ssiiiiiiiiiiiiiAA##############=====
+ssssiiiiiiiiiiAAAA############======
+ssssssiiiiiiiAAAAA##########========
+sssssssiiiiiAAAAAA#########=========
+ssssssssiiiAAAAAAAA#######==========
+sssssssssssAAAAAAAAA######==========
+sssssssssssssjjjAAAAA###============
+ssssssssssssjjjjAAAAA##=============
+sssssssssssssjjjAAAAA##=============
+sssssssssssssssssAAAA##rrrrr========
+ssssssssssssssssssAAArrrrrrrr=======
+ssssssssssssssssssssrrrrrrrrrr==rrrr
+sssssssssssssssssssrrrrrrrrrrrrrrrrr
+('X' = best spot)
+
+== The Den of Flame (area 509, 48 chunks) ==
+best spot: map 39.5, 63.3  world (-4250.0, -3050.0)  centroid map 39.4, 63.8
+A&&&&&&&&&&&&
+A&&&&&&&&&&&&
+A&&&&&&&&&&&&
+A&&p####&&&&&
+ppp######pppp
+ppp#######ppp
+ppp###X###ppp
+ppp#######ppn
+ppp#######pnn
+ppp######nnnn
+pppp####pnnnn
+pppppppppnnnn
+ppppppppppppp
+ppppppppppppp
+('X' = best spot)
+
+== The Quagmire (area 2302, 407 chunks) ==
+best spot: map 43.3, 51.9  world (-3850.0, -3250.0)  centroid map 43.6, 51.8
+AAAAAAAAAAAAAAAAAAsssssssssssss
+AAAAAAAAAAAAAAAAAAsssssssssssss
+AAAAAAAAAAAAAAAAAAAssssssssssss
+AAAAAAAAAAAAAAA####ssssssssssss
+AAAAAAAAAAAAAA######sssssssssss
+AAAAAAAAAAAA########sssssssssss
+AAAAAAAAAAA##########ssssssssss
+AAAAAAAAAA############sssssssss
+AAAAAAAA################sssssss
+AAAAAA###################ssssss
+AAAA#######################ssss
+AAA#########################sss
+AAA########################hhhs
+AAA########################hhhh
+AAA########################hhhh
+AAA###########X###########hhhhh
+Alll######################hhhhh
+Alll#####################hhhhhh
+Alll#####################hhhhhh
+AAA######################hhhhhh
+AAA######################hhhhhh
+AAA######################hhhhhh
+AAA######################hhhhhh
+AAA######################hhhhhh
+pAA##poooo#######ppppp####hhhhh
+pppppooooooppppppppppppp##hhhhh
+pppppooooooopppppppppppppphhhht
+pppppooooooopppnnnppppppppppttt
+fppppoooooooppnnnnnpppppppppttt
+('X' = best spot)
+
+== Theramore Isle (area 513, 249 chunks) ==
+best spot: map 68.1, 51.0  world (-3816.67, -4550.0)  centroid map 68.3, 51.3
+jAAAAAuuu================
+jAAAAAuu=================
+jAAAAAuu=================
+ssAAAAuu#####============
+sssAAA########===========
+sssss##########==####====
+ssss#################====
+sss##################====
+sss##################====
+sss##################====
+sss##################====
+sss#########X########====
+sssss#################===
+ssssss################===
+sssss=################===
+ssss====#############====
+sss======###########=====
+s========###########=====
+=========##########======
+=========#########=======
+==========#######========
+===========#####=========
+=========================
+=========================
+=========================
+('X' = best spot)
+
+== Witch Hill (area 502, 274 chunks) ==
+best spot: map 55.4, 28.1  world (-3016.67, -3883.33)  centroid map 55.6, 28.2
+AAAAAAAAAuuuuuuuuuuuuuuuu
+AAAAAAAAAuuuuuuuuuuuuuuuu
+AAAAAAAAAAuuuuuuuuuuuuuuu
+AAAAAAAAA###uuuuuuuuuuuuu
+AAAAAAAAA###########uuuuu
+AAAAAAAAA############uuuu
+AAAAAAAAA############uuuu
+AAAAAAAA##############uuu
+kAAAAAA###############uuu
+kAAAAA################uuu
+kAAAAA#######eee######uuu
+AAAAAA#######eee######uuu
+AAAAA########ee######uuuu
+sAAA#########X#######uuuu
+sss##################uuuu
+ssss#################uuuu
+sssss################uuuu
+ssssss###############uuuu
+ssssss################uuu
+sssssss##############Auuu
+ssssssss#############AAuu
+ssssssssss##########AAAAu
+ssssssssssss#######AAAAAu
+sssssssssssss#####AAAAAAu
+ssssssssssssss###AAAAAAAA
+sssssssssssssssssAAAAAAAA
+sssssssssssssssssssjjjAAA
+ssssssssssssssssssjjjjAAA
+('X' = best spot)
+
+== Wyrmbog (area 511, 492 chunks) ==
+best spot: map 50.3, 79.5  world (-4816.67, -3616.67)  centroid map 50.5, 79.7
+oooooooppnnnnnpppppppppttttttttttttt==
+ooooooopnnnnnnpppppppppptttttttttttt==
+oooooonnnnnnnnppppppppppttttttttttttt=
+poooopnnnnnnnnppppppppppppp#####ttttt=
+ppppppnnnnnnnppppppppppppp#######tttt=
+pppppppppppppppppppppppp##########tttt
+ppppppppppppppppppppppp###########tttt
+ppppppppppppppppppppppp###########tttt
+pppppppppppppppppppppp#############AAA
+pppppppppppppppppppp###############AAA
+pppppppppppppppppp#################AAA
+pppppppppppppppp###################AAA
+ppppppppppppppp####################AAA
+pppppppppppppp#####################AAA
+ppp################################AAA
+ppp################################AAA
+2pp#################X##############AAA
+2pp###############################AAAA
+22p###############################AAAA
+22p##############################AAAAA
+22p#############################AAAAAA
+222p############################AAAAAA
+222p##########################AAAAAAAA
+222p##########################AAAAAAAA
+222A###AAAAAAAAA##AA########AAAAAAAAAA
+222AAA######AAA############AAAAAAAAAAA
+RRRRRRRRAAA###############AAAAAAAAAA??
+RRRRRRRRAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?
+RRRRRRRRAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?
+*****RRRRRRRAAAAAAAAAAAAAAAAAAAAAAA???
+('X' = best spot)

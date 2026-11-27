@@ -1,0 +1,81 @@
+Build 1.60.1.71139  (source: achievement)
+Subzones processed: 597  with chunk regions: 594  needs WMO handling: 3
+
+Needs WMO handling:
+  Eastern Kingdoms / Badlands / Uldaman (area 1517)
+  Eastern Kingdoms / Dun Morogh / Anvilmar (area 77)
+  Eastern Kingdoms / Tirisfal Glades / Undercity (area 1497)
+
+Notes:
+  - 'Explore Azeroth' = achievement 62053; criteria type 8 = 'complete achievement', type 43 = 'explore WorldMapOverlay' (detected from data)
+  - area 294 'Eastern Strand': 115/476 chunks lie outside Hillsbrad Foothills's UiMap bounds (map % outside 0-100)
+  - area 1002 'Three Corners': 8/192 chunks lie outside Redridge Mountains's UiMap bounds (map % outside 0-100)
+  - area 230 'The Greymane Wall': 1/195 chunks lie outside Silverpine Forest's UiMap bounds (map % outside 0-100)
+  - area 300 'Misty Reed Strand': 1/270 chunks lie outside Swamp of Sorrows's UiMap bounds (map % outside 0-100)
+  - area 414 'The Zoram Strand' extends beyond Ashenvale's UiMap tiles; also loaded [(26, 25), (27, 25)]
+  - area 414 'The Zoram Strand': 449/1393 chunks lie outside Ashenvale's UiMap bounds (map % outside 0-100)
+  - area 1230 'Jagged Reef': 134/1701 chunks lie outside Azshara's UiMap bounds (map % outside 0-100)
+  - area 1256 'The Ruined Reaches': 465/1052 chunks lie outside Azshara's UiMap bounds (map % outside 0-100)
+  - area 368 'Echo Isles': 70/995 chunks lie outside Durotar's UiMap bounds (map % outside 0-100)
+  - area 1637 'Orgrimmar': 314/546 chunks lie outside Durotar's UiMap bounds (map % outside 0-100)
+  - area 1108 'The Forgotten Coast' extends beyond Feralas's UiMap tiles; also loaded [(26, 46)]
+  - area 1108 'The Forgotten Coast': 102/2017 chunks lie outside Feralas's UiMap bounds (map % outside 0-100)
+  - area 1121 'Isle of Dread': 126/2677 chunks lie outside Feralas's UiMap bounds (map % outside 0-100)
+  - area 467 'Stonetalon Peak': 20/628 chunks lie outside Stonetalon Mountains's UiMap bounds (map % outside 0-100)
+  - area 987 'Land's End Beach': 147/2030 chunks lie outside Tanaris's UiMap bounds (map % outside 0-100)
+  - area 702 'Rut'theran Village': 4/107 chunks lie outside Teldrassil's UiMap bounds (map % outside 0-100)
+  - Eastern Kingdoms: area 1617 'Valley of Heroes' (72 chunks) is a child of required subzone 1519 'Stormwind City' - its chunks are NOT counted in the parent's region
+  - Eastern Kingdoms: area 17203 'Stormwind Harbor' (477 chunks) is a child of required subzone 1519 'Stormwind City' - its chunks are NOT counted in the parent's region
+  - Eastern Kingdoms: 17 tiles inside zone bounds have no root ADT (ocean/void): [(35, 59), (35, 60), (36, 58), (36, 59), (36, 60), (37, 57), (37, 58), (37, 59), (37, 60), (38, 57), (38, 58), (38, 59), (38, 60), (39, 57), (39, 58), (39, 59), (39, 60)]
+  - Kalimdor: area 1639 'Elder Rise' (44 chunks) is a child of required subzone 1638 'Thunder Bluff' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1640 'Spirit Rise' (48 chunks) is a child of required subzone 1638 'Thunder Bluff' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1641 'Hunter Rise' (32 chunks) is a child of required subzone 1638 'Thunder Bluff' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1658 'Cenarion Enclave' (128 chunks) is a child of required subzone 1657 'Darnassus' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1659 'Craftsmen's Terrace' (96 chunks) is a child of required subzone 1657 'Darnassus' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1660 'Warrior's Terrace' (19 chunks) is a child of required subzone 1657 'Darnassus' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1661 'The Temple Gardens' (137 chunks) is a child of required subzone 1657 'Darnassus' - its chunks are NOT counted in the parent's region
+  - Kalimdor: area 1662 'Tradesmen's Terrace' (106 chunks) is a child of required subzone 1657 'Darnassus' - its chunks are NOT counted in the parent's region
+  - Kalimdor: 79 tiles inside zone bounds have no root ADT (ocean/void): [(21, 36), (21, 37), (21, 38), (21, 39), (21, 40), (21, 41), (21, 42), (21, 43), (21, 44), (21, 45), (22, 36), (22, 37), (22, 38), (22, 39), (22, 40), (22, 41), (22, 42), (22, 43), (22, 44), (22, 45), (23, 36), (24, 9), (24, 10), (24, 11), (24, 31), (24, 32), (34, 9), (34, 10), (34, 11), (43, 41), (43, 42), (43, 43), (43, 50), (43, 51), (44, 41), (44, 43), (44, 44), (44, 45), (44, 46), (44, 47), (44, 48), (44, 49), (44, 50), (44, 51), (45, 16), (45, 17), (45, 18), (45, 19), (45, 31), (45, 32), (45, 33), (45, 34), (45, 35), (45, 36), (45, 37), (45, 38), (45, 39), (45, 40), (45, 41), (45, 43), (45, 44), (45, 45), (45, 46), (45, 47), (45, 48), (45, 49), (45, 50), (45, 51), (46, 31), (46, 32), (46, 33), (46, 34), (46, 35), (46, 36), (46, 37), (46, 38), (46, 39), (46, 40), (46, 41)]
+  - Alterac Mountains: 361 chunks carry the bare zone ID 36 (no subzone credit there)
+  - Arathi Highlands: 2090 chunks carry the bare zone ID 45 (no subzone credit there)
+  - Badlands: 929 chunks carry the bare zone ID 3 (no subzone credit there)
+  - Blasted Lands: 822 chunks carry the bare zone ID 4 (no subzone credit there)
+  - Burning Steppes: 1778 chunks carry the bare zone ID 46 (no subzone credit there)
+  - Deadwind Pass: 483 chunks carry the bare zone ID 41 (no subzone credit there)
+  - Dun Morogh: 3969 chunks carry the bare zone ID 1 (no subzone credit there)
+  - Duskwood: 1035 chunks carry the bare zone ID 10 (no subzone credit there)
+  - Eastern Plaguelands: 4276 chunks carry the bare zone ID 139 (no subzone credit there)
+  - Elwynn Forest: 1762 chunks carry the bare zone ID 12 (no subzone credit there)
+  - Hillsbrad Foothills: 1080 chunks carry the bare zone ID 267 (no subzone credit there)
+  - The Hinterlands: 1895 chunks carry the bare zone ID 47 (no subzone credit there)
+  - Loch Modan: 1371 chunks carry the bare zone ID 38 (no subzone credit there)
+  - Redridge Mountains: 812 chunks carry the bare zone ID 44 (no subzone credit there)
+  - Riverglades: 2688 chunks carry the bare zone ID 16591 (no subzone credit there)
+  - Searing Gorge: 1968 chunks carry the bare zone ID 51 (no subzone credit there)
+  - Silverpine Forest: 1802 chunks carry the bare zone ID 130 (no subzone credit there)
+  - Stranglethorn Vale: 2235 chunks carry the bare zone ID 33 (no subzone credit there)
+  - Swamp of Sorrows: 755 chunks carry the bare zone ID 8 (no subzone credit there)
+  - Tirisfal Glades: 2090 chunks carry the bare zone ID 85 (no subzone credit there)
+  - Western Plaguelands: 1422 chunks carry the bare zone ID 28 (no subzone credit there)
+  - Westfall: 725 chunks carry the bare zone ID 40 (no subzone credit there)
+  - Wetlands: 2900 chunks carry the bare zone ID 11 (no subzone credit there)
+  - Ashenvale: 2300 chunks carry the bare zone ID 331 (no subzone credit there)
+  - Azshara: 1399 chunks carry the bare zone ID 16 (no subzone credit there)
+  - The Barrens: 5115 chunks carry the bare zone ID 17 (no subzone credit there)
+  - Darkshore: 1761 chunks carry the bare zone ID 148 (no subzone credit there)
+  - Desolace: 2804 chunks carry the bare zone ID 405 (no subzone credit there)
+  - Durotar: 1923 chunks carry the bare zone ID 14 (no subzone credit there)
+  - Dustwallow Marsh: 1278 chunks carry the bare zone ID 15 (no subzone credit there)
+  - Felwood: 1963 chunks carry the bare zone ID 361 (no subzone credit there)
+  - Feralas: 2210 chunks carry the bare zone ID 357 (no subzone credit there)
+  - Moonglade: 1342 chunks carry the bare zone ID 493 (no subzone credit there)
+  - Mount Hyjal: 2237 chunks carry the bare zone ID 616 (no subzone credit there)
+  - Mulgore: 2265 chunks carry the bare zone ID 215 (no subzone credit there)
+  - Shen'dralas: 619 chunks carry the bare zone ID 16651 (no subzone credit there)
+  - Silithus: 4601 chunks carry the bare zone ID 1377 (no subzone credit there)
+  - Stonetalon Mountains: 2790 chunks carry the bare zone ID 406 (no subzone credit there)
+  - Tanaris: 3315 chunks carry the bare zone ID 440 (no subzone credit there)
+  - Teldrassil: 5285 chunks carry the bare zone ID 141 (no subzone credit there)
+  - Thousand Needles: 1607 chunks carry the bare zone ID 400 (no subzone credit there)
+  - Un'Goro Crater: 1803 chunks carry the bare zone ID 490 (no subzone credit there)
+  - Winterspring: 2876 chunks carry the bare zone ID 618 (no subzone credit there)

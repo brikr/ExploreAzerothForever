@@ -1,0 +1,18 @@
+# Downloaded wago.tools cache (DB2 CSVs, file listings, ADT tiles); re-fetched by run.py
+data/
+
+# Run logs and partial downloads
+*.log
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

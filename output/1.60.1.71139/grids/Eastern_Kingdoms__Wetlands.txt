@@ -1,0 +1,572 @@
+Wetlands (Eastern Kingdoms), build 1.60.1.71139
+North is up, west is left. One character = one 33.33-yd chunk.
+'.' = area 0, ' ' = no tile, '#' = highlighted subzone.
+
+Legend:
+  A       1  Dun Morogh
+  B      11  Wetlands
+  C      38  Loch Modan
+  D      45  Arathi Highlands
+  E     118  Whelgar's Excavation Site
+  F     138  Misty Pine Refuge
+  G     143  Mo'grosh Stronghold
+  H     144  Thelsamar
+  I     146  Stonewrought Dam
+  J     149  Silver Stream Mine
+  K     150  Menethil Harbor
+  L     205  Dun Modr
+  M     211  Iceflow Lake
+  N     298  Baradin Bay
+  O     299  Menethil Bay
+  P     309  Ironbeard's Tomb
+  Q     327  Faldir's Cove
+  R     328  The Drowned Reef
+  S     556  The Loch
+  T     802  Shimmer Ridge
+  U     807  North Gate Pass
+  V     808  North Gate Outpost
+  W     809  Gates of Ironforge
+  X     836  Dun Algaz
+  Y     837  Dun Algaz
+  Z     838  North Gate Pass
+  a     880  Thandol Span
+  b     881  Thandol Span
+  c     925  Algaz Station
+  d    1016  Direforge Hill
+  e    1017  Raptor Ridge
+  f    1018  Black Channel Marsh
+  g    1020  Mosshide Fen
+  h    1021  Thelgen Rock
+  i    1022  Bluegill Marsh
+  j    1023  Saltspray Glen
+  k    1024  Sundown Marsh
+  l    1025  The Green Belt
+  m    1036  Angerfang Encampment
+  n    1037  Grim Batol
+  o    1038  Dragonmaw Gates
+  p    1039  The Lost Fleet
+  q    2365  The Great Sea
+  r    2397  The Great Sea
+  s    2401  The Forbidding Sea
+  t    2402  The Forbidding Sea
+  u   17716  Dragonmaw Retreat
+  v   17732  Excavation Site: Wetlands
+  w   17738  The Drunken Dwarf
+
+== Whole zone (UiMap tile range) ==
+qqqqqqqqqqqqqqqqqrrrrqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRQQQQQQQQQQQQQDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRQQQQQQQDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDssssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRQQQQQQDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDsssssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRRRQQQQDDDDDDDDDDDDaaaaaDDDDDDDDDDDDDDDsssssssssssssssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRRRQQQQDDDDDDDDDDDDaaaaaaDDDDDDDDDDDDDDDssssssssssssssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRRRRDDDDDDDDDDDDDDDaaaaaaDDDDDDDDDDDDDDDDsssssssssssssssssssssssssssssssssssssssssssssssssss
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRRRRNDDDDDDDBBBBBBBaaaaaaBBBBBBBBBBBBBBBBttttttttttttttttttttttttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqRRRRRRRRRRRRRRNNNNBBBBBBBBBBBBBBbbbbbbBBBBBBBBBBBBBBttttttttttttttttttttttttttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNRRRRRRRRRRRNNNNNBBBBBBBBBBBBBBbbbbbbBBBBBBBBBBBBBtttttttttttttttttttttttttttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNRRRRRRRRRRNNNNBBBBBBBBBBBBBBBbbbbbbBBBBBBBBBBBBttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBbbbbbbBBBBBBBBBBBBtttttttBBBBBBBBBBBBBBBBtttttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNjjjjjjjBBBBBBBBBBBbbbbbbBBBBBBBBBBBBtttBBBBBBBBBBBBBBBBBBBBBBtttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNjjjjjjjjjjBBBBBLLLLLLLLLLLLBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNNNjjjjjjjjjjjjjBBBBLLLLLLLLLLLLBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNNNNNjjjjjjjjjjjjjjBBBBLLLLLLLLLLLLBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNNNNNNNNNjjjjjjjjjjjjjjjjBBBBLLLLLLLLLLLLBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqqqqNNNNNNNNNNNNNNNNNNNNNNNNNNNjjjjjjjjjjjjjjjjjPPPPPLLLLLLLLLBBBBBBdddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttttttttt
+qqqqqqqqqqqqqqqqNNNNNNNNNNNNNppppNNNNNNNNNNNjjjjjjjjjjjjjjjjjjjPPPPPPPPPLLLLLBBBBBBBdddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttttttttt
+qqqqqqqqqqqqqqqNNNNNNNNNNNNNppppppNNkkkkkkkkjjjjjjjjjjjjjjjjjjjPPPPPPPPPPBBBBBBBdddddddddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttttttttttt
+qqqqqqqqqqqqqqqNNNNNNNNNNNNppppppppkkkkkkkkkjjjjjjjjjjjjjjjjjjjPPPPPPPPPPBBBBBBBddddddddddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttttttt
+qqqqqqqqqqqqqqqNNNNNNNNNNNppppppppkkkkkkkkkkkjjjjjjjjjjjjjjjjjjPPPPPPPPPPBBBBBBBdddddddddddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttttttt
+qqqqqqqqNNNNNqNNNNNNNNNNNNpppppppkkkkkkkkkkkkkjjjjjjjjjjjjjjjjjPPPPPPPPPPBBBBBBBddddddddddddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttttt
+qqqqqqqqNNNNNNNNNNNNNNNNNNppppppikkkkkkkkkkkkkkjjjjjjjBBBBBBBBBPPPPPPPPPBBBBBBBBddddddddddddddBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttt
+qqqqqqqqNNNNNNNNNNNNNNNNNppppppiiikkkkkkkkkkkkkkkkkkkkBBBBBBBBBPPPPPPPPPBBBBBBBBddddddddddddeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNppppppiiiikkkkkkkkkkkkkkkkkkkkBBBBBBBBPPPPPPPPPBBBBBBllldddddddddddeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNpppppiiiiikkkkkkkkkkkkkkkkkkkkBBBBBBBBBPPPPPBBBBBllllllldddddddddddeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNpppppiiiiiikkkkkkkkkkkkkkkkkkkBBBBBBBBBBBBBBBBBBBllllllllddddddddddeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBttttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNppppiiiiiiiikkkkkkkkkkkkkkkkkkBBBBBBBBBBBBBBBBBBBllllllllldddddddddeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNppppiiiiiiiiiikkkkkkkkkkkkkkkkBBBBBBBBBBBBBBBBBBBlllllllllldddddddddeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiikkkkkkkkkkkkkBBBBBBBBBBBBBBBBBBBBllllllllllldddddddddeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiikkkkkkkkkkBBBBBBBBBBBBBBBBBBBBllllllllllllddddddddeeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiiikkkkkkkkBBBBBBBBBBBBBBBBBBBBBllllllllllllldddddddeeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiiikkkkkkkkBBBBBBBBBBBBBBBBBBBBBlllllllllllllllllllleeeeeeeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiiikkkkkkkBBBBEEEBBBBBBBBBBBBBBBllllllllllllllllllllleeeeeeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiiikkkkBBBBBEEEEEBBBBmmmmmBBBBBBBllllllllllllllllllllleeeeeeeeeeeeeeBBBBBBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiiiiBBBBBBBBEEEEEEBBBmmmmmmmmBBBBBBllllllllllllllllllllllleeeeeeeeeeeoooooBBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNNNNNNiiiiiiiiiiiiiiBBBBBBBBBBEEEEEEEBBBmmmmmmmmmBBBBBBllllllllluuuuuuulllllllleeeeeeeeoooooooBBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNNNNNNBBBfffffffffBBBBBBBBBEEEEEEEEBmmmmmmmmmmmmmmmmBBBBBBllBBuuuuuuuuulllllleeeeooooooooooooBBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNNNNNBBBfffffffffffBBBBBBBBEEEEEEEEmmmmmmmmmmmmmmmmmmBBBBBBlBBuuuuuuuuuuuuuuuuuoooooooooooooooBBBBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNNNNBBBBfffffffffffffBBBBBBEEEEEEEEmmmmmmmmmmmmmmmmmmBBBBBBBBggguuuuuuuuuuuuuuuooooooooooooooooooBBBBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNNNNNNNBBOOOOfffffffffffffBBBBEEEEEEEEEmmmvvvvmmmmmmmmmmmBBBBBBBBggggBBBBuuuuuuuuuuoooooooooooooooooooooBBBBBBBBtttttttttttt
+qqqqqqqqqqqNNNNNNNNNNKKKNNBBOOOOOOOffffffffffffBBBEEEEEEEEEEvvvvvvmmmmmmmmmmmBBBBBBBggggggBBBBuuuuuuuuuoooooooooooooooooooooBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNKKKKKNBBOOOOOOOOfffffffffffBBBEEEEEEEEEEvvvvvvmmmmmmmmmmmBBBBBBggggggggBBBBBBBBBBBBBBBBBBBooooooooooooooBBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNKKKKKKKOOOOOOOOOOfffffffffffBBBEEEEEEEEEEvvvvvvvvvvvmmmmmmmBBBBBgggggggggBBBBBBBBBBBBBBBBBBoooooooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNKKKKKKKKKKKOOOOOOOfffffffffffvvvvEEEEEEEEvvvvvvvvvvvvvmmmmmmmBBBgggggggggggBBBBBBBBBBBBBBBBBBooooooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNKKKKKKKKKKKKOOOOOOOfffffffffBvvvvvvvEEvvvvvvvvvvvvvvvvvvmmmmmBBBggggggggggggBBBBBBBBBBBBBBBBBBBooooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNKKKKKKKKKKKKOOOOOOOOfffffffBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvmmmmBBBggggggggggggggBBBBBBBBBBBBBBBBBBoooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqNNNNNNNNNKKKKKKKKKKKKOOOOOOOOOOfffffBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvBBBBBBggggggggggggggBBBBBBBBBBBBBBBBBBoooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqNNNNNNNNNKKKKKKKKKKKKOOOOOOOOOOffffBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvBBBBBBggggggggggggggBBBBBBBBBBBBBBBBBBoooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNKKKKKKKKKKKKOOOOOOOOOOffffBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvhhhhhhhgggggggggggggBBBBBBBBBBBBBBBBBBoooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNKKKKKKKKKKOOOOOOOOOOffffBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvhhhhhhhgggggggggggggBBBBBBBBBBBBBBBBBooooooooooooBBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNKKKKKKKKOOOOOOOOOffffffBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvhhhhhhhhhBggggggggggggBBBBBBBBBBBBBBBBBoooooooooooooBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNKKKKKOOOOOOOOOOffffffBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvhhhhhhhhhBBgggggggggggBBBBBBBBBBBBBBBBBoooooooooooooBBBBBBtttttttttttt
+qqqqqqqqqqNNNNNNNNNNNNNKKKOOOOOOOBBBBBffffBBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvhhhhhhhhhBBgggggggggggBBBBBBBBBBBBBBBBBoooooooooooooBBBBBBtttttttttttt
+qqqqqqqqqNNNNNNNNNNNNNNNOOOOOOOBBBBBBBfffBBBBBBvvvvvvvvvvvvvvvvvBBBBvvvvvvhhhhhhhhhBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBoooooooooooooBBBBBBtttttttttttt
+qqqqqqqNNNNNNNNNNNNNNNNNOOOOOBBBBBBBBBBBBBBBBBBvvvvvvvvvvvvvvvBBBBBBBXXXXXXhhhhhhhhBBBBBBBBBBBBBBBBBBBBBBBBnnnnBooooooooooooooBBBBBBtttttttttttt
+qqqqqqNNNNNNNNNNNNNNNNNNOOOOBBBBBBBBBBBBBBBBBBBBvvvvvvvvvvvvvvBBBBBBBXXXXXXhhhhhhhhBBBBBBBBBBBBBBBBBnnnnnnnnnnnoooooooooooooooBBBBBBtttttttttttt
+qqqNNNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBBBBBBBvvvvvvvvvvvvBBBBBBBXXXXXXXXXXXBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnoooooooooooooBBBBBBBBtttttttttttt
+qNNNNNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBBBBBBBvvvvvvvvvvvvBBBBBBBXXXXXXXXXXXBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnoooooooooooooBBBBBBBBtttttttttttt
+NNNNNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBBBBBBBBvvvvvvvvvvvBBBBBBBBXXXXXXXXXXXBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnoooooooooooBBBBBBBBBtttttttttttt
+NNNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBBBBBBBBBBBBBBBBBBvvvvvvvvvvvBBBBBBBBXXXXXXXXBBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnooooooooooBBBBBBBBBBtttttttttttt
+NNNNNNNNNNNNNNNNNNNNBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnnooooooooooBBBBBBBBBBtttttttttttt
+NNNNNNNNNNNNNBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnnooooooooooBBBBBBBBBBtttttttttttt
+NNNNNNNNNNBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnnooooooooooBBBBBBBBBBtttttttttttt
+BBBBNNNNNBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnnnnCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBXXXXXXXwwBBBBBBBBBBBBBBBBBBBBnnnnnnnnnnnBnnCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBXXXXXwwXXXXBBBBBBBBBBBBBBBBBnnnnnnnnnnBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBXXXXXXXXXXXXBBBBBBBBBBBBBBBBnnnnnnnnBBBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBXXXXXXXXXXXXBBBBBBBBBBBBBBBBnnnnnnnBBBBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBXXXXXXXXXXXXBBBBBBBBBBBBBBBBBnnnBBBBBBBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBXXXXXXXXXXXXBBBBBBBBBBBBBBBBBBBnBBBBBBBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBBXXXXXXXXXXXBBBBBBBBBBBBBBBBBBBBBBBBBBBBBCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCYYYYCCCCCCCCCIIIBBBBBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCYYYYYCCCCCCCCIIIIBBBBBBBBBBBCCCCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCCYYYYYJJJJJJJJIIIIBBBBBBBIICCCCCCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCCCCCCcYYYYYJJJJJJJJIIIIIBBBBBIIIICCCCCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+BBBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCZZZZccYYYYJJJJJJJJJIIIIIIIIIIIIIIIICCCCCCCCGGGGGGGGCCCCCCCCtttttttttttt
+BBBBBBBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCZZZZZcccccJJJJJJJJJIIIIIIIIIIIIIIIICCCGGGGGGGGGGGGGCCCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCZZZZZcccccJJJJJJJJJIIIIIIIIIIIIIIIICCCGGGGGGGGGGGGGGCCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCCZZZZZcccccJJJJJJJJJIIISSSSSSSSSIIIICCCGGGGGGGGGGGGGGCCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVCZZZZZcccccJJJJJJJJJJJSSSCCCCCCSSSSCCCCGGGGGGGGGGGGGGGCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVCZZZZccccccJJJJJJJJJJJSSSCCCCCCCCSSSCCCGGGGGGGGGGGGGGGCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCccccccJJJJJJJJJJJSSSSCCCCCCCCSSSCCGGGGGGGGGGGGGGGCCCCCCtttttttttttt
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCCCCCCCCJJJJJJJJJJSSSSCCCCCCCCSSSCCGGGGGGGGGGGGGGGGCCCCCtttttttttttt
+MMMAAATTTAAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCCCCCCCCJJJJJJJJJJSSSSCCCCCCCCSSSCCCGGGGGGGGGGGGGGGCCCCCtttttttttttt
+MMMTTTTTTTAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCCCCCCCCCJJJJJJJJJSSSSCCCCCCCCSSSCCCGGGGGGGGGGGGGGGCCCCCtttttttttttt
+MMMTTTTTTTAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCCCCCCCCCJJJJJCCCCSSSSSCCSSSSSSSSCCCCGGGGGGGGGGGGGGCCCCCtttttttttttt
+MMMTTTTTTTAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVCCCCCCCCCCCCCCCCCCCCCSSSSSSSSSSCCCSSCCCCGGGGGGGGGGGGGGCCCCCtttttttttttt
+MMMMTTAAAAAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVVCCCCCCCCCCCCCCCCCCCSSSSSSSSCCCCCCSSCCCCCGGGGGGGGGCCCCCCCCCtttttttttttt
+MMMMMAAAAAAAAAAAAAAAAWWWWWWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVVCCCCCCCCCCCCCCCCCCCSSSSSSSSCCCCCCSSCCCCCCGGGGGCCCCCCCCCCCCtttttttttttt
+MMMMTTAAAAAAAAAAAAAAAWWWWWWAAAAFFFAAAAAAAAAAAAAAAAAAAAAAAAAVVVVVVVVVVVVVVVCCCCCCCCCCCCCCCCCCCSSSSSSSSSCCCCCSSCCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+MMMMTTAAAAAAAAAAAAAAAAAAAAAAFFFFFFAAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUVVVVVVVVAACCCCCCCCCCCCCCCCCSSSSSSSSSSCCCCSSSCCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+MMMMTTTAAAAAAAAAAAAAAAAAAAAFFFFFFFFFAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUVVVVVVVAACCCCCCCCCCCCHHHHHSSSSSSSSSSCCCSSSSSCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+MMMTTTTAAAAAAAAAAAAAAAAAAAAFFFFFFFFFAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUVVVVVVAACCCCCCCCCCCHHHHHHSSSSSSSSSSSCCSSSSSCCCCCCCCCCCCCCCCCCCCCtttttttttttt
+MMMTTTTTTAAAAAAAAAAAAAAAAAAFFFFFFFFAAAAAAAAAAAAAAAAAAAAAAAAUUUUUUUUUAVVVVAAACCCCCCCCCCCHHHHHHSSSSSSSSSSSSSSSSSSSCCCCCCCCCCCCCCCCCCCCtttttttttttt
+
+== Angerfang Encampment (area 1036, 133 chunks) ==
+best spot: map 46.6, 47.2  world (-3450.0, -2316.67)  centroid map 46.8, 47.8
+BBBBBBBBBBBBBBBBBBllllllll
+BBBBBBBBBBBBBBBBBBllllllll
+EEEBBBBBBBBBBBBBBBllllllll
+EEEBBBB#####BBBBBBBlllllll
+EEEBBB########BBBBBBllllll
+EEEBBB#########BBBBBBlllll
+EEEB################BBBBBB
+EEE##################BBBBB
+EEE##########X#######BBBBB
+EEE###vvvv###########BBBBB
+EEEEvvvvvv###########BBBBB
+EEEEvvvvvv###########BBBBB
+EEEEvvvvvvvvvvv#######BBBB
+EEEvvvvvvvvvvvvv#######BBB
+vvvvvvvvvvvvvvvvvv#####BBB
+vvvvvvvvvvvvvvvvvvv####BBB
+vvvvvvvvvvvvvvvvvvvvBBBBBB
+vvvvvvvvvvvvvvvvvvvvBBBBBB
+vvvvvvvvvvvvvvvvvvvvhhhhhh
+('X' = best spot)
+
+== Black Channel Marsh (area 1018, 143 chunks) ==
+best spot: map 23.2, 53.3  world (-3616.67, -1350.0)  centroid map 23.1, 52.8
+iiiiiiiiiiiiiiiikkkkB
+iiiiiiiiiiiiiiiiBBBBB
+iiiiiiiiiiiiiBBBBBBBB
+NBBB#########BBBBBBBB
+BBB###########BBBBBBB
+BBB#############BBBBB
+OOOO#############BBBB
+OOOOOO############BBB
+OOOOOOO###########BBB
+OOOOOOO###########BBB
+OOOOOOO####X######vvv
+KOOOOOOO#########Bvvv
+KOOOOOOOO#######BBvvv
+KOOOOOOOOOO#####Bvvvv
+KOOOOOOOOOO####BBvvvv
+KOOOOOOOOOO####Bvvvvv
+OOOOOOOOOO####BBvvvvv
+OOOOOOOO######BBvvvvv
+OOOOOOOO######BBvvvvv
+OOOOBBBBB####BBBvvvvv
+OOBBBBBBB###BBBBBBvvv
+BBBBBBBBBBBBBBBBBBvvv
+BBBBBBBBBBBBBBBBBBBvv
+BBBBBBBBBBBBBBBBBBBBB
+('X' = best spot)
+
+== Bluegill Marsh (area 1022, 165 chunks) ==
+best spot: map 19.2, 37.6  world (-3183.33, -1183.33)  centroid map 19.1, 37.7
+NNppppppppkkkkkkkkkjjjj
+Nppppppppkkkkkkkkkkkjjj
+Npppppppkkkkkkkkkkkkkjj
+Npppppp#kkkkkkkkkkkkkkj
+pppppp###kkkkkkkkkkkkkk
+pppppp####kkkkkkkkkkkkk
+ppppp#####kkkkkkkkkkkkk
+ppppp######kkkkkkkkkkkk
+pppp########kkkkkkkkkkk
+pppp##########kkkkkkkkk
+NNN#############kkkkkkk
+NNN################kkkk
+NNN#######X#########kkk
+NNN#################kkk
+NNN#################kkk
+NNN#################kkk
+NNN#################BBB
+NNN##############BBBBBB
+NNNNNBBBfffffffffBBBBBB
+NNNNBBBfffffffffffBBBBB
+NNNBBBBfffffffffffffBBB
+('X' = best spot)
+
+== Direforge Hill (area 1016, 160 chunks) ==
+best spot: map 61.1, 27.9  world (-2916.67, -2916.67)  centroid map 60.8, 28.4
+LLBBBBBBBBBBBBBBBBBB
+LLBBBBBBBBBBBBBBBBBB
+LLBBBBBBBBBBBBBBBBBB
+BBBBBB#####BBBBBBBBB
+BBBBBBB#####BBBBBBBB
+BBB###########BBBBBB
+BBB############BBBBB
+BBB#############BBBB
+BBB##############BBB
+BBB##############BBB
+BBB#######X####eeeBB
+Blll###########eeeeB
+llll###########eeeee
+lllll##########eeeee
+llllll#########eeeee
+lllllll#########eeee
+llllllll#########eee
+lllllllll########eee
+llllllllll#######eee
+llllllllllllllllleee
+llllllllllllllllllee
+llllllllllllllllllle
+('X' = best spot)
+
+== Dragonmaw Gates (area 1038, 368 chunks) ==
+best spot: map 84.5, 59.3  world (-3783.33, -3883.33)  centroid map 84.7, 58.8
+eeeeeeeeeeBBBBBBBBBBBBBBBBBBB
+eeeeeeeeeeBBBBBBBBBBBBBBBBBBB
+eeeeeeeeeeBBBBBBBBBBBBBBBBBBB
+eeeeeeeeee#####BBBBBBBBBBBBBB
+leeeeeeee#######BBBBBBBBBBBBB
+leeee############BBBBBBBBBBBB
+uuu###############BBBBBBBBBBB
+uuu##################BBBBBBBB
+uuu#####################BBBBB
+uuu#####################BBBBB
+BBBBBBBBBB##############BBBBB
+BBBBBBBBBB###############BBBB
+BBBBBBBBBBB##############BBBB
+BBBBBBBBBBBBB############BBBB
+BBBBBBBBBBBBBB###########BBBB
+BBBBBBBBBBBBBB###########BBBB
+BBBBBBBBBBBBBB###########BBBB
+BBBBBBBBBBBBBB##X########BBBB
+BBBBBBBBBBBBB############BBBB
+BBBBBBBBBBBBB#############BBB
+BBBBBBBBBBBBB#############BBB
+BBBBBBBBBBBBB#############BBB
+BBBBBBBBBBBBB#############BBB
+BBBBBBBnnnnB##############BBB
+nnnnnnnnnnn###############BBB
+nnnnnnnnnnn#############BBBBB
+nnnnnnnnnnn#############BBBBB
+nnnnnnnnnnnn###########BBBBBB
+nnnnnnnnnnnn##########BBBBBBB
+nnnnnnnnnnnn##########BBBBBBB
+nnnnnnnnnnnn##########BBBBBBB
+nnnnnnnnnnnn##########BBBBBBB
+nnnnnnnnnnnnCCCCCCCCCCCCCCCCC
+nnnnnnnnnnnnCCCCCCCCCCCCCCCCC
+nnnnnnnnnBnnCCCCCCCCCCCCCCCCC
+('X' = best spot)
+
+== Dun Algaz (area 836, 173 chunks) ==
+best spot: map 50.6, 77.5  world (-4283.33, -2483.33)  centroid map 50.7, 77.6
+vvvvvvvvvhhhhhhhhhBBg
+vvvvvvvvvhhhhhhhhhBBg
+BBBvvvvvvhhhhhhhhhBBB
+BBBB######hhhhhhhhBBB
+BBBB######hhhhhhhhBBB
+BBBB###########BBBBBB
+BBBB###########BBBBBB
+BBBB###########BBBBBB
+BBBB########BBBBBBBBB
+BBB#########BBBBBBBBB
+BBB#########BBBBBBBBB
+BBB#########BBBBBBBBB
+BBB######X##BBBBBBBBB
+BBB#########BBBBBBBBB
+BBBB#######wwBBBBBBBB
+BBBBBB#####ww####BBBB
+BBBBBB############BBB
+BBBBBB############BBB
+BBBBBB############BBB
+BBBBBB############BBB
+BBBBBBB###########BBB
+AAAAAAACCCCCCCYYYYCCC
+AAAAAAACCCCCCCYYYYYCC
+AAAACCCCCCCCCCYYYYYJJ
+('X' = best spot)
+
+== Dun Modr (area 205, 62 chunks) ==
+best spot: map 49.8, 17.0  world (-2616.67, -2450.0)  centroid map 49.5, 17.2
+BBBBBBBbbbbbbBBBBB
+BBBBBBBbbbbbbBBBBB
+BBBBBBBbbbbbbBBBBB
+BBB############BBB
+BBB############BBB
+BBB######X#####BBB
+BBB############BBB
+PPPP#########BBBBB
+PPPPPPPP#####BBBBB
+PPPPPPPPPBBBBBBBdd
+PPPPPPPPPBBBBBBBdd
+PPPPPPPPPBBBBBBBdd
+('X' = best spot)
+
+== Grim Batol (area 1037, 177 chunks) ==
+best spot: map 74.8, 75.1  world (-4216.67, -3483.33)  centroid map 75.1, 75.3
+gBBBBBBBBBBBBBBBBBoo
+gBBBBBBBBBBBBBBBBBoo
+BBBBBBBBBBBBBBBBBBoo
+BBBBBBBBBBBB####Booo
+BBBBB###########oooo
+BBBB############oooo
+BBBB############oooo
+BBBB#############ooo
+BBBB#############ooo
+BBB##############ooo
+BBB######X#######ooo
+BBB##############ooo
+BBB##############CCC
+BBB##############CCC
+BBB###########B##CCC
+BBBB##########BBBCCC
+BBBB########BBBBBCCC
+BBBB#######BBBBBBCCC
+BBBBB###BBBBBBBBBCCC
+BBBBBBB#BBBBBBBBBCCC
+BBBBBBBBBBBBBBBBBCCC
+BBBBBBBBBBBBCCCCCCCC
+IBBBBBBBBBBBCCCCCCCC
+('X' = best spot)
+
+== Ironbeard's Tomb (area 309, 86 chunks) ==
+best spot: map 45.0, 24.3  world (-2816.67, -2250.0)  centroid map 45.0, 24.8
+jjjBBBBLLLLLLLLL
+jjjBBBBLLLLLLLLL
+jjjBBBBLLLLLLLLL
+jjj#####LLLLLLLL
+jjj#########LLLL
+jjj##########BBB
+jjj##########BBB
+jjj####X#####BBB
+jjj##########BBB
+BBB#########BBBB
+BBB#########BBBB
+BBB#########BBBB
+BBBB#####BBBBBll
+BBBBBBBBBBBBBBll
+BBBBBBBBBBBBBBll
+BBBBBBBBBBBBBBll
+('X' = best spot)
+
+== Menethil Harbor (area 150, 112 chunks) ==
+best spot: map 9.5, 56.9  world (-3716.67, -783.33)  centroid map 9.8, 56.9
+NNNNNNNNNNNNNNBBBf
+NNNNNNNNNNNNNBBBBf
+NNNNNNNNNNNNBBOOOO
+NNNNNN###NNBBOOOOO
+NNNNN#####NBBOOOOO
+NNNN#######OOOOOOO
+NNN###########OOOO
+NNN############OOO
+NNN############OOO
+NNN#####X######OOO
+NNN############OOO
+NNN############OOO
+NNNN##########OOOO
+NNNNN########OOOOO
+NNNNNNN#####OOOOOO
+NNNNNNNN###OOOOOOO
+NNNNNNNNNOOOOOOOBB
+NNNNNNNNNOOOOOBBBB
+NNNNNNNNNOOOOBBBBB
+('X' = best spot)
+
+== Mosshide Fen (area 1020, 155 chunks) ==
+best spot: map 61.9, 56.9  world (-3716.67, -2950.0)  centroid map 62.2, 57.0
+llllllluuuuuuullllll
+BBBllBBuuuuuuuuullll
+BBBBlBBuuuuuuuuuuuuu
+BBBBBB###uuuuuuuuuuu
+BBBBBB####BBBBuuuuuu
+BBBBB######BBBBuuuuu
+BBBB########BBBBBBBB
+BBBB#########BBBBBBB
+BBB###########BBBBBB
+BBB############BBBBB
+BBB##############BBB
+BBB######X#######BBB
+BBB##############BBB
+hhhh#############BBB
+hhhh#############BBB
+hhhhB############BBB
+hhhhBB###########BBB
+hhhhBB###########BBB
+hhhhBBBBBBBBBBBBBBBB
+hhhhBBBBBBBBBBBBBBBB
+hhhhBBBBBBBBBBBBBBBB
+('X' = best spot)
+
+== Raptor Ridge (area 1017, 134 chunks) ==
+best spot: map 71.6, 37.6  world (-3183.33, -3350.0)  centroid map 71.4, 37.5
+ddddBBBBBBBBBBBBBBBBBBBB
+dddddBBBBBBBBBBBBBBBBBBB
+dddddBBBBBBBBBBBBBBBBBBB
+ddd###BBBBBBBBBBBBBBBBBB
+ddd####BBBBBBBBBBBBBBBBB
+ddd#####BBBBBBBBBBBBBBBB
+ddd######BBBBBBBBBBBBBBB
+ddd########BBBBBBBBBBBBB
+dddd########BBBBBBBBBBBB
+ddddd##########BBBBBBBBB
+ddddd###########BBBBBBBB
+ddddd######X####BBBBBBBB
+lllll################BBB
+llllll###############BBB
+lllllll##############BBB
+llllllllll###########ooo
+uuuullllllll########oooo
+uuuuuullllll####oooooooo
+uuuuuuuuuuuuuuoooooooooo
+uuuuuuuuuuuuuuoooooooooo
+BBBBuuuuuuuuuuoooooooooo
+('X' = best spot)
+
+== Saltspray Glen (area 1023, 176 chunks) ==
+best spot: map 34.5, 20.6  world (-2716.67, -1816.67)  centroid map 34.5, 20.5
+RRRRRRRRRRRNNNNNBBBBBBBBB
+NRRRRRRRRRRNNNNBBBBBBBBBB
+NNNNNNNNNNNNNNBBBBBBBBBBB
+NNNNNNNNNNNN#######BBBBBB
+NNNNNNNNNNN##########BBBB
+NNNNNNNNN#############BBB
+NNNNNNNN##############BBB
+NNNNNN################BBB
+NNNNN#################PPP
+NNN##########X########PPP
+kkk###################PPP
+kkk###################PPP
+kkkk##################PPP
+kkkkk#################PPP
+kkkkkk#######BBBBBBBBBPPP
+kkkkkkkkkkkkkBBBBBBBBBPPP
+kkkkkkkkkkkkkkBBBBBBBBPPP
+kkkkkkkkkkkkkkBBBBBBBBBPP
+('X' = best spot)
+
+== Sundown Marsh (area 1024, 218 chunks) ==
+best spot: map 26.4, 30.3  world (-2983.33, -1483.33)  centroid map 26.5, 30.8
+NNNNNNNNNNNNNNNNNjjjjjjjjjjj
+NNNNNNNNNNNNNNNNjjjjjjjjjjjj
+pppNNNNNNNNNNNjjjjjjjjjjjjjj
+ppppNN########jjjjjjjjjjjjjj
+ppppp#########jjjjjjjjjjjjjj
+pppp###########jjjjjjjjjjjjj
+ppp#############jjjjjjjjjjjj
+ppi##############jjjjjjjBBBB
+piii####################BBBB
+piiii####################BBB
+iiiii#########X##########BBB
+iiiiii###################BBB
+iiiiiii##################BBB
+iiiiiiiii################BBB
+iiiiiiiiiii#############BBBB
+iiiiiiiiiiiiii##########BBBB
+iiiiiiiiiiiiiii########BBBBB
+iiiiiiiiiiiiiii########BBBBB
+iiiiiiiiiiiiiii#######BBBBEE
+iiiiiiiiiiiiiii####BBBBBEEEE
+iiiiiiiiiiiiiiiBBBBBBBBEEEEE
+iiiiiiiiiiiiBBBBBBBBBBEEEEEE
+BBBfffffffffBBBBBBBBBEEEEEEE
+('X' = best spot)
+
+== The Green Belt (area 1025, 184 chunks) ==
+best spot: map 57.9, 38.8  world (-3216.67, -2783.33)  centroid map 58.0, 38.6
+PPBBBBBBBddddddddddddddBBBBBBBBBB
+PBBBBBBBBddddddddddddddBBBBBBBBBB
+PBBBBBBBBddddddddddddeeeBBBBBBBBB
+PBBBBBB###dddddddddddeeeeBBBBBBBB
+BBB#######dddddddddddeeeeeBBBBBBB
+BBB########ddddddddddeeeeeeBBBBBB
+BBB#########dddddddddeeeeeeeeBBBB
+BBB##########dddddddddeeeeeeeeBBB
+BBB###########dddddddddeeeeeeeeee
+BBB############ddddddddeeeeeeeeee
+BBB#############dddddddeeeeeeeeee
+BBB#########X##########eeeeeeeeee
+BBB#####################eeeeeeeee
+BBBB#####################eeeeeeee
+BBBBB#######################eeeee
+BBBBBB#########uuuuuuu########eee
+mmmmmBBBBBB##BBuuuuuuuuu######eee
+mmmmmmBBBBBB#BBuuuuuuuuuuuuuuuuuo
+mmmmmmBBBBBBBBggguuuuuuuuuuuuuuuo
+mmmmmmBBBBBBBBggggBBBBuuuuuuuuuuo
+mmmmmmBBBBBBBggggggBBBBuuuuuuuuuo
+('X' = best spot)
+
+== Thelgen Rock (area 1021, 66 chunks) ==
+best spot: map 53.9, 64.2  world (-3916.67, -2616.67)  centroid map 54.1, 63.7
+vvvvmmmmBBBgggg
+vvvvvBBBBBBgggg
+vvvvvBBBBBBgggg
+vvvvv#######ggg
+vvvvv#######ggg
+vvv#########Bgg
+vvv#########BBg
+vvv####X####BBg
+vvv#########BBB
+XXXX########BBB
+XXXX########BBB
+XXXXXXXXXBBBBBB
+XXXXXXXXXBBBBBB
+XXXXXXXXXBBBBBB
+('X' = best spot)
+
+== Whelgar's Excavation Site (area 118, 94 chunks) ==
+best spot: map 35.3, 47.2  world (-3450.0, -1850.0)  centroid map 35.1, 47.7
+kkkkkkkBBBBBBBBB
+kkkkkkBBBBBBBBBB
+kkkkkkBBBBBBBBBB
+kkkkkBBBB###BBBB
+kkBBBBB#####BBBB
+BBBBBB######BBBm
+BBBBB#######BBBm
+BBBB########Bmmm
+BBBB########mmmm
+BBBB####X###mmmm
+BBB#########mmmv
+BBB##########vvv
+BBB##########vvv
+BBB##########vvv
+vvvv########vvvv
+vvvvvvv##vvvvvvv
+vvvvvvvvvvvvvvvv
+vvvvvvvvvvvvvvvv
+vvvvvvvvvvvvvvvv
+('X' = best spot)
