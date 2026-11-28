@@ -219,6 +219,7 @@ def main(argv=None) -> int:
             base = {
                 "continent": CONTINENTS[r.continent_id], "zone": r.zone_name, "zone_id": r.zone_id,
                 "subzone": t.area_name(a), "area_id": a, "criterion": r.criterion_name,
+                "achievement_id": r.achievement_id,
                 "criteria_id": r.criteria_id, "overlay_id": r.overlay_id,
                 "area_bit": int(t.area[a]["AreaBit"]) if a in t.area else None,
                 "exploration_level": int(t.area[a]["ExplorationLevel"]) if a in t.area else None,
@@ -366,7 +367,7 @@ def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_a
 
     # The guide covers every zone, so a partial (--zone) run must not overwrite it.
     if markdown:
-        write_markdown(out / "explore_azeroth.md", build, source, zb_of, rows)
+        write_markdown(out / "explore_azeroth.md", source, zb_of, json_areas)
 
     # Human-readable summary.
     with_chunks = [r for r in rows if r.get("chunk_count")]
@@ -398,15 +399,64 @@ def pick_area(rows: list[dict]) -> dict:
                                     -(r.get("chunk_count") or 0), r["area_id"]))
 
 
-def write_markdown(path: Path, build, source, zb_of, rows):
-    """Route guide: H1 per continent, H2 per zone, a table of areas and a TomTom /way block."""
+def guide_spot(area: dict, zb: ZoneBounds) -> tuple[float, float] | None:
+    """Map % to send a player to. The best spot unless it falls off the zone map (TomTom and
+    the /run encoding need 0-100), else the on-map chunk nearest the region's centroid."""
+    b = area["best_spot"]
+    if 0 <= b["map_x"] < 99.95 and 0 <= b["map_y"] < 99.95:
+        return b["map_x"], b["map_y"]
+    cx, cy = area["centroid_world"]["x"], area["centroid_world"]["y"]
+    best = None
+    for c in area["chunks"]:
+        x, y = (c["min_x"] + c["max_x"]) / 2, (c["min_y"] + c["max_y"]) / 2
+        mx, my = zb.to_map(x, y)
+        if 0 <= mx < 99.95 and 0 <= my < 99.95:
+            d = (x - cx) ** 2 + (y - cy) ** 2
+            if best is None or d < best[0]:
+                best = (d, mx, my)
+    return (round(best[1], 2), round(best[2], 2)) if best else None
+
+
+RUN_LIMIT = 255  # max length of a chat line or macro
+
+
+def run_commands(ach: int, uimap: int, spots: list[tuple[float, float] | None]) -> list[str]:
+    """/run lines that add a TomTom waypoint for every criterion of `ach` not yet completed.
+
+    `spots[i]` is the map % for in-game criterion index i+1, packed as six digits (x and y in
+    tenths of a percent). Criteria without a spot are packed as '------' and skipped. Zones
+    with too many criteria for one line are split evenly over as few lines as fit, each line
+    starting its criterion counter where the previous one stopped.
+    """
+    def tenths(v: float) -> int:  # same rounding as the table's {:.1f}
+        return min(999, int(f"{v:.1f}".replace(".", "")))
+
+    packed = ["%03d%03d" % (tenths(xy[0]), tenths(xy[1])) if xy else "------" for xy in spots]
+    cond = '(c or x<"0")' if None in spots else " c"
+
+    def cmd(off: int, part: list[str]) -> str:
+        return (f'/run i={off} for x,y in("{"".join(part)}"):gmatch"(...)(...)"do i=i+1 '
+                f'n,_,c=GetAchievementCriteriaInfo({ach},i)if not{cond} then '
+                f'TomTom:AddWaypoint({uimap},x/1e3,y/1e3,{{title=n}})end end')
+
+    for k in range(1, len(packed) + 1):
+        size = -(-len(packed) // k)
+        out = [cmd(off, packed[off:off + size]) for off in range(0, len(packed), size)]
+        if all(len(c) <= RUN_LIMIT for c in out):
+            return out
+    raise ValueError(f"criteria of achievement {ach} do not fit in {RUN_LIMIT}-char /run lines")
+
+
+def write_markdown(path: Path, source, zb_of, areas):
+    """Route guide: H1 per continent, H2 per zone, a table with one row (and /way) per
+    criterion, and /run lines that waypoint only the criteria the player still lacks."""
     cont_id = {v: k for k, v in CONTINENTS.items()}
     lines = []
     if source != "achievement":
         lines += [f"> **Note:** the requirement list came from `{source}`, not the achievement data.", ""]
     by_cont = defaultdict(lambda: defaultdict(list))
-    for r in rows:
-        by_cont[r["continent"]][(r["zone"], r["zone_id"])].append(r)
+    for a in areas:
+        by_cont[a["continent"]][(a["zone"], a["zone_id"])].append(a)
     conts = sorted(by_cont, key=lambda c: cont_id[c])
     lines += ["## Contents", ""]
     for cname in conts:
@@ -415,25 +465,27 @@ def write_markdown(path: Path, build, source, zb_of, rows):
     lines.append("")
     for cname in conts:
         lines += [f"# {cname}", ""]
-        for (zname, zid), zrows in sorted(by_cont[cname].items()):
-            uimap = zb_of[(cont_id[cname], zid)].uimap_id
-            lines += [f"## {zname}", "", "| Area | Coordinates |", "|---|---|"]
-            ways = []
+        for (zname, zid), zareas in sorted(by_cont[cname].items()):
+            zb = zb_of[(cont_id[cname], zid)]
+            lines += [f"## {zname}", "", "| Area | Coordinates | TomTom |", "|---|---|---|"]
+            # Areas arrive in criteria-tree order, so first-seen order is the in-game index.
             by_crit = defaultdict(list)
-            for r in zrows:
-                by_crit[r["criteria_id"]].append(r)
+            for a in zareas:
+                by_crit[a["criteria_id"]].append(a)
             picks = [pick_area(rs) for rs in by_crit.values()]
-            for r in sorted(picks, key=lambda r: (r["criterion"].lower(), r["area_id"])):
-                if r.get("chunk_count"):
-                    b = r["best_spot"]
-                    coords = f"{b['map_x']:.1f}, {b['map_y']:.1f}"
-                    ways.append(f"/way #{uimap} {b['map_x']:.1f} {b['map_y']:.1f} {r['criterion']}")
+            spots = [guide_spot(p, zb) if p["chunk_count"] else None for p in picks]
+            for p, xy in sorted(zip(picks, spots), key=lambda ps: (ps[0]["criterion"].lower(), ps[0]["area_id"])):
+                if xy:
+                    coords = f"{xy[0]:.1f}, {xy[1]:.1f}"
+                    way = f"`/way #{zb.uimap_id} {xy[0]:.1f} {xy[1]:.1f} {md_cell(p['criterion'])}`"
                 else:
-                    coords = "*WMO*"
-                lines.append(f"| {md_cell(r['criterion'])} | {coords} |")
+                    coords, way = "*WMO*", ""
+                lines.append(f"| {md_cell(p['criterion'])} | {coords} | {way} |")
             lines.append("")
-            if ways:
-                lines += ["```", *ways, "```", ""]
+            achs = {p["achievement_id"] for p in picks}
+            if len(achs) == 1 and None not in achs and any(spots):
+                for c in run_commands(achs.pop(), zb.uimap_id, spots):
+                    lines += ["```", c, "```", ""]
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
