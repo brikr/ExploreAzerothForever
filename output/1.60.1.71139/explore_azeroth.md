@@ -69,7 +69,11 @@
 | The Uplands | 48.8, 22.3 | `/way #1416 48.8 22.3 The Uplands` |
 
 ```
-/run i=0 for x,y in("512420476795286438155902179705405170393866369509393688798527321812571652488223500562595438"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(760,i)if not c then TomTom:AddWaypoint(1416,x/1e3,y/1e3,{title=n})end end
+/run i=943 for x,y in("798527476795------------------512420179705405170"):gmatch"(...)(...)"do i=i+1 if x>"/"then n,_,c=GetAchievementCriteriaInfoByID(760,i)if not c then TomTom:AddWaypoint(1416,x/1e3,y/1e3,{title=n})end end end
+```
+
+```
+/run i=951 for x,y in("500562321812393688155902286438369509571652595438393866488223"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(760,i)if not c then TomTom:AddWaypoint(1416,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Arathi Highlands
@@ -94,7 +98,11 @@
 | Witherbark Village | 68.1, 70.1 | `/way #1417 68.1 70.1 Witherbark Village` |
 
 ```
-/run i=0 for x,y in("347590440910681701606576551368514493218285542771347438745340292812458479255299329271236632671285"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(761,i)if not c then TomTom:AddWaypoint(1417,x/1e3,y/1e3,{title=n})end end
+/run i=961 for x,y in("255299329271218285236632292812347590440910542771458479514493681701606576551368671285745340"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(761,i)if not c then TomTom:AddWaypoint(1417,x/1e3,y/1e3,{title=n})end end
+```
+
+```
+/run i=2043 for x,y in("347438"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(761,i)if not c then TomTom:AddWaypoint(1417,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Badlands
@@ -117,7 +125,7 @@
 | Valley of Fangs | 45.7, 51.9 | `/way #1418 45.7 51.9 Valley of Fangs` |
 
 ```
-/run i=0 for x,y in("806499430338122820658358498720149599270479457519471137645237538318337720055459618700"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(765,i)if not c then TomTom:AddWaypoint(1418,x/1e3,y/1e3,{title=n})end end
+/run i=1013 for x,y in("806499618700498720337720122820149599055459270479457519430338658358538318471137645237"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(765,i)if not c then TomTom:AddWaypoint(1418,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Blasted Lands
@@ -135,7 +143,7 @@
 | The Tainted Scar | 38.1, 67.9 | `/way #1419 38.1 67.9 The Tainted Scar` |
 
 ```
-/run i=0 for x,y in("480291390321629187450157639321590560480425580142381679"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(766,i)if not c then TomTom:AddWaypoint(1419,x/1e3,y/1e3,{title=n})end end
+/run i=1027 for x,y in("450157580142629187639321590560390321480425381679480291"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(766,i)if not c then TomTom:AddWaypoint(1419,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Burning Steppes
@@ -154,7 +162,7 @@
 | The Pillar of Ash | 54.0, 53.9 | `/way #1428 54.0 53.9 The Pillar of Ash` |
 
 ```
-/run i=0 for x,y in("211607780744540539165283290368905436609368791419848676393317"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(775,i)if not c then TomTom:AddWaypoint(1428,x/1e3,y/1e3,{title=n})end end
+/run i=1135 for x,y in("791419848676905436780744609368540539393317211607165283290368"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(775,i)if not c then TomTom:AddWaypoint(1428,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Deadwind Pass
@@ -166,7 +174,7 @@
 | The Vice | 56.7, 65.0 | `/way #1430 56.7 65.0 The Vice` |
 
 ```
-/run i=0 for x,y in("353350567650473750"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(777,i)if not c then TomTom:AddWaypoint(1430,x/1e3,y/1e3,{title=n})end end
+/run i=1157 for x,y in("353350567650473750"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(777,i)if not c then TomTom:AddWaypoint(1430,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Dun Morogh
@@ -193,11 +201,11 @@
 | The Tundrid Hills | 58.6, 59.1 | `/way #1426 58.6 59.1 The Tundrid Hills` |
 
 ```
-/run i=0 for x,y in("579439349398769550403398261743376510471520586591640499"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(627,i)if not c then TomTom:AddWaypoint(1426,x/1e3,y/1e3,{title=n})end end
+/run i=501 for x,y in("349682376510403398471520579439586591640499769550687581"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(627,i)if not c then TomTom:AddWaypoint(1426,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=9 for x,y in("349682687581816357261540308479423560268398525367857499"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(627,i)if not c then TomTom:AddWaypoint(1426,x/1e3,y/1e3,{title=n})end end
+/run i=510 for x,y in("816357261540308479261743423560857499349398268398525367"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(627,i)if not c then TomTom:AddWaypoint(1426,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Duskwood
@@ -219,7 +227,7 @@
 | Vul'Gol Ogre Mound | 36.4, 74.1 | `/way #1431 36.4 74.1 Vul'Gol Ogre Mound` |
 
 ```
-/run i=0 for x,y in("475407784333747519093444364741512741624389796722463204228704191537216407648704"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(778,i)if not c then TomTom:AddWaypoint(1431,x/1e3,y/1e3,{title=n})end end
+/run i=1160 for x,y in("093444228704191537216407364741475407512741624389648704796722747519784333463204"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(778,i)if not c then TomTom:AddWaypoint(1431,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Eastern Plaguelands
@@ -250,11 +258,11 @@
 | Zul'Mashar | 61.1, 9.6 | `/way #1423 61.1 9.6 Zul'Mashar` |
 
 ```
-/run i=0 for x,y in("246247525712533573340770262131735701649526587387642236448398611096"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(771,i)if not c then TomTom:AddWaypoint(1423,x/1e3,y/1e3,{title=n})end end
+/run i=1080 for x,y in("060445223631239759347642340433340770649526533573525712735701719503"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(771,i)if not c then TomTom:AddWaypoint(1423,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=11 for x,y in("463119060445239759487189719503122259223631347642340433750340463573"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(771,i)if not c then TomTom:AddWaypoint(1423,x/1e3,y/1e3,{title=n})end end
+/run i=1091 for x,y in("463573750340587387448398642236611096487189463119122259246247262131"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(771,i)if not c then TomTom:AddWaypoint(1423,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Elwynn Forest
@@ -275,7 +283,7 @@
 | Tower of Azora | 64.9, 68.1 | `/way #1429 64.9 68.1 Tower of Azora` |
 
 ```
-/run i=0 for x,y in("850797850653486854524393236307246797649681697811534638745451428653380854"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(776,i)if not c then TomTom:AddWaypoint(1429,x/1e3,y/1e3,{title=n})end end
+/run i=1145 for x,y in("524393428653380854236307246797486854649681697811850653850797534638745451"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(776,i)if not c then TomTom:AddWaypoint(1429,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Hillsbrad Foothills
@@ -296,7 +304,7 @@
 | Western Strand | 34.9, 72.7 | `/way #1424 34.9 72.7 Western Strand` |
 
 ```
-/run i=0 for x,y in("495570693758328367182820276602484320620211797398641617599898349727203523"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(772,i)if not c then TomTom:AddWaypoint(1424,x/1e3,y/1e3,{title=n})end end
+/run i=1102 for x,y in("484320620211797398693758641617599898495570328367349727276602203523182820"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(772,i)if not c then TomTom:AddWaypoint(1424,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Loch Modan
@@ -316,7 +324,7 @@
 | Valley of Kings | 20.2, 79.5 | `/way #1432 20.2 79.5 Valley of Kings` |
 
 ```
-/run i=0 for x,y in("685668407668190161480125806668709233504451371487322831202795347197"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(779,i)if not c then TomTom:AddWaypoint(1432,x/1e3,y/1e3,{title=n})end end
+/run i=1173 for x,y in("480125709233504451347197190161806668685668407668371487322831202795"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(779,i)if not c then TomTom:AddWaypoint(1432,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Redridge Mountains
@@ -336,7 +344,7 @@
 | Three Corners | 10.8, 81.2 | `/way #1433 10.8 81.2 Three Corners` |
 
 ```
-/run i=0 for x,y in("385581738397738627630512231443108812323098477420354788247282692812"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(780,i)if not c then TomTom:AddWaypoint(1433,x/1e3,y/1e3,{title=n})end end
+/run i=1184 for x,y in("231443108812354788385581247282323098477420630512692812738627738397"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(780,i)if not c then TomTom:AddWaypoint(1433,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Riverglades
@@ -357,7 +365,7 @@
 | Windstead | 76.1, 36.6 | `/way #2548 76.1 36.6 Windstead` |
 
 ```
-/run i=0 for x,y in("651180266634638840445809775541589459472490596644390613287438541758761366"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(62354,i)if not c then TomTom:AddWaypoint(2548,x/1e3,y/1e3,{title=n})end end
+/run i=116886 for x,y in("472490287438638840541758651180775541596644761366445809390613266634589459"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(62354,i)if not c then TomTom:AddWaypoint(2548,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Searing Gorge
@@ -373,7 +381,7 @@
 | The Sea of Cinders | 53.5, 72.8 | `/way #1427 53.5 72.8 The Sea of Cinders` |
 
 ```
-/run i=0 for x,y in("251370714213640639640773475504221751535728"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(774,i)if not c then TomTom:AddWaypoint(1427,x/1e3,y/1e3,{title=n})end end
+/run i=1128 for x,y in("251370475504221751535728640773640639714213"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(774,i)if not c then TomTom:AddWaypoint(1427,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Silverpine Forest
@@ -397,7 +405,7 @@
 | The Skittering Dark | 36.5, 14.9 | `/way #1421 36.5 14.9 The Skittering Dark` |
 
 ```
-/run i=0 for x,y in("405280452220564470492875571089627137564339444411468542619637452732365149675280444673603744"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(769,i)if not c then TomTom:AddWaypoint(1421,x/1e3,y/1e3,{title=n})end end
+/run i=1052 for x,y in("571089627137452220365149405280675280564339444411564470468542619637444673452732492875603744"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(769,i)if not c then TomTom:AddWaypoint(1421,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Stranglethorn Vale
@@ -433,11 +441,11 @@
 | Zuuldaia Ruins | 20.4, 12.9 | `/way #1434 20.4 12.9 Zuuldaia Ruins` |
 
 ```
-/run i=0 for x,y in("408184267748236528466426345231392818398591466325371301455207293191262293601199204129"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(781,i)if not c then TomTom:AddWaypoint(1434,x/1e3,y/1e3,{title=n})end end
+/run i=1195 for x,y in("267748351113319286382035460090335873283630335662236528398591351513408505434356"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(781,i)if not c then TomTom:AddWaypoint(1434,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=14 for x,y in("460090408505351113382035314489246105319286434356335873283630335662351513497278"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(781,i)if not c then TomTom:AddWaypoint(1434,x/1e3,y/1e3,{title=n})end end
+/run i=1208 for x,y in("314489466426466325371301497278455207408184345231293191262293204129246105392818601199"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(781,i)if not c then TomTom:AddWaypoint(1434,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Swamp of Sorrows
@@ -457,7 +465,7 @@
 | The Shifting Mire | 41.9, 32.4 | `/way #1435 41.9 32.4 The Shifting Mire` |
 
 ```
-/run i=0 for x,y in("680826419324113346259324186499709520593237143651462564855520927520"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(782,i)if not c then TomTom:AddWaypoint(1435,x/1e3,y/1e3,{title=n})end end
+/run i=1222 for x,y in("143651113346259324186499419324462564709520680826855520593237927520"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(782,i)if not c then TomTom:AddWaypoint(1435,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## The Hinterlands
@@ -480,7 +488,7 @@
 | Valorwind Lake | 41.8, 59.1 | `/way #1425 41.8 59.1 Valorwind Lake` |
 
 ```
-/run i=0 for x,y in("591422842591461409349721314448643240236357729526123448322591487526470669625747418591"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(773,i)if not c then TomTom:AddWaypoint(1425,x/1e3,y/1e3,{title=n})end end
+/run i=1114 for x,y in("123448236357322591314448349721418591461409487526470669643240591422729526625747842591"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(773,i)if not c then TomTom:AddWaypoint(1425,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Tirisfal Glades
@@ -505,11 +513,11 @@
 | Whispering Gardens | 83.7, 35.0 | `/way #1420 83.7 35.0 Whispering Gardens` |
 
 ```
-/run i=0 for x,y in("321660483339594505579350778615786549837350439649"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(768,i)if not(c or x<"0") then TomTom:AddWaypoint(1420,x/1e3,y/1e3,{title=n})end end
+/run i=1036 for x,y in("321660365505483339490516439649535582594505579350"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(768,i)if not c then TomTom:AddWaypoint(1420,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=8 for x,y in("837704535582365505690450778317874483490516------"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(768,i)if not(c or x<"0") then TomTom:AddWaypoint(1420,x/1e3,y/1e3,{title=n})end end
+/run i=1045 for x,y in("690450778615786549778317837350874483837704"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(768,i)if not c then TomTom:AddWaypoint(1420,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Western Plaguelands
@@ -531,7 +539,7 @@
 | Thondroril River | 65.9, 35.5 | `/way #1422 65.9 35.5 Thondroril River` |
 
 ```
-/run i=0 for x,y in("504808659355465320465506636576434669667692690750535634380541659436442145310587"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(770,i)if not c then TomTom:AddWaypoint(1422,x/1e3,y/1e3,{title=n})end end
+/run i=1067 for x,y in("667692690750504808434669310587380541465506535634465320442145636576659436659355"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(770,i)if not c then TomTom:AddWaypoint(1422,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Westfall
@@ -554,7 +562,7 @@
 | Westfall Lighthouse | 30.5, 86.4 | `/way #1436 30.5 86.4 Westfall Lighthouse` |
 
 ```
-/run i=0 for x,y in("448707457364324421552507581164438207305864619736352536543336629593457807343736505207"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(802,i)if not c then TomTom:AddWaypoint(1436,x/1e3,y/1e3,{title=n})end end
+/run i=1247 for x,y in("552507543336505207581164438207457364324421629593448707352536343736305864457807619736"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(802,i)if not c then TomTom:AddWaypoint(1436,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Wetlands
@@ -578,7 +586,7 @@
 | Whelgar's Excavation Site | 35.3, 47.2 | `/way #1437 35.3 47.2 Whelgar's Excavation Site` |
 
 ```
-/run i=0 for x,y in("345206450243716376353472232533264303498170506775579388619569192376466472748751095569611279"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(841,i)if not c then TomTom:AddWaypoint(1437,x/1e3,y/1e3,{title=n})end end
+/run i=1261 for x,y in("095569232533192376353472264303345206450243498170466472506775579388619569611279716376748751"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(841,i)if not c then TomTom:AddWaypoint(1437,x/1e3,y/1e3,{title=n})end end
 ```
 
 # Kalimdor
@@ -607,11 +615,11 @@
 | Warsong Lumber Camp | 88.2, 57.0 | `/way #1440 88.2 57.0 Warsong Lumber Camp` |
 
 ```
-/run i=0 for x,y in("361344367509199518344682494717806500939361882570251622"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(845,i)if not c then TomTom:AddWaypoint(1440,x/1e3,y/1e3,{title=n})end end
+/run i=1322 for x,y in("026301188396269379361344199518251622367509442448344682"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(845,i)if not c then TomTom:AddWaypoint(1440,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=9 for x,y in("442448725639506396188396639838269379598518818682026301"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(845,i)if not c then TomTom:AddWaypoint(1440,x/1e3,y/1e3,{title=n})end end
+/run i=1331 for x,y in("494717506396598518639838725639806500939361882570818682"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(845,i)if not c then TomTom:AddWaypoint(1440,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Azshara
@@ -639,11 +647,11 @@
 | Valormok | 22.5, 49.0 | `/way #1447 22.5 49.0 Valormok` |
 
 ```
-/run i=0 for x,y in("146737567185461274396323225490698865297698606372724096553668"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(852,i)if not c then TomTom:AddWaypoint(1447,x/1e3,y/1e3,{title=n})end end
+/run i=1408 for x,y in("744579606372724096764214"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(852,i)if not c then TomTom:AddWaypoint(1447,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=10 for x,y in("744579764214553274902333770431205609369550396796639983"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(852,i)if not c then TomTom:AddWaypoint(1447,x/1e3,y/1e3,{title=n})end end
+/run i=1428 for x,y in("902333770431567185553274461274396323225490205609146737369550553668698865396796639983297698"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(852,i)if not c then TomTom:AddWaypoint(1447,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Darkshore
@@ -661,7 +669,7 @@
 | Tower of Althalaxx | 56.4, 26.3 | `/way #1439 56.4 26.3 Tower of Althalaxx` |
 
 ```
-/run i=0 for x,y in("472385599210355851375431564263436599385866518279431782"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(844,i)if not c then TomTom:AddWaypoint(1439,x/1e3,y/1e3,{title=n})end end
+/run i=1313 for x,y in("375431599210564263518279472385436599431782355851385866"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(844,i)if not c then TomTom:AddWaypoint(1439,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Desolace
@@ -685,7 +693,11 @@
 | Valley of Spears | 33.0, 57.9 | `/way #1443 33.0 57.9 Valley of Spears` |
 
 ```
-/run i=0 for x,y in("664101767190552279619390738468330579515790397301500601804790285078515112241701374868715757"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(848,i)if not c then TomTom:AddWaypoint(1443,x/1e3,y/1e3,{title=n})end end
+/run i=1364 for x,y in("515112664101767190552279"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(848,i)if not c then TomTom:AddWaypoint(1443,x/1e3,y/1e3,{title=n})end end
+```
+
+```
+/run i=1372 for x,y in("619390738468397301330579500601241701374868515790715757804790285078"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(848,i)if not c then TomTom:AddWaypoint(1443,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Durotar
@@ -705,7 +717,7 @@
 | Valley of Trials | 44.5, 64.1 | `/way #1411 44.5 64.1 Valley of Trials` |
 
 ```
-/run i=0 for x,y in("540102445641407272578565660849559754483792534423527234464007451451"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(728,i)if not c then TomTom:AddWaypoint(1411,x/1e3,y/1e3,{title=n})end end
+/run i=821 for x,y in("445641559754483792660849578565534423451451407272527234540102464007"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(728,i)if not c then TomTom:AddWaypoint(1411,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Dustwallow Marsh
@@ -721,7 +733,11 @@
 | Wyrmbog | 50.3, 79.5 | `/way #1445 50.3 79.5 Wyrmbog` |
 
 ```
-/run i=0 for x,y in("357300433519776176395633681510554281503795"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(850,i)if not c then TomTom:AddWaypoint(1445,x/1e3,y/1e3,{title=n})end end
+/run i=1360 for x,y in("681510554281357300433519"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(850,i)if not c then TomTom:AddWaypoint(1445,x/1e3,y/1e3,{title=n})end end
+```
+
+```
+/run i=1395 for x,y in("395633503795776176"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(850,i)if not c then TomTom:AddWaypoint(1445,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Felwood
@@ -742,7 +758,11 @@
 | Talonbranch Glade | 63.0, 23.9 | `/way #1448 63.0 23.9 Talonbranch Glade` |
 
 ```
-/run i=0 for x,y in("433491428178375587509813480926572874520239370691619091630239451396410857"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(853,i)if not c then TomTom:AddWaypoint(1448,x/1e3,y/1e3,{title=n})end end
+/run i=1400 for x,y in("619091630239520239428178"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(853,i)if not c then TomTom:AddWaypoint(1448,x/1e3,y/1e3,{title=n})end end
+```
+
+```
+/run i=1443 for x,y in("451396433491375587370691410857509813480926572874"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(853,i)if not c then TomTom:AddWaypoint(1448,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Feralas
@@ -767,7 +787,11 @@
 | The Writhing Deep | 74.7, 63.0 | `/way #1444 74.7 63.0 The Writhing Deep` |
 
 ```
-/run i=0 for x,y in("685399579471747630546565512104411507603680311809838428752435411090522176536709771313282457454241"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(849,i)if not c then TomTom:AddWaypoint(1444,x/1e3,y/1e3,{title=n})end end
+/run i=1368 for x,y in("512104522176411090454241"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(849,i)if not c then TomTom:AddWaypoint(1444,x/1e3,y/1e3,{title=n})end end
+```
+
+```
+/run i=1383 for x,y in("411507579471546565536709603680747630752435685399771313282457311809838428"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(849,i)if not c then TomTom:AddWaypoint(1444,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Moonglade
@@ -777,7 +801,7 @@
 | Lake Elune'ara | 53.5, 54.7 | `/way #1450 53.5 54.7 Lake Elune'ara` |
 
 ```
-/run i=0 for x,y in("535547"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(855,i)if not c then TomTom:AddWaypoint(1450,x/1e3,y/1e3,{title=n})end end
+/run i=1463 for x,y in("535547"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(855,i)if not c then TomTom:AddWaypoint(1450,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Mount Hyjal
@@ -795,7 +819,7 @@
 | Tainted Foothills | 62.2, 74.3 | `/way #2482 62.2 74.3 Tainted Foothills` |
 
 ```
-/run i=0 for x,y in("353470574383133499469743315686257542507585756369622743"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(62356,i)if not c then TomTom:AddWaypoint(2482,x/1e3,y/1e3,{title=n})end end
+/run i=116898 for x,y in("622743756369507585257542315686469743133499574383353470"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(62356,i)if not c then TomTom:AddWaypoint(2482,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Mulgore
@@ -818,7 +842,7 @@
 | Winterhoof Water Well | 51.9, 68.7 | `/way #1412 51.9 68.7 Winterhoof Water Well` |
 
 ```
-/run i=0 for x,y in("362654519687444508503386427248606711346540481849525524470630400354503207579540574329"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(736,i)if not c then TomTom:AddWaypoint(1412,x/1e3,y/1e3,{title=n})end end
+/run i=902 for x,y in("481849362654519687606711579540525524444508346540400354574329503207470630427248503386"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(736,i)if not c then TomTom:AddWaypoint(1412,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Shen'dralas
@@ -833,7 +857,7 @@
 | Valley of Bones | 41.1, 28.1 | `/way #2652 41.1 28.1 Valley of Bones` |
 
 ```
-/run i=0 for x,y in("687256345427687720606549329744411281"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(63684,i)if not c then TomTom:AddWaypoint(2652,x/1e3,y/1e3,{title=n})end end
+/run i=116907 for x,y in("687256345427687720606549329744411281"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(63684,i)if not c then TomTom:AddWaypoint(2652,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Silithus
@@ -848,7 +872,7 @@
 | Valor's Rest | 81.0, 18.3 | `/way #1451 81.0 18.3 Valor's Rest` |
 
 ```
-/run i=0 for x,y in("504370810183236126284929255570580800"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(856,i)if not c then TomTom:AddWaypoint(1451,x/1e3,y/1e3,{title=n})end end
+/run i=1459 for x,y in("236126------810183504370------------------------255570580800284929"):gmatch"(...)(...)"do i=i+1 if x>"/"then n,_,c=GetAchievementCriteriaInfoByID(856,i)if not c then TomTom:AddWaypoint(1451,x/1e3,y/1e3,{title=n})end end end
 ```
 
 ## Stonetalon Mountains
@@ -868,7 +892,7 @@
 | Windshear Crag | 67.5, 51.2 | `/way #1442 67.5 51.2 Windshear Crag` |
 
 ```
-/run i=0 for x,y in("764850634921491410327676770911538737675512470604593727723952354123"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(847,i)if not c then TomTom:AddWaypoint(1442,x/1e3,y/1e3,{title=n})end end
+/run i=1349 for x,y in("770911764850723952593727634921538737675512470604327676491410354123"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(847,i)if not c then TomTom:AddWaypoint(1442,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Tanaris
@@ -897,11 +921,11 @@
 | Zul'Farrak | 36.2, 10.3 | `/way #1446 36.2 10.3 Zul'Farrak` |
 
 ```
-/run i=0 for x,y in("536458410719357770604219744458343444405560546705613379280661"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(851,i)if not c then TomTom:AddWaypoint(1446,x/1e3,y/1e3,{title=n})end end
+/run i=1404 for x,y in("521270396263604219666212------------------------686321744458613379"):gmatch"(...)(...)"do i=i+1 if x>"/"then n,_,c=GetAchievementCriteriaInfoByID(851,i)if not c then TomTom:AddWaypoint(1446,x/1e3,y/1e3,{title=n})end end end
 ```
 
 ```
-/run i=10 for x,y in("362103502886666212459640396263444422686610521270686321642502"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(851,i)if not c then TomTom:AddWaypoint(1446,x/1e3,y/1e3,{title=n})end end
+/run i=1415 for x,y in("444422536458343444405560686610546705459640502886410719357770280661362103642502"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(851,i)if not c then TomTom:AddWaypoint(1446,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Teldrassil
@@ -921,7 +945,7 @@
 | Wellspring Lake | 43.2, 42.7 | `/way #1438 43.2 42.7 Wellspring Lake` |
 
 ```
-/run i=0 for x,y in("563937392652563692595368458554563603661584366319432427281545399790"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(842,i)if not c then TomTom:AddWaypoint(1438,x/1e3,y/1e3,{title=n})end end
+/run i=1298 for x,y in("595368458554563603399790563692392652661584366319432427281545563937"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(842,i)if not c then TomTom:AddWaypoint(1438,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## The Barrens
@@ -955,11 +979,11 @@
 | Thorn Hill | 57.3, 26.6 | `/way #1413 57.3 26.6 Thorn Hill` |
 
 ```
-/run i=0 for x,y in("550202616039451710451591619202524552392152448231612547619379425808566083484059"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(750,i)if not c then TomTom:AddWaypoint(1413,x/1e3,y/1e3,{title=n})end end
+/run i=916 for x,y in("616039566083484059474187392152448231382276550202619202573266520300550429"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(750,i)if not c then TomTom:AddWaypoint(1413,x/1e3,y/1e3,{title=n})end end
 ```
 
 ```
-/run i=13 for x,y in("474187520300468394425498382276550429665463484853428897501937573266573542"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(750,i)if not c then TomTom:AddWaypoint(1413,x/1e3,y/1e3,{title=n})end end
+/run i=928 for x,y in("619379665463612547573542468394425498524552451591451710425808484853428897501937"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(750,i)if not c then TomTom:AddWaypoint(1413,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Thousand Needles
@@ -977,7 +1001,7 @@
 | Windbreak Canyon | 56.4, 47.2 | `/way #1441 56.4 47.2 Windbreak Canyon` |
 
 ```
-/run i=0 for x,y in("352335292483420369125369322233564472746744178210451517"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(846,i)if not c then TomTom:AddWaypoint(1441,x/1e3,y/1e3,{title=n})end end
+/run i=1340 for x,y in("322233352335292483451517420369564472746744178210125369"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(846,i)if not c then TomTom:AddWaypoint(1441,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Un'Goro Crater
@@ -993,7 +1017,7 @@
 | The Slithering Scar | 50.9, 85.8 | `/way #1449 50.9 85.8 The Slithering Scar` |
 
 ```
-/run i=0 for x,y in("365763266534509858698628500493536223797372"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(854,i)if not c then TomTom:AddWaypoint(1449,x/1e3,y/1e3,{title=n})end end
+/run i=1452 for x,y in("500493266534365763509858698628797372536223"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(854,i)if not c then TomTom:AddWaypoint(1449,x/1e3,y/1e3,{title=n})end end
 ```
 
 ## Winterspring
@@ -1015,5 +1039,5 @@
 | Winterfall Village | 67.1, 34.1 | `/way #1452 67.1 34.1 Winterfall Village` |
 
 ```
-/run i=0 for x,y in("512285535405671475657616582856347370413447620694671341512123648151582511615370"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfo(857,i)if not c then TomTom:AddWaypoint(1452,x/1e3,y/1e3,{title=n})end end
+/run i=1472 for x,y in("347370413447535405512285582511615370620694582856657616671475671341648151512123"):gmatch"(...)(...)"do i=i+1 n,_,c=GetAchievementCriteriaInfoByID(857,i)if not c then TomTom:AddWaypoint(1452,x/1e3,y/1e3,{title=n})end end
 ```

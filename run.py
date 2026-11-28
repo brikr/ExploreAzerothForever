@@ -420,31 +420,53 @@ def guide_spot(area: dict, zb: ZoneBounds) -> tuple[float, float] | None:
 RUN_LIMIT = 255  # max length of a chat line or macro
 
 
-def run_commands(ach: int, uimap: int, spots: list[tuple[float, float] | None]) -> list[str]:
+def run_commands(ach: int, uimap: int, spots: list[tuple[int, tuple[float, float] | None]]) -> list[str]:
     """/run lines that add a TomTom waypoint for every criterion of `ach` not yet completed.
 
-    `spots[i]` is the map % for in-game criterion index i+1, packed as six digits (x and y in
-    tenths of a percent). Criteria without a spot are packed as '------' and skipped. Zones
-    with too many criteria for one line are split evenly over as few lines as fit, each line
-    starting its criterion counter where the previous one stopped.
+    `spots` pairs each criterion's Criteria ID with its map %. The in-game criterion index
+    order follows neither the DB2 nor the IDs, so criteria are looked up by ID instead. Each
+    line covers a run of IDs: it packs six-digit spots (x and y in tenths of a percent) in ID
+    order and counts the ID up from the run's start. IDs with no spot (gaps, WMO areas) are
+    packed as '------' and skipped. The waypoint takes the game's own criterion name.
     """
     def tenths(v: float) -> int:  # same rounding as the table's {:.1f}
         return min(999, int(f"{v:.1f}".replace(".", "")))
 
-    packed = ["%03d%03d" % (tenths(xy[0]), tenths(xy[1])) if xy else "------" for xy in spots]
-    cond = '(c or x<"0")' if None in spots else " c"
+    todo = sorted((cid, "%03d%03d" % (tenths(xy[0]), tenths(xy[1]))) for cid, xy in spots if xy)
 
-    def cmd(off: int, part: list[str]) -> str:
-        return (f'/run i={off} for x,y in("{"".join(part)}"):gmatch"(...)(...)"do i=i+1 '
-                f'n,_,c=GetAchievementCriteriaInfo({ach},i)if not{cond} then '
-                f'TomTom:AddWaypoint({uimap},x/1e3,y/1e3,{{title=n}})end end')
+    def cmd(part: list[tuple[int, str]]) -> str:
+        slot = dict(part)
+        ids = range(part[0][0], part[-1][0] + 1)
+        data = "".join(slot.get(i, "------") for i in ids)
+        get = f"n,_,c=GetAchievementCriteriaInfoByID({ach},i)"
+        add = f"TomTom:AddWaypoint({uimap},x/1e3,y/1e3,{{title=n}})"
+        # Only look up IDs that have a spot: a gap may not be a criterion of this achievement.
+        body = (f'if x>"/"then {get}if not c then {add}end end' if len(slot) < len(ids)
+                else f"{get}if not c then {add}end")
+        return f'/run i={part[0][0] - 1} for x,y in("{data}"):gmatch"(...)(...)"do i=i+1 {body} end'
 
-    for k in range(1, len(packed) + 1):
-        size = -(-len(packed) // k)
-        out = [cmd(off, packed[off:off + size]) for off in range(0, len(packed), size)]
-        if all(len(c) <= RUN_LIMIT for c in out):
-            return out
-    raise ValueError(f"criteria of achievement {ach} do not fit in {RUN_LIMIT}-char /run lines")
+    # Split the ID-sorted spots into as few lines as fit (IDs can have big gaps), preferring
+    # the split whose longest line is shortest. best[j] = (lines, longest) for todo[:j].
+    n = len(todo)
+    best = [(0, 0, None)] + [None] * n
+    for j in range(1, n + 1):
+        for i in range(j):
+            if best[i] is None:
+                continue
+            length = len(cmd(todo[i:j]))
+            if length > RUN_LIMIT:
+                continue
+            cand = (best[i][0] + 1, max(best[i][1], length), i)
+            if best[j] is None or cand[:2] < best[j][:2]:
+                best[j] = cand
+    if best[n] is None:
+        raise ValueError(f"a criterion of achievement {ach} does not fit in a {RUN_LIMIT}-char /run line")
+    out, j = [], n
+    while j:
+        i = best[j][2]
+        out.append(cmd(todo[i:j]))
+        j = i
+    return out[::-1]
 
 
 def write_markdown(path: Path, source, zb_of, areas):
@@ -468,7 +490,6 @@ def write_markdown(path: Path, source, zb_of, areas):
         for (zname, zid), zareas in sorted(by_cont[cname].items()):
             zb = zb_of[(cont_id[cname], zid)]
             lines += [f"## {zname}", "", "| Area | Coordinates | TomTom |", "|---|---|---|"]
-            # Areas arrive in criteria-tree order, so first-seen order is the in-game index.
             by_crit = defaultdict(list)
             for a in zareas:
                 by_crit[a["criteria_id"]].append(a)
@@ -484,7 +505,8 @@ def write_markdown(path: Path, source, zb_of, areas):
             lines.append("")
             achs = {p["achievement_id"] for p in picks}
             if len(achs) == 1 and None not in achs and any(spots):
-                for c in run_commands(achs.pop(), zb.uimap_id, spots):
+                for c in run_commands(achs.pop(), zb.uimap_id,
+                                      [(p["criteria_id"], xy) for p, xy in zip(picks, spots)]):
                     lines += ["```", c, "```", ""]
     path.write_text("\n".join(lines), encoding="utf-8")
 
