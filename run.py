@@ -390,6 +390,14 @@ def md_anchor(heading: str) -> str:
     return "".join(ch for ch in heading.lower() if ch.isalnum() or ch in " -_").replace(" ", "-")
 
 
+def pick_area(rows: list[dict]) -> dict:
+    """One area per criterion for the guide: prefer areas with terrain chunks, then the area
+    named like the criterion, then the largest region (easiest to hit)."""
+    return min(rows, key=lambda r: (not r.get("chunk_count"),
+                                    r["subzone"] != r["criterion"],
+                                    -(r.get("chunk_count") or 0), r["area_id"]))
+
+
 def write_markdown(path: Path, build, source, zb_of, rows):
     """Route guide: H1 per continent, H2 per zone, a table of areas and a TomTom /way block."""
     cont_id = {v: k for k, v in CONTINENTS.items()}
@@ -409,20 +417,20 @@ def write_markdown(path: Path, build, source, zb_of, rows):
         lines += [f"# {cname}", ""]
         for (zname, zid), zrows in sorted(by_cont[cname].items()):
             uimap = zb_of[(cont_id[cname], zid)].uimap_id
-            lines += [f"## {zname}", "", "| Criterion | Area | Coordinates |", "|---|---|---|"]
+            lines += [f"## {zname}", "", "| Area | Coordinates |", "|---|---|"]
             ways = []
-            # Keep areas of the same criterion together, in requirement order.
-            order = {}
+            by_crit = defaultdict(list)
             for r in zrows:
-                order.setdefault(r["criteria_id"], len(order))
-            for r in sorted(zrows, key=lambda r: order[r["criteria_id"]]):
+                by_crit[r["criteria_id"]].append(r)
+            picks = [pick_area(rs) for rs in by_crit.values()]
+            for r in sorted(picks, key=lambda r: (r["criterion"].lower(), r["area_id"])):
                 if r.get("chunk_count"):
                     b = r["best_spot"]
                     coords = f"{b['map_x']:.1f}, {b['map_y']:.1f}"
-                    ways.append(f"/way #{uimap} {b['map_x']:.1f} {b['map_y']:.1f} {r['subzone']}")
+                    ways.append(f"/way #{uimap} {b['map_x']:.1f} {b['map_y']:.1f} {r['criterion']}")
                 else:
                     coords = "*WMO*"
-                lines.append(f"| {md_cell(r['criterion'])} | {md_cell(r['subzone'])} | {coords} |")
+                lines.append(f"| {md_cell(r['criterion'])} | {coords} |")
             lines.append("")
             if ways:
                 lines += ["```", *ways, "```", ""]
