@@ -368,6 +368,7 @@ def write_outputs(out: Path, build, source, t, world, zb_of, zones, rows, json_a
     # The guide covers every zone, so a partial (--zone) run must not overwrite it.
     if markdown:
         write_markdown(out / "explore_azeroth.md", source, zb_of, json_areas)
+        write_bbcode(out / "explore_azeroth.bbcode.txt", source, zb_of, json_areas)
 
     # Human-readable summary.
     with_chunks = [r for r in rows if r.get("chunk_count")]
@@ -469,47 +470,93 @@ def run_commands(ach: int, uimap: int, spots: list[tuple[int, tuple[float, float
     return out[::-1]
 
 
-def write_markdown(path: Path, source, zb_of, areas):
-    """Route guide: H1 per continent, H2 per zone, a table with one row (and /way) per
-    criterion, and /run lines that waypoint only the criteria the player still lacks."""
+def guide_zones(zb_of, areas):
+    """The route guide's content, shared by the Markdown and BBCode writers: per continent,
+    per zone, the (criterion, map %) rows sorted by name and the /run lines that waypoint
+    only the criteria the player still lacks. Map % is None for areas without terrain."""
     cont_id = {v: k for k, v in CONTINENTS.items()}
-    lines = []
-    if source != "achievement":
-        lines += [f"> **Note:** the requirement list came from `{source}`, not the achievement data.", ""]
     by_cont = defaultdict(lambda: defaultdict(list))
     for a in areas:
         by_cont[a["continent"]][(a["zone"], a["zone_id"])].append(a)
-    conts = sorted(by_cont, key=lambda c: cont_id[c])
-    lines += ["## Contents", ""]
-    for cname in conts:
-        lines.append(f"- [{cname}](#{md_anchor(cname)})")
-        lines += [f"  - [{zname}](#{md_anchor(zname)})" for zname, _ in sorted(by_cont[cname])]
-    lines.append("")
-    for cname in conts:
-        lines += [f"# {cname}", ""]
+    out = []
+    for cname in sorted(by_cont, key=lambda c: cont_id[c]):
+        zones = []
         for (zname, zid), zareas in sorted(by_cont[cname].items()):
             zb = zb_of[(cont_id[cname], zid)]
-            lines += [f"## {zname}", "", "| Area | Coordinates | TomTom |", "|---|---|---|"]
             by_crit = defaultdict(list)
             for a in zareas:
                 by_crit[a["criteria_id"]].append(a)
             picks = [pick_area(rs) for rs in by_crit.values()]
             spots = [guide_spot(p, zb) if p["chunk_count"] else None for p in picks]
-            for p, xy in sorted(zip(picks, spots), key=lambda ps: (ps[0]["criterion"].lower(), ps[0]["area_id"])):
+            rows = [(p["criterion"], xy) for p, xy in
+                    sorted(zip(picks, spots), key=lambda ps: (ps[0]["criterion"].lower(), ps[0]["area_id"]))]
+            achs = {p["achievement_id"] for p in picks}
+            runs = []
+            if len(achs) == 1 and None not in achs and any(spots):
+                runs = run_commands(achs.pop(), zb.uimap_id,
+                                    [(p["criteria_id"], xy) for p, xy in zip(picks, spots)])
+            zones.append((zname, zb.uimap_id, rows, runs))
+        out.append((cname, zones))
+    return out
+
+
+def write_markdown(path: Path, source, zb_of, areas):
+    """Route guide: H1 per continent, H2 per zone, a table with one row (and /way) per
+    criterion, and /run lines that waypoint only the criteria the player still lacks."""
+    guide = guide_zones(zb_of, areas)
+    lines = []
+    if source != "achievement":
+        lines += [f"> **Note:** the requirement list came from `{source}`, not the achievement data.", ""]
+    lines += ["## Contents", ""]
+    for cname, zones in guide:
+        lines.append(f"- [{cname}](#{md_anchor(cname)})")
+        lines += [f"  - [{z[0]}](#{md_anchor(z[0])})" for z in zones]
+    lines.append("")
+    for cname, zones in guide:
+        lines += [f"# {cname}", ""]
+        for zname, uimap, rows, runs in zones:
+            lines += [f"## {zname}", "", "| Area | Coordinates | TomTom |", "|---|---|---|"]
+            for name, xy in rows:
                 if xy:
                     coords = f"{xy[0]:.1f}, {xy[1]:.1f}"
-                    way = f"`/way #{zb.uimap_id} {xy[0]:.1f} {xy[1]:.1f} {md_cell(p['criterion'])}`"
+                    way = f"`/way #{uimap} {xy[0]:.1f} {xy[1]:.1f} {md_cell(name)}`"
                 else:
                     coords, way = "*WMO*", ""
-                lines.append(f"| {md_cell(p['criterion'])} | {coords} | {way} |")
+                lines.append(f"| {md_cell(name)} | {coords} | {way} |")
             lines.append("")
-            achs = {p["achievement_id"] for p in picks}
-            if len(achs) == 1 and None not in achs and any(spots):
-                for c in run_commands(achs.pop(), zb.uimap_id,
-                                      [(p["criteria_id"], xy) for p, xy in zip(picks, spots)]):
-                    lines += ["```", c, "```", ""]
+            for c in runs:
+                lines += ["```", c, "```", ""]
     path.write_text("\n".join(lines), encoding="utf-8")
 
+
+def bb(s) -> str:
+    """Keep text from being read as Wowhead markup."""
+    return str(s).replace("[", "(").replace("]", ")")
+
+
+def write_bbcode(path: Path, source, zb_of, areas):
+    """The Markdown guide in Wowhead guide markup: [h2] per continent, [h3] per zone (the
+    guide editor builds its own table of contents from headings), then the same table and
+    /run lines. /way stays bare: Wowhead turns it into a copyable component."""
+    lines = []
+    if source != "achievement":
+        lines += [f"[b]Note:[/b] the requirement list came from {bb(source)}, not the achievement data.", ""]
+    for cname, zones in guide_zones(zb_of, areas):
+        lines += [f"[h2]{bb(cname)}[/h2]", ""]
+        for zname, uimap, rows, runs in zones:
+            lines += [f"[h3]{bb(zname)}[/h3]", "[table border=1 cellpadding=4]",
+                      "[tr][td][b]Area[/b][/td][td][b]Coordinates[/b][/td][td][b]TomTom[/b][/td][/tr]"]
+            for name, xy in rows:
+                if xy:
+                    coords = f"{xy[0]:.1f}, {xy[1]:.1f}"
+                    way = f"/way #{uimap} {xy[0]:.1f} {xy[1]:.1f} {bb(name)}"
+                else:
+                    coords, way = "[i]WMO[/i]", ""
+                lines.append(f"[tr][td]{bb(name)}[/td][td]{coords}[/td][td]{way}[/td][/tr]")
+            lines += ["[/table]", ""]
+            for c in runs:
+                lines += [f"[code]{c}[/code]", ""]
+    path.write_text("\n".join(lines), encoding="utf-8")
 
 if __name__ == "__main__":
     sys.exit(main())
